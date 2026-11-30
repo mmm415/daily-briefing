@@ -18076,6 +18076,364 @@
           "title": "名人事件"
         }
       ]
+    },
+    "2026-11-30": {
+      "date": "2026-11-30",
+      "overview": "今天最大的信号是两边都在算账：政策把股市从“要救的市场”抬成了“必须搞好的大局”，AI圈的比拼也从“谁更强”变成了“谁的单位任务更便宜”。",
+      "sections": [
+        {
+          "items": [
+            {
+              "body": "11月23日至27日，国内至少四个团队放出可直接下载的权重：上海人工智能实验室开源9B全双工语音视频模型Sage-Interaction；腾讯微信视觉团队开源多模态家族WeMM-Ecom，从0.8B到35B-A3B共五款；腾讯混元发布3D生成大模型Hy3D 3.6和覆盖102种语言的翻译模型Hy-MT3。",
+              "heading": "一天四条开源线：语音、多模态、3D、翻译全放权重",
+              "imageUrl": null,
+              "insight": "开源的打法变了：以前一个团队只放一个尺寸，让所有人去适配它；现在是一整套尺寸加多套量化格式，让不同硬件各取所需——比的不再是单点能力，是覆盖面。",
+              "links": [
+                "https://article.juejin.cn/post/7712759106071085097"
+              ],
+              "videos": []
+            },
+            {
+              "body": "斯坦福等机构的研究者提出RCI框架：多智能体团队常让每个agent都看到完整问题，token花了好几倍，效果却未必比多个独立智能体各答一遍再投票强；论文建议，先用同等token成本下的多数投票和pass@n做基线，再评估多智能体方案是不是真的划算。",
+              "heading": "多智能体一定更强？一篇论文把这个默认假设拆了",
+              "imageUrl": null,
+              "insight": "Agent落地的第一性原理正在从“堆智能体”转向“算单位任务成本”——这对想用Agent做点小生意的人是好消息：小团队用便宜模型加好流程也能打，不一定非得堆最贵的模型。",
+              "links": [],
+              "videos": [
+                {
+                  "title": "AI Agent到底是怎么工作的？我们亲手搭了一个还设了陷阱",
+                  "url": "https://www.youtube.com/watch?v=LZqtE7yLNXg"
+                }
+              ]
+            },
+            {
+              "body": "11月25日，arXiv挂出一篇83页的单作者论文《An algebraic quantization of gravity from the null cone》，作者Venkatesa Chandrasekaran是斯坦福理论物理研究所成员，同时也是OpenAI推理团队的研究员；致谢里写明，多项计算和证明来自他与GPT-6 Astra数月来的交流，累计约4亿个token。",
+              "heading": "4亿token写出的量子引力论文，AI当了几个月研究搭子",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "台积电在2026年欧洲OIP生态研讨会上公布1.4纳米级A14制程细节：第二代环绕栅极纳米片晶体管加NanoFlex Pro标准单元架构，较N2P能效提升50%、逻辑密度增加23%；2027年下半年风险试产，2028年下半年量产，设计套件0.9版已就绪。",
+              "heading": "台积电公布A14细节：能效提升50%，2028年量产",
+              "imageUrl": "https://www.semi.org/sites/semi.org/files/styles/webp/public/2026-08/shutterstock_2578648931.jpg.webp?itok=mO5JeWOi",
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "Liquid AI发布旗舰决策模型d1.3-ultra，在Artificial Analysis的Decision Index v2.1上得分76，与Bison 31B并列第一；同一评测口径下，它的每百万任务成本比对照方案低60%。另据报道，OpenAI内部在做代号Athena的数据管理平台，给智能体统一业务指标定义，避免每次从零推断“这个指标到底怎么算”。",
+              "heading": "AI开始比“每个任务多少钱”：新模型成本低60%",
+              "imageUrl": null,
+              "insight": "模型价格战打的是生态位：当能力过剩，胜负手变成谁能把一次任务的成本压得更低——这也是AI应用层真正开始赚钱的前奏。",
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "据腾讯云消息，腾讯将于11月30日上午10点发布AI原生语音助手Chatterfly；同一天，MiniMax披露用Rust重写复杂闭源软件主要功能的内部模型逆向评估结果；小米汽车World Model 2.0支持1到7路摄像头视角，训练语料1260万段视频片段。",
+              "heading": "腾讯AI语音助手Chatterfly今天上午10点发布",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            }
+          ],
+          "key": "ai",
+          "title": "AI / 科技"
+        },
+        {
+          "items": [
+            {
+              "body": "11月27日收盘，沪指涨3.73%报3606.49点，深成指涨7.24%，创业板指涨11.61%，科创50涨15.07%；沪深京三市成交约2.02万亿元，较前一日放量近7000亿元，超5300只个股上涨，400多只涨停。",
+              "heading": "大奇迹日：创业板单日暴涨11.61%，两市成交重回2万亿",
+              "imageUrl": "https://www.ewfpro.com/images/assets/HongKong/150729064609-china-stock-market-1024x576.jpg",
+              "insight": "超跌加政策共振才炸得出这种阳线：创业板从6月高点腰斩、估值杀到历史1%分位，恐慌盘基本出完，任何催化剂都能点火——但一天的反弹不等于趋势反转，别追高当接盘侠。",
+              "links": [
+                "https://cn.tradingview.com/news/gelonghui:e5785afc4e3f9:0/",
+                "https://www.threads.com/@_simonh6688/post/DgPOeVtlvqn"
+              ],
+              "videos": [
+                {
+                  "title": "明白日报：11月27日A股大涨复盘，国常会定调稳市",
+                  "url": "https://www.facebook.com/reel/1941092554000688/"
+                }
+              ]
+            },
+            {
+              "body": "11月27日午间国常会提出“资本市场事关经济发展大局”，要求加力发挥“国家队”稳市作用，进一步优化中央汇金公司的类“平准基金”功能，提供充足流动性保障，同时推动上市公司加大分红回购力度，完善保险、企业年金、社保基金等中长期资金入市安排。",
+              "heading": "国常会首次把“国家队”“类平准基金”写进通稿",
+              "imageUrl": null,
+              "insight": "措辞升级的潜台词：A股从一个“需要被救的市场”，抬到了一个“必须被搞好的大局”——这是“924”以来最高规格的表态，慢牛长牛第一次有了制度性可能。",
+              "links": [
+                "https://www.21jingji.com/article/20261129/herald/cc6aa1189229bcce91f7cb22eab727da.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "11月22日经证监会批准，沪深北交易所将融资买入证券的最低保证金比例由100%调低至80%，自11月30日起施行，存量合约也可相应调整；据测算，此次调整理论上可带来增量资金近4000亿元。",
+              "heading": "融资保证金今天起从100%降到80%，理论释放近4000亿",
+              "imageUrl": null,
+              "insight": "对新手小白就一句话：保证金降了等于杠杆变好借了，但借钱炒股亏起来也是加倍的——先看懂再动手，别把利好当成必须上车的信号。",
+              "links": [
+                "https://finance.sina.cn/2026-11-29/detail-inkakuah4181931.d.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "10月规模以上工业企业利润同比增长20.1%，为5月以来最快增速；前十个月累计增长16.0%，高于前九个月的15.5%，全年有望创2021年以来最强扩张。",
+              "heading": "工业利润10月大涨20.1%，前十月增速创2021年来最强",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-6ed"
+              ],
+              "videos": []
+            },
+            {
+              "body": "高盛11月25日将港股上调至超配，看中的包括调整后的估值、较低的海外投资者仓位以及盈利恢复的可能性；11月27日恒指收涨2.11%报22694.77点，恒生科技涨6.45%，中芯国际涨16.39%、华虹宏力涨20.69%。",
+              "heading": "高盛把港股上调至超配，恒生科技单日大涨6.45%",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "本周英伟达CEO黄仁勋周二先参加美国众议院委员会闭门质询，周四公开出席参议院银行委员会听证会；美国11月非农报告周五公布；国内11月PMI今天公布，MSCI指数调整结果今晚收盘后生效。",
+              "heading": "本周前瞻：黄仁勋周四国会作证，美国非农周五出炉",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://finance.sina.cn/2026-11-29/detail-inkakuah4181931.d.html"
+              ],
+              "videos": []
+            }
+          ],
+          "key": "finance",
+          "title": "财经 / 赚钱机会"
+        },
+        {
+          "items": [
+            {
+              "body": "乌克兰总统泽连斯基11月29日表示，乌方愿意沿当前战线停火并启动外交谈判，称这是乌方作出的“非常大的妥协”。",
+              "heading": "泽连斯基：乌克兰愿沿当前战线停火，启动外交谈判",
+              "imageUrl": null,
+              "insight": "停火谈判一旦真启动，二阶影响会先落到能源和粮食价格上——油价、气价、小麦，普通人的账单都能感受到；但“愿谈”离“谈成”还远，别急着下结论。",
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "世界气象组织近期发布报告指出，厄尔尼诺事件自8月以来持续增强，预计12月达到有记录以来最强水平，影响将持续到2027年。",
+              "heading": "厄尔尼诺预计12月达到有记录以来最强，影响持续到2027年",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://www.nbd.com.cn/articles/2026-11-29/4662238.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "周末台湾地方选举中，执政的民进党未能夺下台北市长，但仍录得十多年来最强的地方选举表现。",
+              "heading": "台湾地方选举：民进党未拿下台北市长，但创十余年最强战绩",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-6ed"
+              ],
+              "videos": []
+            },
+            {
+              "body": "外交部例行吹风会介绍荷兰外长访华、中国-东盟关系与COP31气候谈判等议题；据外交部数据，中国与东盟去年贸易额突破1万亿美元；中方同时重申不参与地缘阵营对抗、主张多极化。",
+              "heading": "中国-东盟贸易突破1万亿美元，外交部密集吹风",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "11月29日11时53分，长征六号丙遥三运载火箭在太原卫星发射中心升空，将天基云技术验证01星、02星和中科卫星12星、13星共4颗卫星送入预定轨道；另据报道，中国正推进前往木星卫星Callisto的探测任务。",
+              "heading": "长征六号丙一箭四星成功，中国推进木星Callisto探测",
+              "imageUrl": "https://img.myloview.com/posters/launch-of-a-space-rocket-into-space-elements-of-this-image-furnished-by-nasa-700-310240337.jpg",
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "韩国金融界11月29日达成共识，将向此前承诺的10.76万亿韩元规模股市稳定基金缴纳出资款；东京11月核心CPI同比上涨2.9%，高于10月的2.6%，为2025年7月以来最快。",
+              "heading": "韩国将启动10.76万亿韩元股市稳定基金，东京CPI加速至2.9%",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            }
+          ],
+          "key": "hot",
+          "title": "时事热点"
+        },
+        {
+          "items": [
+            {
+              "body": "2026届保研出现明显调整：教育部严禁借夏令营提前锁定生源后，清华率先取消保研夏令营，北大、人大等多校跟进合并或前置；头部院校把科研成果在综合评价中的占比提高，纯科研加分权重较往年提升30%至50%，商业竞赛加分通道基本关闭；清华2027届推免系统7月1日开放、7月28日关闭，比往年提前约两个月。",
+              "heading": "保研正在变：夏令营取消、前置，科研权重再提高",
+              "imageUrl": null,
+              "insight": "对正在读大三的你（2027届）就一个结论：绩点只是拿到本校推免资格的门票，科研才是接收端分胜负的地方——寒假是文书定稿期，SRTP和竞赛成果现在就该往简历上搬。",
+              "links": [
+                "https://www.lvzhoubs.com/jiaoyu-zixun/15105.html",
+                "https://m.kuaiji.com/baoyan/2642191380.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "深圳市监局发布召回公告，广东品胜自即日起召回2025年5月1日至2026年7月31日期间制造的部分PISEN牌移动电源，六款产品共计11860个。",
+              "heading": "品胜召回1.18万个充电宝，快查你手里那款在不在",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://www.nbd.com.cn/articles/2026-11-29/4662238.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "淘宝新一轮消费券27日晚20点生效，家电数码券无门槛；11月26日硬件行情显示多款CPU刷新史低（锐龙9600X 923元、9850X3D 2559元），但显卡仍处高位，抖音3000-300券继续可用。",
+              "heading": "双十二明晚开启，装机等等党可以蹲一波",
+              "imageUrl": null,
+              "insight": null,
+              "links": [
+                "https://bbs.hupu.com/644223278.html"
+              ],
+              "videos": []
+            },
+            {
+              "body": "猫眼数据显示，2026年贺岁档（11月27日—12月31日）总票房破亿元，《魔法秘境》《泥面人》《饥饿游戏：收获日出》暂列前三；全国微短剧累计用户规模突破8.5亿，市场迈入千亿量级。",
+              "heading": "贺岁档票房破亿，微短剧用户突破8.5亿",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "据报道，杭州娃哈哈下沙基地多条生产线于11月13日左右陆续停工，有知情人士称停产或与原材料供应有关。",
+              "heading": "娃哈哈下沙基地多条生产线停工，称或与原材料供应有关",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "body": "11月底气温走低，户外跑步、力量训练前把热身做足，关节和肌肉在低温下更容易拉伤；练完及时添衣，别仗着一身汗吹冷风。",
+              "heading": "天冷了，健身一句话：热身做足再上强度",
+              "imageUrl": null,
+              "insight": null,
+              "links": [],
+              "videos": []
+            }
+          ],
+          "key": "life",
+          "title": "生活情报"
+        },
+        {
+          "items": [
+            {
+              "body": "据B站UP主“芝士华莱士”《显卡日报》11月9日数据，闲鱼50系平均成交价自10月27日历史大顶以来连续下跌11天，但跌幅逐渐收窄，高端卡出现企稳迹象；5090D 32G二手成交价33333元，单日反涨1683元。",
+              "heading": "显卡过山车：10月暴涨后，闲鱼50系连跌11天",
+              "imageUrl": "https://static.tweaktown.com/news/7/8/78405_503_msi-to-jack-up-prices-of-its-geforce-and-radeon-graphics-cards-soon.jpg",
+              "insight": "跌的是炒货情绪，不是产能：上游把产能优先给了利润更高的AI算力，消费级显卡拿的是剩下的——所以这波回调是情绪回吐，价格中枢短期内回不到史低。",
+              "links": [
+                "https://news.mydrivers.com/1/1164/1164487.htm",
+                "https://post.smzdm.com/p/ae65xr43/"
+              ],
+              "videos": []
+            },
+            {
+              "body": "11月9日数据显示，RTX 5080全网最低价14249元（抖音渠道），单日跌1000元，但仍比历史低价7700元高出近八成，是建议零售价8299元的约1.7倍；闲鱼二手5080成交价约12300元，逆势上涨100元。",
+              "heading": "5080仍比史低高近八成，“降价”只是从天上掉回半空",
+              "imageUrl": null,
+              "insight": "别被“大降价”标题骗了：比的锚点不同结论完全不同——跟10月底的峰值比是降了，跟去年比还是贵了一大截；刚需看A卡中端，非刚需现在真不是装机的时候。",
+              "links": [
+                "https://news.mydrivers.com/1/1164/1164487.htm"
+              ],
+              "videos": []
+            },
+            {
+              "body": "V2EX二手交易区近日一则帖子：国行iPhone 13 128G墨绿色暂定1000元出，去年换过第三方电池、可退ID，走闲鱼交易。",
+              "heading": "二手手机稳流通：国行iPhone 13 128G约1000元挂出",
+              "imageUrl": null,
+              "insight": "二手3C是闲鱼最稳的品类：手机换代快、保值有锚，千元档iPhone一直是学生党的硬通货——买这类机器重点看电池和ID是否可退，别只盯着价格。",
+              "links": [
+                "https://m.tb.cn/h.jnD05vf?tk=5P2D6gNjYQF",
+                "https://www.v2ex.com/amp/t/1259120"
+              ],
+              "videos": []
+            },
+            {
+              "body": "11月26日硬件行情：抖音3000-300券继续可用，淘宝消费券已生效，刚需可蹲双十二；但内存仍处高位，DDR5 48G×2最低8639元，固态是当日唯一整体上涨的品类，PCIe 4.0 2TB最低1599元。",
+              "heading": "捡漏风向：双十二加平台券是窗口，但内存固态还在涨",
+              "imageUrl": null,
+              "insight": "存储涨价和显卡涨价是同一根藤：AI抢走了HBM产能，挤占了消费级显存和内存颗粒——捡漏要分清是“情绪回落的便宜”还是“产能挤压的贵”，后者短期内等不到降价。",
+              "links": [
+                "https://bbs.hupu.com/644223278.html"
+              ],
+              "videos": []
+            }
+          ],
+          "key": "xianyu",
+          "title": "闲鱼风向标"
+        },
+        {
+          "items": [
+            {
+              "body": "11月24日发布的4小时22分钟对谈里，孙宇晨聊了怎么用AI：先把饮食、训练、经历记下来喂给AI，让它先了解你再问策略；普通人能做的AI生意包括数据清洗标注、Token中转、全球支付；选方向要用“开图”思维——先多看一百个选择再决定。",
+              "heading": "孙宇晨×邵艾伦：4小时对话，AI时代普通人怎么抓机会",
+              "imageUrl": null,
+              "insight": "这期最值得偷的方法论只有一句：把自己变成AI能读懂的数据集——经历、条件、兴趣、目标先写下来，再让不同的AI帮你想策略，做过再把结果补回去迭代；“认知决定命运”听着像鸡汤，落到这个操作上才是真东西。",
+              "links": [
+                "https://www.jxxy.net/ai/articles/2026-sun-justin-alan-shao-ai-opportunity-talk-six-takeaways-2108763050983718976/"
+              ],
+              "videos": [
+                {
+                  "title": "孙宇晨×邵艾伦 4小时完整对谈",
+                  "url": "https://x.com/AlanShao111/status/2108406850727076182/video/1"
+                }
+              ]
+            },
+            {
+              "body": "OKX Orbit 11月27日整理的深度访谈：孙宇晨看空BTC（认为AI和量子计算是真实威胁，市场严重低估），但底仓没动；ETH在3600—4000区间减了八九成、只剩2成仓，至今没买回；纳指中线微微看空但还没做空；最看好AI应用，尤其是AI健康管理。",
+              "heading": "孙宇晨最新访谈：看空BTC但底仓没动，最看好AI应用",
+              "imageUrl": null,
+              "insight": "观点和仓位可以不一致，这才是职业玩家的分仓思维：底仓是信仰和长期头寸，进攻仓才是观点的表达——普通人最容易犯的错，是把一句“看空”直接翻译成“全卖了”。",
+              "links": [
+                "https://www.okx.com/es-la/orbit/insight/90517535699456"
+              ],
+              "videos": []
+            },
+            {
+              "body": "11月23日播出的闭门对谈直面争议：区分底仓与进攻仓位、冷静执行逃顶，聊AI赛道判断和个人成长打法，也首度回应舆论纠纷。",
+              "heading": "《黄金时代》金明对话孙宇晨：拆解逃顶思路与成长打法",
+              "imageUrl": null,
+              "insight": "值得看的不是结论，是“逃顶”这件事的操作细节：提前分好底仓和进攻仓、按纪律执行，而不是靠临场判断——纪律的价值只在极端行情里才看得出来。",
+              "links": [],
+              "videos": [
+                {
+                  "title": "《黄金时代》金明对话孙宇晨",
+                  "url": "https://m.weibo.cn/2/detail/5368554281238631?utm_source=local"
+                }
+              ]
+            },
+            {
+              "body": "英伟达CEO黄仁勋本周二先参加美国众议院委员会闭门质询，周四公开出席参议院银行委员会听证会，议题涉及美国在AI领域的竞争优势及出口管制；标普全球评级已将英伟达信用评级列入负面观察名单。",
+              "heading": "黄仁勋本周连赴国会听证，英伟达评级被列入负面观察",
+              "imageUrl": null,
+              "insight": "AI叙事正在从“能涨多高”变成“值不值这么多钱”：一边是国会要问AI烧钱的回报，一边是评级机构盯着债务——华盛顿的态度会直接给全球AI股定价，持有相关资产的人这周别只看K线。",
+              "links": [
+                "https://finance.sina.cn/2026-11-29/detail-inkakuah4181931.d.html"
+              ],
+              "videos": []
+            }
+          ],
+          "key": "figures",
+          "title": "名人事件"
+        }
+      ]
     }
   }
 }
