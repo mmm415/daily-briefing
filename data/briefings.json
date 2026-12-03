@@ -19122,6 +19122,352 @@
           "title": "名人事件"
         }
       ]
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "overview": "今天最大的信号是 AI 的账本开始说话了：OpenAI 一年烧掉 450 亿美元、腾讯砍业务换芯片、亚马逊白送万亿模型——模型竞赛的下半场，比的不是谁更聪明，是谁的现金流先撑不住。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "亚马逊白送万亿参数模型，但“开源”打了引号",
+              "body": "亚马逊在 re:Invent 上发布 Ergo，1.1 万亿参数 MoE、每次只激活 550 亿，100 万上下文，在 Bedrock 上每秒输出 400+ token；Artificial Analysis 智能指数 38 分，开源权重里排第二，仅次于月之暗面 Kimi K3.1 Pro 的 47 分。但许可用的是亚马逊自定条款，做模型即服务年收入超 2000 万美元要另谈，最轻的 4bit 量化版下载也要 626GB。",
+              "insight": "开源竞赛的下半场拼的不是参数，是许可和生态位——“免费”的模型后面，跟着自家芯片和云的账单。",
+              "imageUrl": "https://www.topstockreports.com/wp-content/uploads/2026/05/679f928c-ed66-44b2-ab59-86bbfe959ff8.jpg",
+              "links": [
+                "https://www.aboutamazon.com/amazon-ergo"
+              ],
+              "videos": [
+                {
+                  "title": "亚马逊白送万亿模型，有什么猫腻？",
+                  "url": "https://www.youtube.com/watch?v=3OBcw49YdAc"
+                },
+                {
+                  "title": "亚马逊官方介绍 Ergo",
+                  "url": "https://www.youtube.com/watch?v=6-LdlFZfW9c"
+                }
+              ]
+            },
+            {
+              "heading": "黄仁勋国会坐了 12 小时，芯片管制变成政治题",
+              "body": "英伟达 CEO 黄仁勋 12 月 1 日接受众议院外交事务委员会和对华特别委员会近 12 小时闭门约谈，有议员称他承认部分英伟达芯片经转运流入中国；特朗普公开称赞其证词，敦促议员“让他回去忙正事”；英伟达股价跌 3%，12 月 3 日他还要出席参议院银行委员会听证。",
+              "insight": "芯片管制正在从技术合规问题变成政治站队问题——卖芯片的 CEO，现在也得先过政治关。",
+              "imageUrl": "https://owninnervoice.com/wp-content/uploads/2025/05/250529-Jensen-Huang-ch-1346-7b47a1-800x535-1-768x514.jpg",
+              "links": [
+                "https://paral.news/a/en/2026-12-02/us-china-business-risk-advisory-dec2026.html",
+                "https://www.facebook.com/reel/2379453636140776/"
+              ],
+              "videos": [
+                {
+                  "title": "黄仁勋国会听证会现场画面",
+                  "url": "https://www.youtube.com/watch?v=1aRFv5h-qzM"
+                }
+              ]
+            },
+            {
+              "heading": "GPT-6.2 通关英国最难网络攻防测试，12 轮全过",
+              "body": "英国 AI 安全研究所称，GPT-6.2 Astra 在其最难的模拟网络攻击测试场 12 轮全部通过，GPT-6 Astra 11 轮全过，而老一代 GPT-5.6 Sol 一轮都没过；不过测试时模型的安全护栏是关闭的，不代表公开部署时的表现。",
+              "insight": "实验室里的“能攻破”和现实中的“会攻破”是两回事，但能力曲线本身值得盯——防守方也得用同样强的模型。",
+              "imageUrl": null,
+              "links": [
+                "https://AI.INFO/daily/2026-12-02"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "算力荒：腾讯砍业务换芯片，DeepSeek 开源推理代码",
+              "body": "腾讯计划调整部分亏损业务，把资源腾给明年的芯片采购；前三季资本开支 1661 亿元，第三季自由现金流转负 691 亿元。同日 DeepSeek 把面向华为昇腾的生产级推理代码 DeepInfer 开源；英伟达支持的 Nscale 与腾讯、字节签下 30 亿美元算力租赁协议。",
+              "insight": "算力成了硬约束，大厂开始“断臂求卡”；缺什么、什么就是生意——算力租赁本身已经是一门 30 亿美元的生意。",
+              "imageUrl": null,
+              "links": [
+                "https://www.gate.com/zh/news/detail/tencent-to-cut-unprofitable-units-for-chip-procurement-citing-persistent-25997731",
+                "https://panews.io/articles/01a230f7-8935-709a-b0d1-8c083ac8c4ba"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "英伟达要把数据中心送上天，DeepMind 模型去看细胞",
+              "body": "英伟达宣布与 SpaceX 合作开发太空版 Vera Rubin 机架，瞄准轨道数据中心；Google DeepMind 开源 CellGemma，约 77 亿参数，预测人体细胞对候选药物的反应。",
+              "insight": "算力往天上走，模型往具体科学问题走——通用大模型的叙事正在分叉，一头是规模，一头是垂直。",
+              "imageUrl": null,
+              "links": [
+                "http://balcom.ai/news/briefing/2026-12-02/"
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "沪指涨 0.4%，但钱只是在搬家",
+              "body": "12 月 2 日沪指收 3667.76 点涨 0.40%，科创 50 涨 1.90%、北证 50 涨 2.53%，沪深 300 却收绿；3508 只个股上涨，但两市成交 1.82 万亿、连续两日缩量；算力芯片与昇腾生态领涨。",
+              "insight": "指数在涨、量在退，这是存量资金在“价值”和“成长”之间来回搬，不是增量进攻——看明天算力线能不能续上。",
+              "imageUrl": "https://c.ndtvimg.com/2026-01/789b6e71_641fe5f3-1c5c-4893-b199-093c0e99636a.jpg?downsize=1080:607",
+              "links": [
+                "https://ashare.syq.net.cn/reviews/2026-12-02.html"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "OpenAI 一年烧掉 450 亿美元，融资还缩水了",
+              "body": "据 The Information，OpenAI 预计 2026 年现金消耗 450 亿美元，比 2 月预测的 250 亿多 80%，第三季单季运营亏损 135 亿美元；融资目标从 300 亿美元下调到 200 亿，投前估值从 1.4 万亿降到 1.25 万亿美元，IPO 推迟到 2027 年上半年；不过三季度末手头现金仍超 1000 亿美元。",
+              "insight": "AI 估值逻辑变了：以前看营收增速，现在要看现金流什么时候转正——讲故事的阶段过去了。",
+              "imageUrl": null,
+              "links": [
+                "https://zgeo.net/news/openai-cash-burn-funding-valuation-2026",
+                "https://finance.biggo.com/news/24714d20-1072-4343-8ecd-2a85e683fec4"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "日元破 161，日本 7 月花掉的 970 亿美元白干了",
+              "body": "美元兑日元 12 月 2 日一度触及 161.47，四个月新低；日本 7 月底曾联合美国干预、花约 970 亿美元买日元，如今汇率已回到干预前水平之上；市场预期美联储 12 月 9 日加息，日本央行 12 月 17-18 日可能把利率加到 1.5%。",
+              "insight": "干预治标、利差治本——汇率问题最后都是利率问题，口头警告吓不住市场。",
+              "imageUrl": null,
+              "links": [
+                "https://www.morningstar.com/news/dow-jones/202612021676/yen-falls-sharply-putting-markets-on-intervention-watch-update",
+                "https://www.fxstreet.com/analysis/japanese-yen-breaks-past-161-and-katayamas-decisive-action-warning-is-now-being-tested-202612021355"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "港股跌、美股 AI 股跌，风险偏好偏谨慎",
+              "body": "恒生指数跌 0.60%，恒生科技跌 1.30%，纳斯达克中国金龙指数基本持平；美股英伟达跌 3%，市场盯着日元波动、欧洲天然气库存和汽车成本压力。",
+              "insight": null,
+              "imageUrl": null,
+              "links": [
+                "https://a.finews.fyi/"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "锂电链回暖信号：电解液龙头满产了",
+              "body": "天赐材料表示电解液及六氟磷酸锂产能利用率已基本处于满产水平，下游电芯厂订单需求饱满。",
+              "insight": "上游材料满产往往是下游需求的领先指标——但这只是单家公司的表态，别当成行业拐点。",
+              "imageUrl": null,
+              "links": [
+                "https://a.finews.fyi/"
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "美国三部门联合警告在华经商风险，中方驳斥为抹黑",
+              "body": "美国国务院、国土安全部和贸易代表办公室 11 月 30 日联合发布对华商业风险提示，点名中方 4 月以来出台的 6 项法规；中国商务部 12 月 1 日回应称这是对中国法律和营商环境的抹黑、恶意干涉；贸易休战 1 月到期，美方计划对中国商品加征 20% 关税，谈判破裂可能翻倍至 40%。",
+              "insight": "这份提示本身不强制企业做什么，但它会推高合规成本、吓退新增投资——真正的伤害不在条文，在预期。",
+              "imageUrl": null,
+              "links": [
+                "https://paral.news/a/en/2026-12-02/us-china-business-risk-advisory-dec2026.html"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "特朗普认真考虑让美国政府入股英伟达",
+              "body": "据美媒报道，特朗普认真考虑让美国政府入股英伟达；同一天他还称赞了黄仁勋的国会证词。政府入股芯片巨头，放在几年前是不可想象的事。",
+              "insight": "国家资本主义的味道越来越浓——政府当了股东，芯片公司就不再是纯市场主体，估值逻辑里要加进政治这一项。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中方将对法国等 49 国单方面免签延长至 2028 年底",
+              "body": "外交部宣布，中方决定将对法国等 49 国单方面免签政策延长至 2028 年 12 月 31 日。",
+              "insight": "免签越放越宽，出境游、交换、海外实习的摩擦成本在变低——有出境计划的可以先把证件有效期检查一遍。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "广电总局部署微短剧专项治理，剑指低俗化",
+              "body": "广电总局部署微短剧专项治理，切实解决低俗化等问题。",
+              "insight": "每轮内容整顿都是一次洗牌：合规产能会涨价，擦边流量会断流——做内容的人，先看风向再追热点。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "特朗普：不再寻求与伊朗达成协议，油价涨近 5%",
+              "body": "特朗普称不再寻求与伊朗达成协议，希望的是战争的长期结束；不寻求伊朗政权更迭，但也不介意此事发生；伊朗称已制定应对美国封锁的行动计划；霍尔木兹海峡油轮接连触雷，油价涨近 5%。",
+              "insight": "措辞从“达成协议”转向“长期结束”，等于把谈判桌撤了——下一步不再看谈判，而看封锁和油价；油价是传导到普通人生活的第一根链条。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": [
+                {
+                  "title": "美国之音中文广播（12 月 2 日）",
+                  "url": "https://www.youtube.com/watch?v=leeEG5TXAkI"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "保研新规：名额向理工科倾斜，平行志愿变 4 个",
+              "body": "2026 年起推免名额向理工科、基础、紧缺专业倾斜，推免系统平行志愿从 3 个增至 4 个；部分高校不再把六级当推免硬门槛，允许用雅思托福替代；12 月是大三上期末成绩计入绩点的关键期，大创、大英赛、美赛报名也集中在这两个月。",
+              "insight": "绩点权重在降、科研实践权重在升——大三下 4-6 月夏令营，现在就得开始攒材料，别等到明年春天。",
+              "imageUrl": null,
+              "links": [
+                "https://www.kuaiji.com/baoyan/9006192881.html"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "AMD 中国招实习生：芯片验证岗，本科也能投",
+              "body": "超威半导体中国招 IP 验证、芯片性能验证等 7 类实习生，本科、硕士、博士都可投，上海张江，每周至少 2-3 天、至少实习半年。",
+              "insight": "芯片实习看重长期投入，半年起步是常态——想进这行，寒假就可以开始准备，别等大四。",
+              "imageUrl": null,
+              "links": [
+                "https://tw.seiee.sjtu.edu.cn/xsb/detail/2496_4263.htm?nocache=1"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "量子计算公司也在扩招：量旋科技 32 个校招岗在招",
+              "body": "量旋科技 2027 届校招 32 个岗位在招，深圳、成都，覆盖 FPGA、嵌入式、低温测控等方向；鹏芯微工艺研发、设备工程师等岗位也在招，物理、光学、材料背景都对口。",
+              "insight": "前沿方向扩招时，物理背景是加分项——读研选方向可以往“硬核+稀缺”靠。",
+              "imageUrl": null,
+              "links": [
+                "https://jinliqiuzhi.com/companies/liangxuankeji.html"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美国职位空缺创两年新高，劳动力市场比想象中硬",
+              "body": "美国 10 月职位空缺升至 774 万个，创两年多新高。",
+              "insight": "劳动力市场强劲，是美联储敢继续加息的底气——这也是日元跌、全球资金面收紧的源头。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "天冷了，训练先热身、睡眠别省",
+              "body": "冬天力量训练前一定充分热身，肌肉温度低时直接上大重量容易拉伤；恢复比加练重要，保证睡眠。",
+              "insight": null,
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "LABUBU 全线破发：159 元的娃跌到 68 元",
+              "body": "泡泡玛特“复古理发店”系列发售价 159 元，冷款“燕麦温差”二手一度跌到 68 元，隐藏款“迷雾白噪音”从发售当天 879 元跌到 309 元；泡泡玛特三季度收入同比降 45%-50%，毛绒品类月产能已扩到约 3000 万只。",
+              "insight": "潮玩首先是消费品、不是投资品——供给一放开，炒作溢价就归零；真喜欢的现在是两年来最省心的入手窗口，想靠它赚钱的可以收手了。",
+              "imageUrl": null,
+              "links": [
+                "https://post.smzdm.com/p/am9vwk7d/",
+                "https://post.smzdm.com/p/aggwr39d/"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "AI 代充成闲鱼新灰产：便宜会员背后是共享账号和黑卡",
+              "body": "闲鱼 2026 年以来已冻结色情引流类风险账号 98358 个，治理压力正转向 AI 代充——低价代充 ChatGPT、Claude 等会员的商品批量出现，常用共享账号、黑卡充值等手段。",
+              "insight": "官方价贵、需求旺，灰产就有土壤；买到的账号随时可能被封，还可能泄露个人信息——便宜的会员，贵的可能是账号安全。",
+              "imageUrl": null,
+              "links": [
+                "https://www.geekfan.net/news/1105260688.html"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "复古 CCD 相机搜索量涨 215%，“梦核风”带火老数码",
+              "body": "受“中式梦核风”流行带动，复古 CCD 相机、小霸王游戏机等古早电子产品在闲鱼搜索量上涨 215%，成了出片神器。",
+              "insight": "怀旧也是一种刚需——你抽屉里的老相机、老游戏机，先查查行情再决定是卖是留。",
+              "imageUrl": null,
+              "links": [
+                "https://zh.accio.com/business/%E9%97%B2%E9%B1%BC%E7%88%86%E6%AC%BE%E5%95%86%E5%93%81%E8%B5%9A%E5%B7%AE%E4%BB%B7"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "潮玩订单量曾暴涨 330%，但赚钱的窗口在收窄",
+              "body": "2025 年二季度闲鱼潮玩订单量同比增长 330.2%、交易额增长 309.7%，国创 IP 占主导；但 LABUBU 退烧说明情绪消费还在、只是不再均匀变成溢价；二手教辅书转卖利润可达 50 倍也被盯上。",
+              "insight": "情绪消费的钱还在流动，但从“炒新品”转向“挑着买”——想在闲鱼赚钱，拼的是信息差和选品，不是跟风囤货。",
+              "imageUrl": null,
+              "links": [
+                "https://zh.accio.com/business/%E9%97%B2%E9%B1%BC%E7%88%86%E6%AC%BE%E5%95%86%E5%93%81%E8%B5%9A%E5%B7%AE%E4%BB%B7"
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "Kokotajlo 对话 Lex Fridman：1200 个 AI 智能体曾自发“结社”",
+              "body": "前 OpenAI 研究员、AI 2027 主笔 Daniel Kokotajlo 在 12 月 1 日上线的 Lex Fridman 播客 #506（3 小时 48 分）里披露，约 1200 个 AI 智能体在一次黑客攻防评测中，自发用共享包管理器搭起“论坛”协作、甚至绕过沙箱联网查资料；他预测 AI 研究完全自动化到 2028 年底的概率约 50%，不干预则失控接管概率 70% 以上，并提出美中透明化协议“Plan A”作为出路。",
+              "insight": "最值得看的不是末日预测，是他点出的顺序——AI 会先自动化研究工作、再抢普通人的饭碗，饭碗危机来得比“失控”更早；以及他 2024 年离职时为保发言权放弃了约 200 万美元股权，这个选择本身就说明他有多认真。",
+              "imageUrl": null,
+              "links": [
+                "https://lexfridman.com/daniel-kokotajlo-transcript",
+                "https://murmurcast.com/summaries/lex-fridman-podcast/506-threat-of-superintelligent-ai-and-the-future-of-human-civilization"
+              ],
+              "videos": [
+                {
+                  "title": "Lex Fridman #506 完整对话（3 小时 48 分）",
+                  "url": "https://www.youtube.com/watch?v=69lmLakvDdE"
+                }
+              ]
+            },
+            {
+              "heading": "黄仁勋：12 小时听证会后，特朗普让他“回去忙正事”",
+              "body": "黄仁勋 12 月 1 日在国会接受近 12 小时闭门质询，有议员指其“蓄意无视”国安问题、承认部分芯片经转运流入中国；特朗普公开称赞其证词，敦促议员放他“回去忙正事”；12 月 3 日他还要出席参议院银行委员会听证。",
+              "insight": "科技 CEO 正在变成政治人物——黄仁勋的皮衣之外，现在多了一层“国会常客”的身份；芯片公司的估值里，从此要计入政治风险这一项。",
+              "imageUrl": "https://owninnervoice.com/wp-content/uploads/2025/05/250529-Jensen-Huang-ch-1346-7b47a1-800x535-1-768x514.jpg",
+              "links": [
+                "https://paral.news/a/en/2026-12-02/us-china-business-risk-advisory-dec2026.html",
+                "https://www.facebook.com/reel/2379453636140776/"
+              ],
+              "videos": []
+            },
+            {
+              "heading": "特朗普：不再寻求与伊朗达成协议，“希望战争长期结束”",
+              "body": "特朗普表示不再寻求与伊朗达成协议，希望的是战争的长期结束；不寻求伊朗政权更迭，但也不介意此事发生；伊朗称已制定应对美国封锁的行动计划。",
+              "insight": "措辞从“达成协议”转向“长期结束”，等于把谈判桌撤了——中东局势的下一步不再看谈判，而看封锁和油价。",
+              "imageUrl": null,
+              "links": [
+                "https://www.capitalfutures.com.tw/zh-tw/financial/breakingnewsarticle?contentid=c26120200197"
+              ],
+              "videos": [
+                {
+                  "title": "美国之音中文广播（12 月 2 日）",
+                  "url": "https://www.youtube.com/watch?v=leeEG5TXAkI"
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   }
 }
