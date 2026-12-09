@@ -21200,6 +21200,475 @@
           ]
         }
       ]
+    },
+    "2026-12-09": {
+      "overview": "今天最大的信号是 AI 开始按流水和成本算账了：视频生成价格被打到三成、OpenAI 营收牵动全球算力股、顺差创新高又把贸易摩擦推到台前——赚钱的机会在降本和交付里，不在追热点里。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "阿里 HappyWan：45 秒直出，价格打到字节三成",
+              "body": "12月8日阿里发布视频生成模型 HappyWan，单次原生生成最长45秒、最多70个参考素材，API标准版480P/720P/1080P每秒0.3/0.6/1.2元，45秒1080P约54元；字节 Seedance 2.5同档约每秒3.74元。已上线千问App、阿里云百炼。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "IT之家：HappyWan单次直出45秒，API最低每秒0.3元",
+                  "url": "https://www.ithome.com/1/038/316.htm"
+                },
+                {
+                  "label": "凤凰网科技：45秒1080P只要54元",
+                  "url": "https://tech.ifeng.com/c/8ygyme8gg55"
+                }
+              ],
+              "videos": [],
+              "insight": "阿里没有抖音式流量闭环，只能做低价“开放批发商”抢第三方工作流入口——价格战打的是生态位；做AI短剧/广告副业生成成本降了，但实测45秒片约等40分钟，排队成了新瓶颈。"
+            },
+            {
+              "heading": "生数科技 Vidu S3 全面开源：消费级显卡实时跑1080P",
+              "body": "12月7—8日生数科技在GitHub、Hugging Face、ModelScope开源实时流式视频模型Vidu S3三款权重与代码，5个月从540P升到1080P，宣称消费级多卡GPU可实时输出。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "腾讯新闻：国产实时视频模型开源",
+                  "url": "https://news.qq.com/rain/a/20261208A0ESL000"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "智元精灵G2进华天科技芯片封测产线并线",
+              "body": "12月8日智元首批精灵G2人形机器人在华天科技南京工厂芯片测试车间并线投产，做料盘上料、空盘补给、下料，不改原产线布局；此前已进长电科技临港产线试运行。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "36氪：具身智能落地芯片封测",
+                  "url": "https://36kr.com/newsflashes/4103283688130056"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Figure迎来最强对手？智元发布精灵G2",
+                  "url": "https://www.bilibili.com/video/BV1VW4g6QEVx/?spm_id_from=333.788.recommend_more_video.8"
+                }
+              ],
+              "insight": "机器人进厂难点不是能搬东西，而是跟上24小时节拍又不震坏芯片；封测多品种频繁换线，正是通用机器人比专用设备划算处，也是半导体+机器人交叉就业信号。"
+            },
+            {
+              "heading": "海光信息本月将发国产高端GPU“深算四号”",
+              "body": "12月8日财联社援引接近海光人士称，公司本月发布新一代国产高端GPU深算四号（DCU-4G），超节点综合性能有望对标国际主流旗舰，具体规格待正式发布。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "快科技：海光将发布深算四号",
+                  "url": "https://news.mydrivers.com/1/1171/1171744.htm"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "OpenAI营收口径打架，牵动AI硬件股",
+              "body": "OpenAI CFO披露Q3营收100亿美元、同比增140%—150%；但华尔街日报称其年化营收截至11月底约500亿美元、与9月底基本持平，低于Q4内部目标近20%。港股AI硬件股12月8日因此回暖。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：OpenAI回应营收，AI硬件股回暖",
+                  "url": "https://feng.ifeng.com/c/8ygth7QX9fy"
+                },
+                {
+                  "label": "IT之家：GPT-6.2反响平平",
+                  "url": "https://www.ithome.com/1/036/840.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "AI产业链定价锚从“模型多强”换成“流水多快”——市场买的已不是想象力，而是算力投入换回现金的证据。"
+            },
+            {
+              "heading": "英伟达占AI芯片78%，客户自研抢同一条产线",
+              "body": "华尔街日报12月7日图表：英伟达占2026年Q2先进AI芯片市场78%，博通11%；谷歌、AWS、微软、Meta、OpenAI均自研加速器且共用台积电产能、CoWoS封装与HBM，英伟达CoWoS占比预计2027年降至45.6%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "英伟达78%份额与客户自研抢产能",
+                  "url": "https://www.shashi.co/2026/12/nvidia-holds-78-of-ai-chips-as-google.html"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "政治局定调2027：扩内需+就业优先摆突出位置",
+              "body": "12月7日中央政治局会议分析研究2027年经济工作，提出扩大内需和就业优先摆突出位置，更加积极有效的财政政策、适度宽松的货币政策，努力稳住房地产、完善资本市场稳市机制。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "界面新闻：政治局会议与A股明年走向",
+                  "url": "https://www.jiemian.com/article/15417947.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "央视新闻联播：政治局召开会议分析研究2027年经济工作",
+                  "url": "https://tv.cctv.com/2026/12/07/VIDEtMLr6UOQixf2iBhiTuqj261207.shtml"
+                }
+              ],
+              "insight": "对大三学生最实际：明年钱优先往消费、就业、科技自立倾斜，选实习顺着被点名的赛道借力；但财政多了“有效”，钱会更挑项目，不是大水漫灌。"
+            },
+            {
+              "heading": "12月8日A股港股齐涨，超5200股飘红",
+              "body": "上证收3639.59点涨1.08%，深成指涨1.59%、科创综指涨3.70%，成交约1.56万亿元，人形机器人概念掀涨停潮；恒指涨0.9%报22552.78点。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "上海证券报：沪指涨逾1%",
+                  "url": "https://www.sohu.com/a/1101969416_120988576"
+                },
+                {
+                  "label": "凤凰网：港股收涨0.9%",
+                  "url": "https://feng.ifeng.com/c/8ygth7QX9fy"
+                }
+              ],
+              "videos": [],
+              "insight": "这一天涨的是政策预期+AI叙事修复，不是盈利突然变好；新手别把单日大涨当趋势，后续看量能承接和盈利兑现。"
+            },
+            {
+              "heading": "央行连续第25个月买黄金",
+              "body": "截至11月末黄金储备7894万盎司约2455吨，环比增64万盎司，连续25个月增持；外储33841亿美元降0.62%。11月金价单月跌约6.4%，央行仍较大规模买入。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：黄金储备连续25个月增加",
+                  "url": "https://finance.sina.com.cn/jjxw/2026-12-07/doc-inkcifni3430915.shtml"
+                },
+                {
+                  "label": "证券时报：外储与黄金储备",
+                  "url": "https://www.stcn.com/article/detail/4370691.html"
+                }
+              ],
+              "videos": [],
+              "insight": "央行买的是不依赖任何国家信用的保险，跟普通人追涨金条两回事，别把央行动向当跟买信号。"
+            },
+            {
+              "heading": "酷芯港股首日涨115.7%，认购4500倍",
+              "body": "视觉处理AI SoC厂商酷芯12月8日港股上市，发行价131.20港元收283港元涨115.7%，公开发售4515.73倍超额认购、一手中签率1%，产品用于无人机、AR眼镜。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "上海证券报：酷芯上市首日翻倍",
+                  "url": "https://stock.10jqka.com.cn/20261208/c682672504.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "赚钱冷水：AI漫剧爆款率仅约0.3%",
+              "body": "网易科技访谈六位从业者：红果每天上万部提交、约1500部上线、真正盈利约30部；平台分成从万播100元跌至4—5元，投流占成本约八成，精品剧每分钟约500元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "网易科技：每天上万部提交只有30部赚钱",
+                  "url": "https://www.163.com/tech/article/LBKNA4TD00098IEO.html"
+                }
+              ],
+              "videos": [],
+              "insight": "工具越便宜、入场越多、分成越薄——副业壁垒从会生成视频变成剧本和投流算账，只会点生成按钮赚不到钱。"
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "前11月贸易顺差1.16万亿美元，再创纪录",
+              "body": "海关总署12月8日公布11月出口增30.2%至4297.3亿美元、进口增41.8%，前11月累计顺差1.16万亿美元接近2025年全年纪录；集成电路出口金额同比增112.1%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "联合早报：首11个月顺差创历史新高",
+                  "url": "https://www.zaobao.com.sg/news/china/story20261208-10123381"
+                },
+                {
+                  "label": "经济日报：11月出口增30.2%",
+                  "url": "https://money.udn.com/money/story/5603/9926993"
+                }
+              ],
+              "videos": [],
+              "insight": "顺差越大越容易成谈判靶子：出口越强，欧美越有理由要求多买多开放或限制中国商品，强数据本身抬高摩擦概率。"
+            },
+            {
+              "heading": "中美贸易休兵1月10日到期，迈阿密G20成关键节点",
+              "body": "G20峰会12月14日起在迈阿密举行，美方称习近平将赴佛州与会、中方尚未确认；中美贸易休兵2027年1月10日到期，路透称华盛顿已提出针对所谓产能过剩的额外关税。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "转角国际：迈阿密G20牵动2027美中关系",
+                  "url": "https://udn.com/news/story/6809/9926398"
+                }
+              ],
+              "videos": [],
+              "insight": "最可能不是彻底谈拢而是再延几个月：美方要的农产品稀土可量化验收，中方要的芯片放松更难交付，筹码不对等。"
+            },
+            {
+              "heading": "中国批准2023年以来首批对美镓出口",
+              "body": "路透12月8日引知情人士称中国已批准首批对美镓出口，数量不足1吨，约在上月深圳中美元首会晤前后；镓锗锑管制暂停期已延至2027年1月27日。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "路透转载：首批对美镓出口",
+                  "url": "https://cpanel.mwcradio.com/news/articles/2026/dec/08/exclusive-china-approves-first-us-gallium-shipment-since-2023-sources-say/1561452/?refer-section=business"
+                }
+              ],
+              "videos": [],
+              "insight": "不足1吨更像政治信号而非供应恢复——最小批量验履约、保留收紧开关，半导体材料已成可分批发放的筹码。"
+            },
+            {
+              "heading": "中俄磋商+中德对话同周举行",
+              "body": "12月8日王毅同绍伊古主持中俄第二十一轮战略安全磋商；12月7日王毅同德国外长瓦德富尔举行第九轮中德外交与安全战略对话，同意以明年建交55周年密切高层交往。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "外交部：中俄举行战略安全磋商",
+                  "url": "https://www.mfa.gov.cn/zyxw/202612/t20261208_12075143.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "俄乌：乌方称一夜129架无人机来袭，7死49伤",
+              "body": "乌地方当局称12月7—8日俄袭击致7死49伤含6名儿童，波尔塔瓦州200多套公寓受损；乌空军称俄发射129架无人机，96架被击落或压制。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Kyiv Independent：俄袭击致7死49伤",
+                  "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "28届保研大概率整体提前，正式通知未出",
+              "body": "多校文件写明28届推免资格2027年7月底前确定、8月录取，现行是9月25日前推荐、10月25日前录取；教育部正式通知未公开，夏令营预推免排期无官方说法，过去24小时无新政策。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "2026保研新政策解读：28届提前到7月",
+                  "url": "https://baoyanjingyan.com/blog/baoyan-new-policy-2026"
+                }
+              ],
+              "videos": [],
+              "insight": "提前两个月压缩的是加分材料和第六学期成绩容错期——竞赛论文拖到暑假出结果，可能赶不上资格遴选。"
+            },
+            {
+              "heading": "EDA岗位：鸿芯微纳27秋招含成都岗",
+              "body": "聚合页显示鸿芯微纳2027届秋招含北京上海深圳成都，方向含EDA开发-STA/APR/SYN、产品验证、数字后端、3DIC共9个；页面截止信息冲突，须核官方公告。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "鸿芯微纳27秋招岗位汇总",
+                  "url": "https://www.hnlshs.com/jobs/99aaf696-623b-40ed-bd69-0d0fb7bf3a32"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "芯片验证/物理设计实习在招",
+              "body": "北大信研院杭州芯片验证实习生-AI方向招至2027年5月20日，要求硕士、SystemVerilog/UVM与Python；Cadence南京物理设计实习12月6日发布，做综合、布局、布线与AI设计优化。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "北大信研院芯片验证实习生",
+                  "url": "https://www.deizao.cn/index/index/shixixq/jobid/313641"
+                },
+                {
+                  "label": "Cadence南京物理设计实习生",
+                  "url": "https://www.internshipshq.com/internships/2505624977"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "成都本地芯片实习：版图150—200元/天",
+              "body": "成都束矽微电子模拟IC版图实习本科、6个月每周5天，相似岗150—200元/天，要求Cadence与CMOS基础；凌亚逻辑FPGA实习要求本科在校、至少3个月，熟悉Verilog优先。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "成都束矽微电子版图实习生",
+                  "url": "https://www.zhaopin.com/jobdetail/CCL1495608250J40924235008.htm?srccode=401901&data_identity=bb2c9e93edf44494a4fcefae8e087297"
+                },
+                {
+                  "label": "成都凌亚逻辑FPGA实习生",
+                  "url": "https://www.zhaopin.com/jobdetail/CC379341310J40919244613.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "成都日薪不高但能补工程履历；值不值得去看能否接触完整流程和上板调试，不只看日薪。"
+            },
+            {
+              "heading": "数码：魅蓝30发布899元起，星芒O1 Pro降至4799元",
+              "body": "魅族12月8日晚发布魅蓝30，899元起、12月12日全款预售，6.56英寸120Hz屏、Helio G99、8GB运存；华为子品牌星芒OSTA O1 Pro双12叠加国补后4799元起。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "快科技：魅蓝30仅899元",
+                  "url": "https://news.mydrivers.com/1/1171/1171842.htm"
+                },
+                {
+                  "label": "快科技：星芒O1 Pro降价4799元起",
+                  "url": "https://news.mydrivers.com/1/1171/1171571.htm"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身健康：流感流行季，生病别硬练",
+              "body": "11月至次年3月流感高发，建议接种疫苗、密闭场所戴口罩勤通风；专家提醒流感急性期过早高强度锻炼可能增加病毒性心肌炎风险，恢复应循序渐进。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "甘肃省疾控12月健康提示",
+                  "url": "https://gansu.gscn.com.cn/system/2026/12/04/013591508.shtml"
+                },
+                {
+                  "label": "流感流行季健身误区",
+                  "url": "https://m.dzplus.dzng.com/share/general/0/NEWS3840684KXLVGORIHMFQO"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "AI代充/成品号：便宜的更便宜，贵的更贵",
+              "body": "AiCheap周报9562条报价：Gemini Pro中位价降63%至¥37.5，ChatGPT Plus中位价¥89、成品号最低¥6.6，Muse成品号中位价¥5.5；Google AI Ultra 5x中位价涨47%至¥728。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [
+                {
+                  "title": "One video solves all ChatGPT subscription problems",
+                  "url": "https://www.bilibili.com/video/BV1esxK66ErX/"
+                }
+              ],
+              "insight": "普通版靠学生优惠和账号池拼价格，高阶版靠稀缺算力涨价；先分清买的是入口还是算力，低价成品号要承担封号掉线隐私风险。"
+            },
+            {
+              "heading": "二手显卡：3090四小时秒出，4070挂价月涨13.5%",
+              "body": "使用6年的RTX 3090以1350美元成交、4小时售出；闲鱼12月指数RTX 4070挂价中位数¥4425较11月涨13.5%，DDR4内存中位数¥170涨38.2%。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "24GB显存能跑本地AI让老旗舰多一层生产力价值；但挂价不等于成交价，非刚需追高易接在炒作最高点。"
+            },
+            {
+              "heading": "潮玩谷子：Labubu隐藏款回落，小卡跌进个位数",
+              "body": "Labubu隐藏款从数百上千元回落至两三百元，系列款跌至原价五到七折40多元可入手；70—80元档明星小卡跌到个位数，但闲鱼卡牌交易额同比增近两成。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "崩的是人为稀缺撑起的溢价不是兴趣本身；普货放量就从理财变回玩具，囤货前问：没有转手价还愿意买吗？"
+            },
+            {
+              "heading": "二手手机：iPhone 15、13挂价中位数回落",
+              "body": "闲鱼指数更新至12月8日：iPhone 15挂价中位数¥1929降8.9%，iPhone 13中位数¥923降7.7%，PS5中位数¥3194基本持平；挂价非成交价，混不同成色配件。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "捡漏不在标价最低而在成色电池拆修售后透明；不会验机时自营质检的确定性可能更值钱。"
+            },
+            {
+              "heading": "机会单列：闲鱼AI服务半年981.6万单",
+              "body": "闲鱼上半年AI服务交易981.6万单同比增157%，近500万人购买；AI编程建站订单增1732%、AI漫剧增1425%、AI PPT办公增264%。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "对大学生可复制的不是倒卖会员，而是把部署建站PPT工作流做成可交付服务；大厂卖工具，普通人赚省折腾时间的钱，靠交付和售后复购。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "马斯克做客Tim Pool：我们已身处奇点",
+              "body": "马斯克12月6日接受Tim Pool约94分钟访谈，称已进入奇点、递归自我改进加速，未来10—15年可能数十亿台机器人，5—10年进入普遍极高收入时代。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "腾讯新闻：马斯克Tim Pool访谈精炼版",
+                  "url": "https://news.qq.com/rain/a/20261208A0863200"
+                },
+                {
+                  "label": "新浪财经：访谈全文整理",
+                  "url": "https://finance.sina.com.cn/wm/2026-12-07/doc-inkcimuk6506234.shtml"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "马斯克最新访谈：数十亿机器人到来，人类还要工作吗？",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV1rBkDzqEnt/"
+                }
+              ],
+              "insight": "值得看的不是时间表准不准，而是财富逻辑变了：从亲自劳动转向拥有调度AI/机器人车队；但他也承认制造供应链才是丰裕瓶颈。"
+            },
+            {
+              "heading": "微软AI掌门苏莱曼：AI超工作但不会受苦",
+              "body": "苏莱曼在Fortune Brainstorm AI称AI likely 2027年、certainly 2028年超过多数数字知识工作；同时坚持当前AI不能受苦、不应获与人相同道德保护，批评Anthropic模型福利路线。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Fortune Brainstorm AI访谈报道",
+                  "url": "https://thefifthskill.com/no-you-cant-make-claude-or-chatgpt-suffer-microsofts-ai-chief-on-the-consciousness-debate/"
+                }
+              ],
+              "videos": [],
+              "insight": "能力强不等于有意识：别因AI会诉苦把它当人，也别因它没感情低估替代速度；要守住判断、责任和品味。"
+            },
+            {
+              "heading": "赵长鹏受访：不做AI竞品，只投去中心化AI",
+              "body": "赵长鹏12月8日接受MSB Intel采访称目前不会打造AI竞争产品，继续专注加密与金融科技，可能支持去中心化隐私的加密AI创业者；量子威胁可通过升级算法应对。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "PANews：赵长鹏暂不涉足AI竞品",
+                  "url": "https://cn.tradingview.com/news/panews:1d6e26200e3f9:0/"
+                }
+              ],
+              "videos": [],
+              "insight": "典型能力圈发言：有钱有流量也不下场做大模型，用投资买期权；先在懂的赛道形成优势再小仓位探索，比追热点稳。"
+            },
+            {
+              "heading": "格灵深瞳吴一洲：AI训练不出创造力",
+              "body": "12月8日凤凰网沙龙上吴一洲称创造力很难靠AI训练，有创造力的人借AI更好发挥，其他人借AI完善运营执行，工具改变做事方式不改变人的底色。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：吴一洲谈AI与创造力",
+                  "url": "http://original.ifeng.com/c/8yh8BcrE2ct"
+                }
+              ],
+              "videos": [],
+              "insight": "AI放大已有的问题意识审美积累，也让只会执行的人更可替代；差距在能不能提出好问题、判断好坏。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
