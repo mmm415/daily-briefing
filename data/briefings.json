@@ -23372,6 +23372,366 @@
           ]
         }
       ]
+    },
+    "2026-12-14": {
+      "overview": "今天最大的信号是 AI 从“拼模型”转向“拼管控与定价”：中国用昇腾百万颗和 DeepSeek 拟上市给国产 AI 定价，美国用租赁芯片、身份核验和实验室自律把能力关进笼子——谁能用、用在哪，比谁更聪明先决定赚钱机会。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "华为昇腾年出货破 100 万颗，华为营收有望首破 1 万亿",
+              "body": "徐直军在供应伙伴大会披露，2026 年昇腾 AI 芯片出货超预期破 100 万颗，未来五年望增 10 倍、算力近乎一年一代翻倍；同时坦言工艺差距与供应短缺仍是最大难题，鸿蒙设备已破 1 亿台。",
+              "imageUrl": "https://overclockers.ru/st/legacy/blog/413830/663974_O.png",
+              "links": [
+                {
+                  "label": "国产大模型加速适配昇腾生态",
+                  "url": "https://udn.com/news/story/7333/9937503"
+                }
+              ],
+              "videos": [],
+              "insight": "国产算力的胜负手不在单颗追平英伟达，而在超节点互联、800V 供电、液冷这套系统工程——对学物理的你，这是热、电、材料一起上桌的真问题。"
+            },
+            {
+              "heading": "DeepSeek 拟以 2500 亿美元估值冲科创板，概念股先涨停",
+              "body": "路透称 DeepSeek 计划 2027 年 2 月 6 日前递表科创板、年中挂牌，公司未回应；12 月 11 日九安医疗、航锦科技等概念股涨停，多数与 DeepSeek 无直接股权或业务。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "DeepSeek 上市传闻引发概念股躁动",
+                  "url": "https://www.163.com/dy/article/LE2E98710519DDQ2.html"
+                },
+                {
+                  "label": "2500 亿美元，中国 AI 第一次被全球定价",
+                  "url": "https://news.qq.com/rain/a/20261211A0CN1A00"
+                }
+              ],
+              "videos": [],
+              "insight": "这是中国前沿实验室第一次被公开市场定价，发行价会成为智谱、MiniMax 的估值锚；但概念股涨的是情绪，不是订单，新手别把传闻当业绩。"
+            },
+            {
+              "heading": "国模配国芯加速：Kimi、千问、智谱都来适配昇腾",
+              "body": "12 月 12 日昇腾开源软件大会上，Kimi K3.1 Pro 称已在昇腾超节点完成训练推理优化，DeepSeek 生产级推理已跑在昇腾 950DT，MiniMax、千问、智谱、阶跃也披露适配进展。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "Anthropic 主动踩刹车：内部模型能自己做研发，下一代训练推迟到 1 月",
+              "body": "Anthropic 把自动化 AI 研发风险从“低”上调为“不确定”，称内部 Model 7 已能端到端做出可上线的研发改进，下一代预训练推迟并加 14 天等待与安全签核。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Anthropic 延迟下一代模型周报",
+                  "url": "https://orrery.sorcerousmachine.com/2026-12-13-weekly/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "英伟达改卖为租、美国拟核验下载中国模型者身份",
+              "body": "黄仁勋向国会披露 Vera Rubin 系统对区域云只租不售、保留所有权并现场检查；众议院 TRACE 法案拟要求平台核实下载受关注国家公开模型的用户身份。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI 日报 12 月 13 日：英伟达租赁与 Anthropic 延迟",
+                  "url": "https://observatory.mgorsky.net/archive/651/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "宇树开源机器人技能库，6G 核心网中国方案被 3GPP 采纳",
+              "body": "宇树 12 月 11 日以 Apache 2.0 开源 Unitree RobotSkills，称无需采数据重训即可用编程 Agent 指挥机器人新任务；3GPP 波士顿会上中国企业主导的 3 项 6G 核心网方案成为标准基础文件。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "中央经济工作会议：明年财政更重“有效”，货币适度宽松",
+              "body": "12 月 9—10 日会议部署 2027 年：扩内需与就业优先并列，促进居民增收、优化以旧换新，财政“更加积极有效”、货币综合运用降准降息保持流动性充裕。",
+              "imageUrl": "https://ts2.tech/wp-content/uploads/2025/12/shanghai-stock-exchange-update-dec-21-2025-shanghai-composite-near-3900-as-policy-watch-meets-star-market-ai-ipo-boom-featured.jpg",
+              "links": [
+                {
+                  "label": "中央经济工作会议九大信号",
+                  "url": "https://www.163.com/dy/article/LDR2E1DR05199NPP.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "中央经济工作会议侧记（新华网视频）",
+                  "url": "https://vodpub6.v.news.cn/yqfbzx-original/20261212/2b373ee27da444db871f97e5126f03eb.mp4"
+                }
+              ],
+              "insight": "对新手的白话版：政策不靠猛灌水，而靠把钱花到能增收、能就业的地方；看机会先看收入端，别只盯补贴。"
+            },
+            {
+              "heading": "“稳市机制”首次写入中央经济工作会议，券商被指政策底已现",
+              "body": "中信建投 12 月 13 日解读称稳市机制从应急安排转向制度化，科技金融从工具扩容转向循环畅通；上周 A 股日均成交约 1.60 万亿元，环比降约 18%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中信建投解读：政策不确定性收敛",
+                  "url": "https://finance.sina.cn/2026-12-13/detail-inkczesv2003643.d.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "广东前 11 月外贸 10.81 万亿，全国首个破 10 万亿省份",
+              "body": "广东进出口同比增 25.7%、占全国 21.7%，进口增 43.4%，集成电路、电脑零部件进口分别增 49.9% 和 138.7%，AI 拉动明显。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "广东外贸首破 10 万亿",
+                  "url": "https://www.gd.gov.cn/gdywdt/ydylygd/content/post_4992679.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美联储 12 月加息 25 基点，欧英日央行本周也可能加息",
+              "body": "研报称美联储以 12 比 0 加息至 4.00%—4.25%，点阵图显示 2027 年或再加两次；欧洲、英国、日本央行本周决策，市场更关注明年路径。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "赚钱机会看“安装与陪跑”：闲鱼远程安装想要人数冲高",
+              "body": "12 月 13 日闲鱼服务扫描显示远程安装头部条目 52 人、35 人想要，PPT 代做、网站搭建新发量大但想要人数低；标价多为引流价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼服务市场研究 12 月 13 日",
+                  "url": "https://yunzhi.dev/post/ppgi3r3qxm30m"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "习近平赴迈阿密出席 G20，中美元首今年第四次会晤",
+              "body": "12 月 13 日上午习近平离京赴迈阿密出席 G20 第二十一次峰会，白宫称 15 日将设双边晚宴、不预期重大宣布，可能延长贸易休战并谈 AI。",
+              "imageUrl": "https://doralfamilyjournal.com/wp-content/uploads/2026/02/g20.jpg",
+              "links": [
+                {
+                  "label": "BBC 中文：迈阿密 G20 四大看点",
+                  "url": "https://app.storm.mg/article/11190408"
+                },
+                {
+                  "label": "白宫预告川习四会难有新进展",
+                  "url": "https://udn.com/news/story/6811/9936918"
+                }
+              ],
+              "videos": [],
+              "insight": "一年四会本身就是信号：大国关系进入高频管控期，成果不靠宣言靠不失控；贸易休战延不延，直接连着关税和农产品订单。"
+            },
+            {
+              "heading": "第十六届中国航展闭幕，签约约 2980 亿元",
+              "body": "12 月 13 日珠海航展闭幕，50 个国家和地区 1146 家企业参展，主展区接待 55.4 万人次，签约总值约 2980 亿元再创新高，低空经济与商业航天成焦点。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "南京大屠杀死难者国家公祭日，日本民众集会呼吁反省",
+              "body": "12 月 13 日南京举行国家公祭仪式，全国多地同步纪念；日本民众在东京新宿集会反对扩军、呼吁反省侵略历史，韩国济州团体也举行纪念仪式。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "中东部低温雨雪冰冻持续，多地除雪保供",
+              "body": "甘肃、湖北、河南、安徽等地降雪结冰，河南驻马店达暴雪级别，各地组织除雪融冰并监控供水管网防冻损。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "塞尔维亚军工厂爆炸致 13 死，胡塞称对沙特实施 5 次行动",
+              "body": "塞尔维亚贝尔格莱德郊区军工厂爆炸已致 13 人死亡、超 1700 人受伤，全国哀悼三天；也门胡塞武装称对沙特能源与港口等目标实施 5 次军事行动。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "数码降价：荣耀 700 到手 3199 元，一加 15 约 4273 元",
+              "body": "12 月 13 日中关村在线称荣耀 700 原价 3999 元叠补贴到手 3199 元，一加 15 活动价 5099 元叠满减补贴实付约 4273 元，vivo X300s 直降后约 3799 元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "荣耀 700 限时特惠",
+                  "url": "https://mobile.zol.com.cn/1283/12830386.html"
+                },
+                {
+                  "label": "一加 15 多重优惠",
+                  "url": "https://mobile.zol.com.cn/1283/12830546.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "半导体实习信号：2028 届工艺岗已在招，要求物理/材料背景",
+              "body": "拓荆科技沈阳工艺实习生面向 2028 年毕业、硕士博士在读，微电子材料物理化学优先，要做薄膜沉积 DOE 与表征；多家半导体设备厂也在招 2027 届实习。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "拓荆科技工艺实习生（2028 毕业）",
+                  "url": "https://www.linkedin.com/jobs/view/%E5%B7%A5%E8%89%BA%E5%AE%9E%E4%B9%A0%E7%94%9F%EF%BC%882028%E5%B9%B4%E6%AF%95%E4%B8%9A%EF%BC%89-%E2%80%94-%E6%B2%88%E9%98%B3-at-piotech-inc-4497914206"
+                }
+              ],
+              "videos": [],
+              "insight": "这正是你的赛道画像：薄膜、表征、数据分析是应用物理能直接迁移的技能，保研选方向时把这类岗位要求当清单倒推课程。"
+            },
+            {
+              "heading": "保研与就业：会议把就业优先与扩内需并列，AI 就业影响要监测",
+              "body": "中央经济工作会议提出扩大就业容量、优化结构，加强对人工智能就业影响的监测评估，支持创业带动就业。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：冬天雨雪天改室内力量，别用跑步机坡度硬凑",
+              "body": "低温冰冻天户外跑易滑倒，室内做深蹲、划船等大肌群力量加 20 分钟有氧即可，注意斜方肌代偿、肩胛先下沉再发力。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "二手显卡：RTX 4070 中位挂价 4425 元，涨 13.5%",
+              "body": "12 月闲鱼价格指数（13 天、1232 条挂牌）显示 RTX 4070 中位 4425 元、环比涨 13.5%，RTX 5060 中位 3110 元持平，PS5 中位 3200 元微涨。",
+              "imageUrl": "https://thechinabuy.com/wp-content/uploads/2026/07/What-is-Xianyu-768x576.png",
+              "links": [
+                {
+                  "label": "闲鱼 12 月价格指数",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "涨的不是游戏需求，是显存：AI 抢 HBM 挤压消费级显存，老卡按 GB 显存重新定价，垃圾佬的算法变了。"
+            },
+            {
+              "heading": "二手 iPhone 分化：15 跌 8.9%，13 涨 18%",
+              "body": "同指数显示 iPhone 15 中位约 1929 元跌 8.9%，iPhone 13 中位约 1180 元涨 18%，iPhone 17 中位 4314 元，Switch 中位约 812 元微跌。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "低价机涨、高价机跌，说明买家在降预算保刚需；卖旧机趁低端需求热，买新机等高端继续松。"
+            },
+            {
+              "heading": "矿卡 90HX 从 900 涨到 1800，破解失败价也不跌",
+              "body": "B 站视频带火 CMP 90HX 解锁叙事后闲鱼挂价翻倍，解锁被证伪后价格仍挺，买家转向双卡跑本地大模型。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "90HX 从 900 涨到 1800 全记录",
+                  "url": "https://post.smzdm.com/p/aggoqq97/"
+                }
+              ],
+              "videos": [],
+              "insight": "闲鱼最贵的从来不是硬件，是“可能解锁的期权”；期权证伪还不跌，说明真需求在本地跑模型的显存。"
+            },
+            {
+              "heading": "潮玩谷子溢价出清：隐藏款从数百上千回落到两三百",
+              "body": "投资界报道称 Labubu 隐藏款回落、明星小卡从七八十元跌到个位数，普通卡牌按斤甩，但稀有收藏卡与卡牌交易额仍涨。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "年轻人的二级市场为何崩盘",
+                  "url": "https://news.pedaily.cn/202611/572577.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "崩的是人为稀缺的溢价，不是兴趣本身；供给一放量，靠限量讲故事的品类最先被价格发现。"
+            },
+            {
+              "heading": "服务类最热是远程安装，PPT 代做新发多但想要少",
+              "body": "12 月 13 日扫描：远程安装头部 52 人想要，SPSS 远程安装 35 人；PPT 代做 7 天 13 页新发、最高想要仅 1 人。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "捡漏/套利看供需错位：供给扎堆的模板类已红海，能远程帮人跑通软件的服务还有价差。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "王强对话袁新意：当理性不再稀缺，提问比解题值钱",
+              "body": "北大 AI 创业与投资课上，真格基金王强与数学家袁新意对话，称 AI 让解题变便宜，稀缺的是好问题、好奇心、感性直觉与情绪稳定。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "虎嗅：王强对话袁新意全文摘编",
+                  "url": "https://www.huxiu.com/article/4913161.html"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：它把你的焦虑说反了——刷题式理性正在贬值，能定义问题、守住独立判断的人升值，这对保研选课题同样成立。"
+            },
+            {
+              "heading": "Hinton 最新访谈：大银行可能被 AI 攻垮，我把钱存在三家",
+              "body": "图灵奖得主 Hinton 在播客称 AI 发展比所有人预想都快，警告大规模失业与金融系统风险，主张外部监管进驻 AI 公司、中美在防失控上利益一致。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Hinton 访谈整理",
+                  "url": "https://info.datadowell.com/rgzn/0-1797159212345.html"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：他不是喊口号，是用分散存款这种行动给风险定价；听名人言论先看他自己下了什么注。"
+            },
+            {
+              "heading": "《时代》年度人物选 Anthropic CEO 阿莫迪：造 AI 的人也是喊刹车的人",
+              "body": "简报汇总称《时代》将 Dario Amodei 评为 2026 年度人物，理由是他既引领 AI 发展、也对风险发出最强警告；同周 Anthropic 刚推迟下一代训练。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "为什么值得看：年度人物选的不是最会卖模型的人，而是把“慢下来”做成公司决策的人——权力叙事从速度转向克制。"
+            },
+            {
+              "heading": "港科大校友会三场 AI 演讲：具身智能、AI 不是智能、把 AI 当劳动力",
+              "body": "沈向洋称具身 AI 是数字 AI 的自然下一步，诺奖得主 Geim 直言 AI 只是大语言模型、复杂度不及单个人脑，蚂蚁陈亮主张企业把 AI 当劳动力而非工具。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "港科大校友会三场 AI 演讲记录",
+                  "url": "https://medium.com/@zhen08/three-ai-talks-at-the-hkust-alumni-conference-e848736538c0"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：三个人吵的其实是同一件事的定义权——定义成工具、劳动力还是智能，决定预算、监管和你的岗位名称。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
