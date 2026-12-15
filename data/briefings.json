@@ -23732,6 +23732,496 @@
           ]
         }
       ]
+    },
+    "2026-12-15": {
+      "overview": "今天最大的信号是瓶颈在转移：AI 卡在电、管制和成本，国内政策卡在居民不敢借钱花钱——谁先解决真实约束，谁先赚钱；甘肃地震和中东封锁则提醒，尾部风险从不按日程表来。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "GPT-6.3 Astra 能看视频听声音，还能连干 24 小时",
+              "body": "OpenAI 12月11日发布 GPT-6.3 Astra，首次在该系列直接理解音频和视频，付费额度升至上代3倍，API 输入8美元、输出40美元/百万 token；持久推理模式可连续工作数小时至24小时以上，Terminal-Bench 4.1 得分67.3%。",
+              "insight": "模型竞争从“答得对不对”转向“能不能长时间独立干活”，成本和额度比跑分更决定普通人用不用得起。",
+              "imageUrl": "https://www.adodb.stream/sites/default/files/2024-11/microchip-hardware.jpg",
+              "links": [
+                {
+                  "label": "GPT-6.3 Astra 深度实测（掘金）",
+                  "url": "https://juejin.cn/post/7718358221707460635"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "AI 画电路板 PCB 实测：GPT-6.3 Astra（B站）",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV185yPzsEms/"
+                }
+              ]
+            },
+            {
+              "heading": "海光深算四号亮相，国产 GPU 拼整套系统",
+              "body": "海光信息12月14日发布新一代 DCU“深算四号”及超节点方案，多芯粒架构面向大模型训练与多智能体协作，目前客户送样和生态适配中，完整规格待12月15日大会公布。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "海光深算四号发布",
+                  "url": "https://stock.10jqka.com.cn/20261214/c682869313.shtml"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "英伟达 vs 华为：国产超节点背景讲解（YouTube）",
+                  "url": "https://www.youtube.com/watch?v=t4Xf7AuzUS8"
+                }
+              ]
+            },
+            {
+              "heading": "博通 AI 芯片收入暴增 245%，大模型厂商都在自研芯片",
+              "body": "博通2026财年第四季度 AI 半导体收入223亿美元、同比增245%，定制 XPU 占约75%；2027财年 AI 收入目标上调至1250亿美元，称五家美国前沿大模型厂商已全部与其合作。",
+              "insight": "通用 GPU 之外，头部厂商把芯片做成按自己模型定制的衣服，算力竞争从买卡转向自己设计卡。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "博通财报会要点",
+                  "url": "https://news.futunn.com/post/1006967313/the-xpu-wave-is-here-broadcom-earnings-call-highlights-strong?level=0&global_content=%7B%22promote_content%22%3A%22nn%3A1006967313%22%7D"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "博通 AI 营收暴增245%：XPU 挑战英伟达？（YouTube）",
+                  "url": "https://www.youtube.com/watch?v=4zYF-r-07pY"
+                }
+              ]
+            },
+            {
+              "heading": "美国拟把远程租算力也纳入管制",
+              "body": "美国2027财年国防授权法案草案拟要求：关注国主体通过云服务调用美国管辖下先进 AI 芯片、达到算力阈值须申请许可，商务部60天内出细则；草案仍在两院协商，未表决签署。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "远程算力管制草案报道",
+                  "url": "https://ee.ofweek.com/2026-12/ART-8480-2801-30716407.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "微软釜山 AI 数据中心卡在电网",
+              "body": "韩媒12月13日报道，微软釜山125MW 第三期 AI 数据中心未过电力系统影响评估，现有两期约85MW；传内部评估暂停扩建、转投日本，微软尚未公开确认。",
+              "insight": "AI 扩张的瓶颈越来越像电力和审批——有电的地方，才可能有下一座数据中心。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "微软釜山数据中心报道",
+                  "url": "https://news.cnyes.com/news/id/6692681"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "MiniMax 把模型记忆搬到便宜 SSD 上",
+              "body": "MiniMax 开源 MFlashKV，把推理 KV Cache 从昂贵 HBM 搬到 NVMe SSD：HBM 约220美元/GB、SSD 约1.25美元/GB；自测768并发时中位单 token 14.2毫秒，第三方尚未复现。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "MFlashKV 分析",
+                  "url": "https://hao.cnyes.com/post/283006"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股缩量普涨，科创50 独跌",
+              "body": "12月14日上证涨0.10%至3632.59点，深成指涨0.60%，创业板涨0.25%，科创50 跌1.10%；两市成交约1.49万亿元、缩量2247亿元，3743只个股上涨、1673只下跌。",
+              "insight": "指数没怎么涨、多数股票却涨，更像资金换仓轮动，还不能当成新一轮大涨的开始。",
+              "imageUrl": "https://ts2.tech/wp-content/uploads/2025/12/shanghai-stock-exchange-update-dec-21-2025-shanghai-composite-near-3900-as-policy-watch-meets-star-market-ai-ipo-boom-featured.jpg",
+              "links": [
+                {
+                  "label": "12月14日 A股收盘",
+                  "url": "https://www.finet.hk/newscenter/news_content/6b1f9d7a2308293ae80e1d5d"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "港股科技股反弹，南向净买入 50.69 亿港元",
+              "body": "12月14日恒指涨0.47%至22332点，恒生科技涨2.04%，大市成交1722亿港元；南向资金净买入50.69亿港元，汽车和科技较强、银行偏弱。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月14日港股收盘",
+                  "url": "https://www.newtimespace.com/en/finance/1469579.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "11月新增贷款 2200 亿元：企业借钱回暖，居民还在还债",
+              "body": "央行12月14日数据：11月新增人民币贷款2200亿元，企业贷款增4100亿元，住户贷款减3400亿元；M2 同比增7.1%，社融存量同比增7.0%。",
+              "insight": "企业多借钱是积极信号，但居民贷款还在减少，家庭消费和购房意愿仍偏谨慎——赚钱机会别押在居民加杠杆上。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "路透：11月信贷数据",
+                  "url": "https://www.reuters.com/markets/asia/chinas-new-yuan-loans-rebound-more-than-expected-policy-support-2026-12-14/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "央行连续补水：今日再做 5000 亿元买断式逆回购",
+              "body": "央行12月14日净投放630亿元隔夜资金，并宣布12月15日开展5000亿元6个月期买断式逆回购，保持银行体系流动性充裕。简单说不是发钱降息，是给金融体系水管稳压。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "央行公开市场操作",
+                  "url": "https://www.palimpsest.info/news/wire/event-b9b985b7cc5a2f328b7e4200/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中央财办详解：今年增速预计约 4.6%，就业优先单列",
+              "body": "中央财办12月14日称2026年经济增长预计4.6%左右，人均 GDP 破10万元，新动能贡献率超40%；2027年财政支出力争只增不减，货币适度宽松，就业优先单独强调并监测 AI 就业影响。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中央财办解读",
+                  "url": "http://news.cjn.cn/gnxw/202612/t5368631.htm"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "中央经济工作会议定调：2027 稳什么改什么（YouTube）",
+                  "url": "https://www.youtube.com/watch?v=j6A6H-Nz4x4"
+                },
+                {
+                  "title": "2027 经济工作如何发力（CCTV 新闻1+1，YouTube）",
+                  "url": "https://www.youtube.com/watch?v=Ja6NzUPh8fI"
+                }
+              ]
+            },
+            {
+              "heading": "2027 国补大概率延续，更偏服务和智能产品",
+              "body": "2026年以旧换新截至11月30日带动销售超2.2万亿元、惠及超2.85亿人次，中央财政投入2500亿元；媒体解读2027年将优化方向，可能偏向智能终端、可穿戴、适老产品及文旅家政养老等服务，细则未公布。",
+              "insight": "副业机会可能从卖便宜商品转向帮人体验、养老、研学、家政等服务；先等细则，别按传闻囤货。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国补延续解读",
+                  "url": "https://finance.sina.cn/2026-12-13/detail-inkcypvh4621519.d.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "以旧换新赋能产业升级（YouTube）",
+                  "url": "https://www.youtube.com/watch?v=yrbhcWrTZJE"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "甘肃会宁 5.8 级地震已致 62 人遇难",
+              "body": "12月14日5时13分甘肃白银会宁县5.8级地震、震源深10公里；截至14日17时20分甘肃60人、宁夏2人遇难，142人受伤治疗。应急响应升至二级，1.4亿元救灾资金和1.4万余件物资已拨付运抵。",
+              "insight": "浅源、凌晨、农村自建房、严寒降雪叠加放大了伤亡；震后第一夜的帐篷和取暖，往往比搜救更决定次生伤亡。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "会宁地震最新通报",
+                  "url": "http://www.chinaview.cn/20261214/b7512a24c5cd43d89ebbc24bc99e420a/c.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "甘肃5.8级强震（公视新闻）",
+                  "url": "https://news.pts.org.tw/video/23920"
+                }
+              ]
+            },
+            {
+              "heading": "俄乌同意三度 48 小时节日停火",
+              "body": "俄国防部14日宣布圣诞、新年、东正教圣诞三段各48小时停火，全面停炮击空袭与无人机；泽连斯基确认协议、细节在磋商，约3404人换俘可能12月15—16日进行。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "俄乌三度停火报道",
+                  "url": "https://www.2cr.com.au/俄烏同意聖誕及新年期間三度停火-每次為期48小時/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "伊朗下令突破美国海上封锁",
+              "body": "伊朗最高国家安全委员会秘书14日称总参已下达突破美国海上封锁的第一道命令，美舰靠近伊朗船只至一定距离将被打击；伊朗原油出口已近乎为零，截至14日晚未见美舰遭袭。",
+              "insight": "封锁从执法变成一触即发：单次近距离接近就可能触发交火，油价和航运保险会先于炮火反应。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "路透：伊朗突破封锁命令",
+                  "url": "https://www.reuters.com/world/middle-east/iran-issues-orders-aimed-breaking-us-naval-blockade-top-security-official-says-2026-12-14/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中美元首今日双边会谈，休战 1 月 10 日到期",
+              "body": "两国领导人计划当地时间12月15日在迈阿密附近双边会谈，商讨延长2027年1月10日到期的贸易休战（美加征关税上限20%、中方恢复部分稀土出口）；美方称预计无重大消息，国会同时推动收紧芯片出口。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中美元首会谈前瞻",
+                  "url": "https://tnttimes.net/society/392511.html"
+                },
+                {
+                  "label": "休战到期与国会动向",
+                  "url": "https://www.ctee.com.tw/news/20261214700836-430801"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "消费税改到零售环节征：2027 起买车珠宝在店里交税",
+              "body": "三部门12月14日公告：2027年1月1日起小汽车、摩托车、游艇、贵重首饰珠宝消费税后移至零售环节，首饰税率10%降为5%，二手车不征，官方称不得借机恶意调价。",
+              "insight": "征税点后移是把税源从工厂所在地挪到消费所在地——地方激励变成谁卖货谁收税，4S 店打包报价会被盯更紧。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "财政部等三部门公告",
+                  "url": "https://www.gov.cn/zhengce/202612/content_7088782.htm"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "会议首提 AI 就业影响，明年养老金再涨",
+              "body": "中央财办14日详解：就业优先单独部署，首次提出加强 AI 就业影响监测评估；明年适当提高城乡居民基础养老金和退休人员养老金、向低待遇群体倾斜，年底前向困难群众发一次性补助。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "会议精神详解",
+                  "url": "https://finance.sina.cn/2026-12-14/detail-inkeawzz1759843.d.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "中央经济工作会议，2027 怎么干（新浪）",
+                  "url": "https://news.sina.cn/gn/2026-12-11/detail-inkctemx5064548.d.html"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "数码：vivo S70 系列发布，国补 2899 元起",
+              "body": "vivo 12月14日晚发布 S70 系列，主打4K闪光 Live 人像、全系8000mAh，标准版国补到手2899元起、旗舰版3499元起，12月18日开售；耳机、充电宝等配件同步更新降价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "vivo S70 发布",
+                  "url": "https://mobile.pconline.com.cn/2187/21875102.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "保研：28 届推免或提前至 7 月定资格、8 月录取",
+              "body": "多校文件写明28届推免资格遴选提前至2027年7月底前、8月录取，较现行9月推荐大幅前移；教育部正式通知未公开，夏令营排期无官方说法。寒假应守期末、读本校细则、备齐简历陈述推荐信。",
+              "insight": "提前两个月意味着暑假才出结果的竞赛论文可能赶不上加分截止——成果按大三下结束前落地倒排，交大办法一出立刻对表。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "推免提前政策梳理",
+                  "url": "https://baoyanjingyan.com/blog/baoyan-new-policy-2026"
+                },
+                {
+                  "label": "保研时间线",
+                  "url": "https://baoyanjingyan.com/blog/2027-baoyan-timeline"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "实习：Cadence 南京招 EDA 物理设计实习生",
+              "body": "楷登电子南京在招物理设计实习生（12月13日官网仍在招），做综合、布局、CTS、布线、STA 全流程并集成 AI 工具，面向 EE/计算机在读学生，JD 未披露薪资。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Cadence 南京实习岗位",
+                  "url": "https://jobs.semiconductorjobs.com/jobs/intern-physical-design-engineer-30e83324"
+                },
+                {
+                  "label": "EDA 研发访谈（B站）",
+                  "url": "https://www.bilibili.com/en/video/BV1nACNYbEAR/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "视野对照：美光芯片实习 41—56 美元/小时",
+              "body": "美光圣何塞设计工程师实习开41—56美元/小时，要求 Verilog/SystemVerilog 并明文要求用 AI 自动化 EDA 流程；Synopsys 韩国物理设计实习点名招大三本科生。均为海外岗，仅作薪资与技能参照。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "美光实习岗位",
+                  "url": "https://jobs.semiconductorjobs.com/jobs/intern-design-engineer-eee933ec"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健康一句话：睡前 4 小时内别上大强度训练",
+              "body": "14689名运动者、约408万人夜可穿戴数据观察研究：睡前4小时以上结束运动与睡眠指标无关；临近就寝的高强度长时运动与入睡延迟、睡眠缩短、夜间静息心率升高相关（观察研究，非因果）。晚练可以，大重量排在睡前4小时外。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "晚间运动与睡眠研究",
+                  "url": "https://fitnote.versaroc.co.jp/ja/articles/evening-exercise-sleep-dose-response-20261214"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "AI 代充：直充守百元线，成品号低价拼质保",
+              "body": "12月13日渠道行情：ChatGPT Plus 月付直充低至97.85元、最高180元，成品号50元起；Claude Pro 直充138元起，官方月价均为20美元。",
+              "insight": "低价买到的不是同一种东西——直充买账号连续性，成品号买短质保和封号风险，价差本质是风险定价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI 代充价格快照",
+                  "url": "https://github.com/gm365/shuita-ai-price"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "旧内存条：10 月炒到六百多，12 月回血窗口收窄",
+              "body": "DDR4 16G 10月华强北最低报六百多元（去年一百多元），有人两根海力士8G挂闲鱼498元被秒拍；12月内存现货下行，闲鱼 DDR4 挂牌中位183元、较11月+48.8%（搜索词口径，仅趋势参考）。",
+              "insight": "赚的是存储周期的钱不是最后一块铜板：2027不装机就分批出，换平台要卖旧买新压在同一周。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "内存行情复盘",
+                  "url": "https://post.smzdm.com/p/avgvdg6p/"
+                },
+                {
+                  "label": "闲鱼价格指数",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "Switch 2：全新补贴价压到 2529 元，二手没漏可捡",
+              "body": "双12 Switch 2 全新价下探2529—2619元，二手收价从9月2800—2900元掉到约2500元；闲鱼挂牌中位2650元、较11月-0.7%，PS5 中位3100元、-2.4%。",
+              "insight": "全新补贴价贴到二手收价，捡漏就消失了——真正的漏转移到供给收紧的卡带配件，主机认全新价。",
+              "imageUrl": "https://i.postimg.cc/RFj5L7W9/PXL-20250118-140759391.jpg",
+              "links": [
+                {
+                  "label": "Switch 2 价格报道",
+                  "url": "https://www.waxb.cn/article/1863731"
+                },
+                {
+                  "label": "闲鱼价格指数",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中低端显卡逆势涨：6700XT 从 1100 回到 1600 元",
+              "body": "12月显卡分化：高端新卡松口、高端二手跟跌，中低端新卡价格下不来，玩家转淘二手，有人年初1100元买的6700XT 如今涨到1600元仍有人问。",
+              "insight": "二手不是低价仓而是需求泄压阀：新卡越贵，预算党的钱越往存量便宜货挤，便宜货反而被顶贵。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "显卡市场分化",
+                  "url": "https://post.smzdm.com/p/avgv4974/"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "LeCun × Jordan 巴黎圆桌炮轰 AGI 叙事",
+              "body": "12月14日报道，巴黎 AI Frontiers Summit 上 Michael I. Jordan 点名批评 Altman 和 Amodei 不是领域思想领袖，Yann LeCun 称 AGI 叙事是“史上最愚蠢的营销”。",
+              "insight": "为什么值得看：恐惧叙事本身就是融资工具——一边说造出最强技术、一边说它可能杀人抢工作；这场给了实验室之外的另一条技术路线（世界模型/JEPA）论据。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "LeCun 与 Jordan 巴黎圆桌整理",
+                  "url": "https://news.aiplanet.live/items/m540i60bq5t0ynl547u8u39kz"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "陶哲轩：瓶颈不再是解题，而是理解解",
+              "body": "12月14日世界科学节访谈，陶哲轩说 AI 正让人类智能“退位”：几千年来我们以为人类智力是宇宙中心，现在多了一个 AI 星球；他本月在美国国会作证也谈数学行业转向理解 AI 的解。",
+              "insight": "为什么值得看：金句“瓶颈不再是解决问题，而是理解解决方案”——未来稀缺的是判断答案对不对、为什么对，这对学生选能力最直接。",
+              "imageUrl": "https://www.newscientist.com/wp-content/uploads/2026/09/SEI_311503987.jpg?w=840",
+              "links": [
+                {
+                  "label": "陶哲轩谈 AI 冲击（IT之家）",
+                  "url": "https://www.ithome.com/1/041/269.htm"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "Reid Hoffman × a16z：AI 时代的新游戏理论",
+              "body": "12月14日 a16z 播客，LinkedIn 联创 Reid Hoffman 复盘：编码、实验、建公司被 AI 大幅变便宜，但变革不均匀，编码 Agent 最快、其余经济体采用慢得多。",
+              "insight": "为什么值得看：核心判断是 AI 原生要重造整个流程而非给旧流程加工具；他直言年轻人不用 AI 是严重错误——“会用”和“重构做事方式”的差距讲得很透。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "a16z Show：Reid Hoffman",
+                  "url": "https://www.goloudnow.com/podcasts/the-a16z-show-381/the-new-theory-of-the-game-reid-hoffman-on-building-in-the-ai-era-623334"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "蒋昌建 × 陈楸帆：AI 证明了黎曼猜想，人还剩什么",
+              "body": "12月13日《算力之外》第1期99分钟，复旦副教授蒋昌建与科幻作家陈楸帆聊 AI 大繁荣时普通人会不会过得好。",
+              "insight": "为什么值得看：金句“从证明稀缺走向证明剩余”“不平等分刚性和柔性”——不聊参数，聊丰饶之后人的位置，是技术新闻最缺的一层。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "蒋昌建×陈楸帆对谈整理",
+                  "url": "https://www.angryecho.com/u/W2Rwu_lu_jia/p/P2TBDPjk8E838d21NEqll"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        }
+      ]
     }
   }
 }
