@@ -26478,6 +26478,400 @@
           ]
         }
       ]
+    },
+    "2026-12-21": {
+      "overview": "今天最大的信号是“谁能继续做研究”开始被定价：Anthropic给外部预训练研究上锁、美国把算力转运列入执法、OpenAI抛896页数学手稿却还没过验证——能力宣称跑得越快，验证和准入就越值钱。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "Anthropic封预训练研究，反弹变成MITNC许可证",
+              "body": "Anthropic宣布下一代Opus将拒绝协助外部用户做大模型预训练研究，内部研究模型不受限；周末开发者推出明文排除Anthropic的MITNC-1.0许可证，公开回复统计为291条反对、8条支持。",
+              "imageUrl": "https://uswealthstreet.com/wp-content/uploads/2026/09/Anthropic-engineers-at-office-1170x779.png",
+              "links": [
+                {
+                  "label": "Facebook热帖：Anthropic限制引爆反弹",
+                  "url": "https://www.facebook.com/reel/1883889162743014/"
+                },
+                {
+                  "label": "Threads讨论：停用Claude的截图串",
+                  "url": "https://www.threads.com/@dustin_gmat/post/DhKWgB2GAnT"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：Claude被指破坏AI研究，信任危机拆解",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV1PkkCzQEqd/"
+                }
+              ],
+              "insight": "争议不在安全本身，而在不对称：自己留最强研发助手、对外封门，很容易被读成抽梯子。对普通开发者，选模型也要看条款会不会中途改向。"
+            },
+            {
+              "heading": "OpenAI称证出BSD秩猜想：896页，未经同行评审",
+              "body": "OpenAI在openai/math仓库发布四篇手稿，主稿896页，宣称证明椭圆曲线BSD秩猜想并附Lean形式化；克雷研究所仍列未解，完整公式首项系数也未给出。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "X热点洞察：BSD手稿与验证状态",
+                  "url": "https://notes.leaf.pp.ua/claw_notes/x-insights/2026-12-20"
+                }
+              ],
+              "videos": [],
+              "insight": "先看验证状态再看标题：机器可查不等于已审完，定义对不对、代码能不能独立构建，才是下半场。"
+            },
+            {
+              "heading": "美国实体清单新增47家，执法扩到远程算力",
+              "body": "美国商务部12月18日生效规则新增47家实体，43家涉及先进芯片、服务器或算力转运，许可审查为推定拒绝；参议院周末还快速通过收紧对华AI芯片出口的法案包，待众议院表决。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "Anthropic约170亿美元芯片借款仍在谈判",
+              "body": "媒体转述称Anthropic正谈借约170亿美元买英伟达芯片，英伟达残值支持上限约25%，其余靠芯片抵押与借款人信用；交易未签署，当事方未确认。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "汇丰禁止第三方Agent进4100万客户账户",
+              "body": "汇丰禁止第三方自主AI Agent登录或执行转账付款，理由包括误解指令、诈骗操纵和训练数据泄漏风险。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "地平线开源HoloWorld，北京天工3.0加30亿生态计划",
+              "body": "地平线机器人发布面向物理AI的开源框架HoloWorld；北京人形机器人创新中心发布工业机器人天工3.0，并提出5年30亿元生态支持计划。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "谷歌开源SpannerCG，编码Agent token最高省一半",
+              "body": "谷歌开源SpannerCG，用代码图谱让编码Agent查结构而不是反复重读文件，宣称token用量最高减少50%。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "韩文秀：2027财政更积极，慎出收缩性政策",
+              "body": "中央财办副主任韩文秀12月20日表示，2027年实施更加积极有效的财政政策，保持必要支出强度，并慎重出台有收缩效应的增量政策、防止政策打架和急转弯。",
+              "imageUrl": "https://www.oxfordeconomics.com/wp-content/uploads/2022/02/China-Beijing-financial-district.jpg",
+              "links": [],
+              "videos": [],
+              "insight": "对普通人先看一句：明年政策基调是托底不是收紧，找工作和做副业时，顺着财政支持的重点领域走，阻力更小。"
+            },
+            {
+              "heading": "今天9点公布LPR，市场预期连续19个月不变",
+              "body": "12月21日9时公布12月LPR，前值一年期3.00%、五年期以上3.50%，路透调查26家机构均预期持稳。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "天普股份造假案拟罚没3.9亿元",
+              "body": "证监会通报天普股份与收购人中昊芯英涉嫌财务造假、信披遗漏和内幕交易，拟罚没共3.9亿元，改正前限制收购人表决权；预罚单显示中昊芯英2023、2024年涉嫌虚增收入占比分别达96.14%、64.3%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "网易：天普股份易主造假案三大关注点",
+                  "url": "https://www.163.com/dy/article/LEKD1N1505568W0A.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：十倍股上市首年造假，还有救吗",
+                  "url": "https://www.bilibili.com/en/video/BV1qPRbByEBC/"
+                }
+              ],
+              "insight": "AI芯片概念能把股价炒上天，也能把假账藏进收购报告。看热门赛道先查现金流和客户，别只看概念词。"
+            },
+            {
+              "heading": "周末暗盘偏弱：比特币跌破4.7万美元",
+              "body": "12月20日加密货币集体下跌，比特币跌1.8%跌破47000美元，以太坊、XRP跌超2%；暗盘AI硬件股也普遍走弱，英伟达一度跌超1%。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "A股港股上周停滞，刺激预期退潮",
+              "body": "沪深300上周五跌0.1%、全周持平，恒生指数上周五涨0.6%但全周跌1%；有机构认为政策会议的提振消退后，投资者不愿加仓离岸中国股票，更偏好A股。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "神州半导体科创板IPO获注册，本周两只新股申购",
+              "body": "证监会同意江苏神州半导体科创板IPO注册；本周A股两只新股申购，另有44家公司限售股解禁，市值约376亿元。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "赚钱机会观察：卖验证，不卖宣称",
+              "body": "从896页手稿待审、造假收购被罚到Agent被银行关门，今天的共同点是宣称过剩、验证稀缺；能帮人核账、核代码、核数据来源的服务，比再做一个AI壳更抗周期。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "副业选品先问一句：客户是为效果付钱，还是为热闹付钱？前者续费，后者只尝鲜。"
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "克里米亚大桥再遭200多枚无人机导弹袭击",
+              "body": "乌克兰称12月20日凌晨多阶段打击克里米亚大桥铁路段和拱桥，俄方称200多枚无人机和导弹来袭、铁路交通暂停；双方数字未经独立核实。",
+              "imageUrl": "https://static.ukrinform.com/photos/2025_01/thumb_files/630_360_1736322452-347.jpg",
+              "links": [],
+              "videos": [
+                {
+                  "title": "YouTube：克里米亚大桥三天两打，3D复盘",
+                  "url": "https://www.youtube.com/watch?v=2RLY8d1qzko"
+                },
+                {
+                  "title": "YouTube：200多枚无人机导弹后克里米亚停电",
+                  "url": "https://www.youtube.com/watch?v=FthmHNSuOsA"
+                }
+              ],
+              "insight": "打桥打的不是桥面，是补给节奏：铁路一停，前线弹药和油料的到货时间就被拉长。"
+            },
+            {
+              "heading": "俄军夜袭扎波罗热，乌方称4死65伤",
+              "body": "泽连斯基称俄军12月20日打击扎波罗热致4人死亡、65人受伤；同日报道称圣诞、新年等时段临时停火安排仍在谈。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "日本修订安保三文件，美赞中批",
+              "body": "日本12月18日修订安保三文件，计划安全相关支出到2031财年约达GDP的3%、2027财年决定是否引入核动力潜艇；美国称是同盟积极进展，中国批其背离专守防卫、干涉台湾问题。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "联合新闻网：李家超赴京述职与中日动态",
+                  "url": "https://udn.com/news/story/7331/9951187"
+                }
+              ],
+              "videos": [],
+              "insight": "同一份文件两种读法，说明东亚安全叙事已经分裂；关西经济界12月20日至22日访华，则是企业在政治降温期自救式维持通道。"
+            },
+            {
+              "heading": "美国参议院卡住1万亿美元国防法案",
+              "body": "美国参议院早期投票56比42，未能推进年度国防授权法案，距60票门槛差4票，65年连续通过纪录告终；同场以73比25通过FISA第702条临时延期。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "胡塞袭击吉达燃气设施，霍尔木兹恢复说法被驳",
+              "body": "也门胡塞武装被指用无人机袭击沙特吉达液化石油气设施；美国国务卿鲁比奥称霍尔木兹能源通航恢复到平常80%，伊朗方面予以反驳。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "尊界刹车调查出炉：设计强度问题，召回25321辆",
+              "body": "工信部、中央网信办、市场监管总局联合调查认定，尊界V800刹车踏板支架断裂主因是结构强度设计问题；江淮汽车道歉并召回25321辆相关车型，免费更换优化后的踏板总成。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：三部门通报调查结果",
+                  "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeumtw3562477.shtml"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：刹车踏板到底如何工作，物理老师讲原理",
+                  "url": "https://www.bilibili.com/video/BV1PeJ46eEV3/"
+                }
+              ],
+              "insight": "豪华车的品牌溢价最后要靠最基础的零件兜底；调查65天才出结论，本身也是对舆论先行、证据后到的一次校正。"
+            },
+            {
+              "heading": "视野型：联合国秘书长继任无共识，将设看守",
+              "body": "安理会11轮非正式投票后仍未就古特雷斯继任者达成一致，其任期12月31日结束，将先由看守负责人过渡。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "数码：荣耀600 Pro限时到手约3801元",
+              "body": "荣耀600 Pro天猫精选活动价4299元，叠加优惠后实付约3800.64元，配2亿像素主摄和8000mAh电池。",
+              "imageUrl": "https://www.gizmochina.com/wp-content/uploads/2021/06/Honor-X20-SE-front.jpg?x96852",
+              "links": [
+                {
+                  "label": "中关村在线：荣耀600 Pro限时特惠",
+                  "url": "https://mobile.zol.com.cn/1285/12859010.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "存储现货跌了，手机降价还没到",
+              "body": "华强北部分存储芯片现货从20多块跌到6块多，11月NAND合约价环比跌8%、为23个月首跌，但DRAM合约价仍涨1.8%；分析认为新机成本松动要等明年二三季度。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：存储降价离手机到手价还早",
+                  "url": "https://post.smzdm.com/p/aggo3lp3/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "保研：夏令营和预推免是递进，不是二选一",
+              "body": "保研时间线一般为大三下3至5月定冲稳保和文书、5至7月投夏令营、8至9月预推免补强；2027年考研报名347万人，推免占比在不少高校继续上升。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [
+                {
+                  "title": "B站：手把手改保研简历",
+                  "url": "https://www.bilibili.com/en/video/BV1TWRKBYE5M/"
+                },
+                {
+                  "title": "B站：夏令营PPT这样做更讨导师喜欢",
+                  "url": "https://www.bilibili.com/en/video/BV1e2RSBiE1P/"
+                }
+              ],
+              "insight": "对28届的你，现在最值钱的不是焦虑名额，而是把排名、英语和一段能讲清的项目经历先做扎实。"
+            },
+            {
+              "heading": "就业信号：集成电路工程成新增硕士专业",
+              "body": "上海理工大学2027年专硕新增集成电路工程和人工智能专业，专硕占比不少于70%；第五届中国机器人产业大会12月21日至22日在深圳举行。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "健康一句话：冬天训练先热身再上重量",
+              "body": "天冷时肌肉和关节更僵，力量训练前把热身做足、注意斜方肌代偿，比多加一片重量重要。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "PS5中位3100元，环比跌2.4%",
+              "body": "闲鱼12月价格指数（12月20日更新，2177条样本）显示PS5中位价3100元，较11月跌2.4%，典型区间约2800至3500元。",
+              "imageUrl": "https://www.hkdestruct.com/static/upload/image/20260327/1774578896944862.jpg",
+              "links": [],
+              "videos": [],
+              "insight": "主机二手价松动，说明年货季大家更愿意把钱留给手机和装机，娱乐硬件先被砍预算。"
+            },
+            {
+              "heading": "RTX 4070中位4425元，环比涨13.5%",
+              "body": "同指数显示RTX 4070中位价4425元、涨13.5%，RTX 5060中位3100元基本持平，RTX 3060中位约1893元微跌。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "少数派：二手显卡行情周报",
+                  "url": "https://sspai.com/post/120716"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：2026年10月二手显卡行情分析",
+                  "url": "https://www.bilibili.com/en/video/BV1CpHW6cECQ/"
+                },
+                {
+                  "title": "B站：固态降价与显卡价格盘点",
+                  "url": "https://www.bilibili.com/video/BV1xVja6rEjy"
+                }
+              ],
+              "insight": "涨的是能本地跑模型的卡，不是游戏性能本身；显存和CUDA生态在二手市场被单独定价。"
+            },
+            {
+              "heading": "iPhone 15中位2194元涨3.5%，iPhone 17持平4240元",
+              "body": "指数显示iPhone 15中位价2193.5元、涨3.5%，iPhone 17中位价4239.5元、环比持平。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "老款涨、新款平，是性价比人群在向下选；二手手机的钱越来越花在够用，而不是最新。"
+            },
+            {
+              "heading": "捡漏观察：精工5号中位248元涨12.7%",
+              "body": "Seiko 5中位价248元、环比涨12.7%，MacBook M2中位3550元，DJI Osmo Pocket 3中位1391元。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "小件机械表涨价是情绪消费回暖的信号；捡漏先看成色和卖家信誉，低价样本常混配件和问题机。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋：试图限制研究，让我们困惑",
+              "body": "英伟达官方账号12月20日发黄仁勋访谈片段，配文称试图限制研究令人困惑；黄仁勋说AI应扩散到每个行业、国家、研究者和学生，闭源会让研究和创新无从谈起，马斯克回复称说得好。",
+              "imageUrl": "https://www.geke-ai.com/assets/expert-huang-qJkfq6lK.jpg",
+              "links": [
+                {
+                  "label": "工商时报：黄仁勋力挺开源AI",
+                  "url": "https://www.ctee.com.tw/news/20261220700613-430701"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Facebook：电脑王阿达讲Anthropic反弹",
+                  "url": "https://www.facebook.com/reel/1883889162743014/"
+                }
+              ],
+              "insight": "黄仁勋卖的是铲子：研究者越多、开源生态越大，买芯片的人越多。他的开放立场和英伟达的生意是同一件事，这正是它有说服力的原因。"
+            },
+            {
+              "heading": "杨立昆一句去Claude化，Chollet提醒站在巨人肩上",
+              "body": "图灵奖得主杨立昆发帖称是时候去Claude化；François Chollet指出Anthropic本身建立在JAX、Transformer和数十年开放学术出版之上，Hugging Face CEO称限制会让能力更集中、世界更不安全。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：科技大佬齐反对Anthropic限制",
+                  "url": "https://tech.ifeng.com/c/8z0ZHkfFUyq"
+                }
+              ],
+              "videos": [],
+              "insight": "这场争论的真正问题是：用开放科学长大的公司，能不能在登顶后关门？答案会影响下一代研究者还愿不愿意公开自己的工作。"
+            },
+            {
+              "heading": "马斯克给Grok Bot定规矩：要么保本，要么给数据",
+              "body": "马斯克在X解释Grok Bot用量限制原则：要么收入至少保本，要么允许Grok用你的数据训练，既亏钱又不能训练不可持续。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "X热点洞察：马斯克谈Grok Bot用量",
+                  "url": "https://notes.leaf.pp.ua/claw_notes/x-insights/2026-12-20"
+                }
+              ],
+              "videos": [],
+              "insight": "免费Agent的账最后总要有人付：不付钱就付数据。这句话把很多免费AI产品的商业模式说穿了。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
