@@ -26872,6 +26872,453 @@
           ]
         }
       ]
+    },
+    "2026-12-22": {
+      "overview": "今天最大的信号是算力被正式写进法律：美国两院全票收紧AI芯片出口、OpenAI把最强能力只开放给筛选过的机构——以后拼的不只是模型多聪明，还有谁有资格拿到芯片和模型。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "美国众议院331比0通过芯片管制法案",
+              "body": "12月21日众议院以331比0通过《2026年出口管制现代化法案》，参议院此前已一致通过，法案送交特朗普签署；内容包括限制顶级AI芯片出口、要求芯片位置追踪、施压盟友同步限制半导体设备。",
+              "imageUrl": "https://thegputrade.com/media/articles/gop-pushes-oversight-on-ai-chip-exports-to-china-49sc6q6p/preview.webp",
+              "links": [
+                {
+                  "label": "钜亨网：众院331比0通过，送交签署",
+                  "url": "https://news.cnyes.com/news/id/6701073"
+                }
+              ],
+              "videos": [],
+              "insight": "这不是临时行政令，而是把管制写进法律：以后换总统也难轻易松绑，国产替代和第三国转运的合规成本都会长期抬高。"
+            },
+            {
+              "heading": "OpenAI推Voyager，首款开放模型GPT-Ada",
+              "body": "OpenAI 12月21日宣布Voyager计划，向筛选过的少数企业和研究机构开放未公开发布的能力，首款模型GPT-Ada主打芯片设计、物理工程，报道称有工程师借它两天做出一个JavaScript引擎。",
+              "imageUrl": "https://supercrzy.com/uploads/1797578358127-414001954.jpg",
+              "links": [
+                {
+                  "label": "凤凰网晚间热点：Voyager与GPT-Ada",
+                  "url": "https://feng.ifeng.com/c/8z2utcS7gV6"
+                }
+              ],
+              "videos": [],
+              "insight": "前沿能力开始分层发放：公众用的是消费版，机构拿到的是生产力版。对学生来说，会用公开工具只是入场券，能把工具接进真实工程流程才值钱。"
+            },
+            {
+              "heading": "黄仁勋公开挺开源，马斯克附和",
+              "body": "英伟达官方账号20日发黄仁勋访谈片段，配文称试图限制研究令人困惑；马斯克留言说得好，杨立昆等也批评Anthropic限制外部预训练研究。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "东森财经：黄仁勋开嗆、马斯克力挺",
+                  "url": "https://fnc.ebc.net.tw/fncnews/headline/225069"
+                },
+                {
+                  "label": "Instagram热帖：Anthropic与英伟达之争",
+                  "url": "https://www.instagram.com/reel/DhOIHc6SZIi/"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Instagram：黄仁勋谈AI要普及到每个研究者",
+                  "url": "https://www.instagram.com/reel/DhOMpfgyzrF/"
+                }
+              ]
+            },
+            {
+              "heading": "国产AI加速器份额升至64%",
+              "body": "据野村与IDC统计口径，中国AI加速器市场国产芯片占比从2025年的41%升至2026年的64%，华为昇腾、阿里平头哥、百度昆仑芯、寒武纪成主要格局；赛迪顾问预计2027年中国AI核心产业规模达2.1万亿元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI信号日报12月21日",
+                  "url": "https://signal.aihes.dev/news/2026-12-21/"
+                }
+              ],
+              "videos": [],
+              "insight": "份额跳升说明国产芯已从能用进入好用阶段，真正的瓶颈转向软件生态和交付能力——这正是EDA、编译器、算子优化岗位变热的原因。"
+            },
+            {
+              "heading": "华为盘古重写三大算子并开源",
+              "body": "华为盘古在昇腾生态重写Indexer、SFA、mHC三大主流算子并全量开源，报道称在Atlas A3与昇腾950上最高加速3.5倍。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI信号日报：盘古算子开源",
+                  "url": "https://signal.aihes.dev/news/2026-12-21/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "Gemini对话标题漏洞获3.1万美元赏金",
+              "body": "独立研究者披露仅靠未鉴权订阅即可免登录实时拉取全球Gemini用户对话标题流，获Google 31337美元高危赏金。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI信号日报：Gemini隐私漏洞",
+                  "url": "https://signal.aihes.dev/news/2026-12-21/"
+                }
+              ],
+              "videos": [],
+              "insight": "标题看似不敏感，拼起来就是一个人的工作与生活画像。以后把AI当私人助理，默认设置和权限边界要自己核一遍。"
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "LPR连续19个月不变",
+              "body": "12月21日公布2026年最后一次LPR：1年期3.00%、5年期以上3.50%，连续19个月不变；上次调整是2025年5月各降10个基点。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：12月LPR保持不变",
+                  "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevxux7752036.shtml"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：LPR浮动利率讲清影响",
+                  "url": "https://www.bilibili.com/en/video/BV1xE411E7hi/"
+                }
+              ],
+              "insight": "LPR是银行贷款定价的参考锚，不动意味着房贷和企业贷款利率短期没有新一轮下调，靠降息救楼市这条路今年没走。对普通人，存钱收益低、借钱也不便宜，现金流比赌方向重要。"
+            },
+            {
+              "heading": "A股三大指数收红，网络安全爆发",
+              "body": "12月21日沪指涨0.12%报3624.26点，深成指涨1.03%，创业板指涨1.15%，成交1.36万亿元，超4700只个股上涨；网络安全概念全线爆发，软件ETF招商收涨7.54%。",
+              "imageUrl": "https://copyright.bdstatic.com/vcg/edit/684fff8cf1b71b2446c51bf15dc0d4ff.jpg",
+              "links": [
+                {
+                  "label": "凤凰网：A股晚间热点",
+                  "url": "https://feng.ifeng.com/c/8z2utcS7gV6"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "创新药首发价格新机制2027年实施",
+              "body": "国家医保局12月21日发文建立创新药等新上市药品首发价格形成机制，2027年1月1日起实施；高水平创新药上市初期可定与高投入高风险相符的价格并保持相对稳定。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：医保局新药价格机制",
+                  "url": "https://feng.ifeng.com/c/8z2utcS7gV6"
+                }
+              ],
+              "videos": [],
+              "insight": "给创新药留出赚钱窗口，本质是鼓励企业敢投研发。对就业的启示一样：政策愿意为哪类高投入买单，哪类人才就更值钱。"
+            },
+            {
+              "heading": "金科股份锁定面值退市，绿地跌破1元",
+              "body": "金科股份连续19个交易日收盘低于1元，12月22日为A股最后交易日；绿地控股收盘0.88元，连续2日低于1元，累计逾期债务348.47亿元，存终止上市风险。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：金科与绿地风险提示",
+                  "url": "https://feng.ifeng.com/c/8z2utcS7gV6"
+                }
+              ],
+              "videos": [],
+              "insight": "面值退市就是股价长期低于1元被强制退市。低价不等于便宜，地产链的出清还没结束，新手别碰看不懂的困境股。"
+            },
+            {
+              "heading": "本周看点：美国PCE与成品油调价",
+              "body": "12月23日美国公布11月PCE物价指数，10月核心PCE为3.3%；12月24日国内成品油调价窗口，机构预计汽柴油下调约330元/吨，92号汽油每升约降0.26至0.34元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：港股本周要闻前瞻",
+                  "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3085354.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "机器人与量子大会本周密集开",
+              "body": "第五届中国机器人产业大会12月21至22日在深圳举行，第三届具身智能与人形机器人创新峰会22至23日在苏州，2026量子产业大会23日在上海。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：本周产业会议日程",
+                  "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3085354.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "会议密集本身不产生利润，但订单和技术路线会在会上亮相。看赚钱机会别只看热闹，要看谁拿到了真实订单。"
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "中方回应芯片法案：将采取坚决措施",
+              "body": "外交部发言人郭嘉昆21日表示坚决反对美方泛化国家安全、滥用出口管制，中方将采取坚决措施维护自身利益和企业正当权益；王毅此前警告反对以AI筑起硅幕。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "钜亨网：中方痛批AI版铁幕",
+                  "url": "https://news.cnyes.com/news/id/6700796"
+                },
+                {
+                  "label": "TVB新闻：北京回应参院法案",
+                  "url": "https://news.tvb.com/tc/1213035-北京回應美參院通過防晶片走私到華法案指將保護中企正當權益"
+                }
+              ],
+              "videos": [],
+              "insight": "二阶影响在第三国：新加坡已调查被指转运英伟达芯片的Megaspeed，东南亚的算力租赁生意会被迫选边合规。"
+            },
+            {
+              "heading": "中国对日稀土磁铁出口大减",
+              "body": "共同社引中国海关数据：11月中国对美稀土磁铁出口环比增20.3%，对日本出口减34.5%至140吨；中日关系恶化持续影响日本获得稀土磁铁。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "商业电台：稀土磁铁对日出口减少",
+                  "url": "https://www.881903.com/news/amp/china/2665370"
+                }
+              ],
+              "videos": [],
+              "insight": "稀土磁铁是电机和新能源车的关键件，出口量就是谈判筹码的刻度。资源牌的威力不在断供，在让对方供应链天天算库存。"
+            },
+            {
+              "heading": "美国撤销9名拉美人士签证",
+              "body": "美国撤销来自伯利兹、牙买加、巴拿马、特立尼达和多巴哥共9人的签证，指其与中方合作损害美国在西半球的利益，巴拿马占5人。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "商业电台：美撤销9人签证",
+                  "url": "https://www.881903.com/news/amp/china/2665370"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "世界人工智能合作组织首任秘书长落定",
+              "body": "中国倡议成立的世界人工智能合作组织在上海召开理事会，一致通过任命中国工程院副院长陈杰为首任秘书长，组织有38个成员国。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "商业电台：陈杰任首任秘书长",
+                  "url": "https://www.881903.com/news/amp/china/2665370"
+                }
+              ],
+              "videos": [],
+              "insight": "一边是美国收紧芯片，一边是中国拉发展中国家建AI合作组织并承诺培训与融资——AI阵营化正在从口号变成机构。"
+            },
+            {
+              "heading": "日本2027防卫预算预计超13万亿日元",
+              "body": "日本2027年防卫预算规模预计超过13万亿日元创历史新高，防卫费已连续14年增长；中方回应称其背离专守防卫原则。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "商业电台：日本防卫预算新高",
+                  "url": "https://www.881903.com/news/amp/china/2665370"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美制裁涉古巴中企合资公司",
+              "body": "美国制裁古巴11个实体和5名个人，包括2间涉及中企的合资公司；中方要求美方停止长臂管辖、干扰中古正常合作。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "商业电台：美制裁古巴中企合资",
+                  "url": "https://www.881903.com/news/amp/china/2665370"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "成都今天开低空经济科创大会",
+              "body": "2026低空经济科创发展大会12月22日在成都举行；同日苏州开具身智能峰会、深圳全球人工智能大会。",
+              "imageUrl": "https://imgcdn.scol.com.cn/media/2026/02/13/152700169365.jpg",
+              "links": [
+                {
+                  "label": "新浪财经：成都低空经济大会日程",
+                  "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevxve3085354.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "家门口的产业大会是低成本摸行情的机会：看参展企业招什么岗，比在网上刷一百条帖子更准。"
+            },
+            {
+              "heading": "半导体圈不只收微电子：验证与EDA对跨专业友好",
+              "body": "牛客网一篇芯片半导体计算机投递汇总被热转：芯片验证、嵌入式、EDA软件研发、测试开发对计算机背景较友好，数字前后端与模拟版图更看科班；原帖提醒以各公司官网为准。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "牛客汇总帖解读：资工可投职缺",
+                  "url": "https://phuamedia.com/blog/chip-industry-cs-jobs-roundup-social-talk/"
+                }
+              ],
+              "videos": [],
+              "insight": "对应用物理背景同理：验证、EDA、测试这类靠数学和编程吃饭的岗位，是跨考和就业时性价比最高的切口。"
+            },
+            {
+              "heading": "阿里智多星招EDA数据实习生（杭州）",
+              "body": "阿里巴巴官方招聘的智多星EDA数据实习生面向芯片设计与EDA场景的大模型建设，做RTL生成优化数据集与验证流水线，要求硕士或博士在读、熟悉开源或商业EDA工具链至少一项。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "智多星EDA数据实习生岗位",
+                  "url": "https://www.aihsx.com/jobs/200801"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "旗舰手机补贴价继续下探",
+              "body": "12月21日京东渠道多款旗舰叠加补贴：OPPO Find X8 Ultra卫星版16GB加1TB实付约5259元，荣耀Magic8 Pro Air实付约3042元，价格实时变动需下单前核实。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中关村在线：Find X8 Ultra直降",
+                  "url": "https://mobile.zol.com.cn/1287/12873755.html"
+                },
+                {
+                  "label": "中关村在线：荣耀Magic8 Pro Air特惠",
+                  "url": "https://mobile.zol.com.cn/1287/12873053.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：冬天先保睡眠再谈强度",
+              "body": "年末赶工期容易熬夜，力量训练注意斜方肌代偿，睡不够时把强度降一档、动作质量放第一。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "DDR4内存中位价175元，同比大涨",
+              "body": "闲鱼价格指数12月21日更新：基于2346条挂牌，DDR4中位挂牌价175元，较11月涨42.3%；RTX 4070中位4425元涨13.5%。",
+              "imageUrl": "https://img.alicdn.com/i3/111580826/O1CN01yj8bSS1HyMDaSHcM1_!!111580826.jpg",
+              "links": [
+                {
+                  "label": "闲鱼价格指数12月版",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "内存和中高端显卡一起涨，说明AI和装机需求在挤压二手供给，老平台升级的捡漏窗口在收窄。"
+            },
+            {
+              "heading": "二手显卡年末没降价潮",
+              "body": "少数派二手显卡周报称112款主流显卡36涨57跌19平，市场均价甚至高过9月开学季，旗舰卡与地缘政策联动明显。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "少数派：二手显卡行情周报",
+                  "url": "https://sspai.com/post/120716"
+                }
+              ],
+              "videos": [],
+              "insight": "往年年末清仓的规律被算力需求打破：显卡现在既是游戏硬件，也是小算力资产，定价逻辑变了。"
+            },
+            {
+              "heading": "iPhone二手价分化：15涨、17跌",
+              "body": "闲鱼价格指数显示iPhone 15中位2193.5元较11月涨3.5%，iPhone 17中位4184元跌1.3%，iPhone 13中位980元跌2%，PS5中位3079.5元跌3%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼价格指数：手机与PS5",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "新机降价快、旧机反而稳，说明二手买家更看重性价比锚点；卖旧机趁新机补贴窗口前出手更划算。"
+            },
+            {
+              "heading": "AI代充拼车被平台划红线",
+              "body": "闲鱼12月11日治理公告把境外大模型账号代充、API密钥中转、Token额度转卖等六类列入治理，换名暗语也按实际内容处理。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "老达AI博客：闲鱼六条红线拆解",
+                  "url": "https://laodad.com/ai-side-hustle/8415.html"
+                }
+              ],
+              "videos": [],
+              "insight": "靠信息差转卖AI入口的副业基本到头，正规聚合服务在往平台化走；想靠AI赚钱，得卖交付结果而不是卖入口。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋：限制研究令人困惑",
+              "body": "英伟达发黄仁勋访谈片段力挺开放权重模型，马斯克留言说得好；背景是Anthropic限制外部预训练研究、英伟达又深陷芯片转运调查。",
+              "imageUrl": "https://www.geke-ai.com/assets/expert-huang-qJkfq6lK.jpg",
+              "links": [
+                {
+                  "label": "东森财经：黄仁勋开嗆Anthropic",
+                  "url": "https://fnc.ebc.net.tw/fncnews/headline/225069"
+                },
+                {
+                  "label": "Instagram热帖：黄仁勋的反击",
+                  "url": "https://www.instagram.com/reel/DhNlPZFBhRH/"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Instagram：英伟达与Anthropic之争全记录",
+                  "url": "https://www.instagram.com/reel/DhOIHc6SZIi/"
+                }
+              ],
+              "insight": "为什么值得看：黄仁勋挺开源不只是情怀——开源模型越多，跑模型的GPU需求越大。判断大佬言论，先看他的生意靠什么赚钱。"
+            },
+            {
+              "heading": "马斯克：36个月内AI上太空最便宜",
+              "body": "马斯克与Dwarkesh Patel的近3小时对谈本月在YouTube累积超287万观看，他判断芯片产量指数增长但发电量接近持平，36个月内太空会是最便宜的AI落脚处；还说科技不会自动变好。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "马斯克周报12月19日：AI上太空",
+                  "url": "https://civilgroup.org/2026/12/19/%e9%a6%ac%e6%96%af%e5%85%8b%e9%80%b1%e5%a0%b1%ef%bd%9c2026-12-19%ef%bc%9a36-%e5%80%8b%e6%9c%88%e5%85%a7-ai-%e4%b8%8a%e5%a4%aa%e7%a9%ba%e6%9c%80%e4%be%bf%e5%ae%9c%e3%80%81%e9%87%91%e9%8c%a2%e7%b5%82/"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：他把AI瓶颈从芯片换算成电力，这个视角比参数竞赛更接近真实约束；但他的时间线向来要打折，听逻辑别听日期。"
+            },
+            {
+              "heading": "王毅：反对以AI筑硅幕",
+              "body": "王毅19日在上海世界人工智能合作组织首次会议上强调反对将AI作为制造硅幕的工具，中国承诺协助成员国训练部署主权AI模型。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "钜亨网：王毅警告硅幕",
+                  "url": "https://news.cnyes.com/news/id/6700796"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：硅幕一词把芯片管制类比冷战铁幕，是给发展中国家递话术——选边叙事本身就是外交工具。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
