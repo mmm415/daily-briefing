@@ -27319,6 +27319,434 @@
           ]
         }
       ]
+    },
+    "2026-12-23": {
+      "overview": "今天最大的信号是管制开始改写生意模式：英伟达停供后英特尔抢中国订单、黄仁勋说以后芯片改租不卖、A股算力股被砸而银行食品逆势涨——以后拼的不只是技术，还有谁能在规则里把货卖出去。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "英特尔抢下中国云厂商超200万颗AI芯片意向",
+              "body": "路透12月22日援引知情人士称，字节、阿里、腾讯承诺采购超200万颗英特尔Crescent Island芯片，潜在金额160亿至220亿美元，但尚非正式订单；英特尔报价每颗8000至11000美元，量产预计2027年二季度。",
+              "imageUrl": "https://news.tokenring.ai/wp-content/uploads/2025/12/8acbdce9-0914-4f2c-9c5d-9261163b806f.png",
+              "links": [
+                {
+                  "label": "路透：英特尔获中国AI芯片采购承诺",
+                  "url": "https://goldsea.com/article_details/intel-wins-major-china-ai-chip-commitments-as-nvidia-falters"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：DeepSeek V4.1 Flash免费使用讨论",
+                  "url": "https://www.bilibili.com/video/BV1jpJ26kEM4/"
+                }
+              ],
+              "insight": "英伟达停供留下的缺口，先被另一家美国公司填上——管制改变的是份额分配，不是需求消失；但新法案若生效，英特尔同样要过许可关。"
+            },
+            {
+              "heading": "中国大模型OpenRouter周调用量超美国7倍",
+              "body": "OpenRouter12月14日至20日统计显示，中国模型周调用192.63万亿token，美国模型26.88万亿；DeepSeek三款模型包揽前三，新版V4.1 Flash 1214首周约110万亿token。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中国AI半导体深度简报12月22日",
+                  "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25801"
+                }
+              ],
+              "videos": [],
+              "insight": "调用量不等于最强，但说明便宜、好接入的模型正在拿走真实流量——开发者用脚投票时，价格和可用性往往比跑分更重要。"
+            },
+            {
+              "heading": "Claude Opus 5.6与Sonnet 5.6发布",
+              "body": "Anthropic12月21日发布Claude Opus 5.6和Sonnet 5.6，主打编码、视觉与文档分析，同时限制模型协助前沿AI研究；OpenAI同周也推出面向筛选伙伴的GPT-Ada。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI News Top 10：12月22日",
+                  "url": "https://ai-podium.com/ai-news-top-10-22-december-2026/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美光称2027年HBM已售罄，额外需求报价更高",
+              "body": "美光CEO称2027年HBM产能已基本订满，新增需求给出的价格甚至高于2027年合同价，公司同时推进约250亿美元的HBM扩产计划。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI基础设施晨报12月23日",
+                  "url": "https://slicast.com/brief/2026-12-23"
+                }
+              ],
+              "videos": [],
+              "insight": "AI瓶颈不只在GPU：HBM是贴在芯片旁边的高速内存，订满意味着2027年的算力供给现在就被锁了一大半。"
+            },
+            {
+              "heading": "武汉开源40亿参数具身AI模型",
+              "body": "中科院自动化所与武汉人工智能研究院12月21日开源ZDTaichu5.1-4B，参数从90亿压到40亿，面向国产芯片和机器人控制，并同步发布数据集。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中国AI半导体深度简报12月22日",
+                  "url": "https://kimkj.com/ja/ai-board-ja/?mod=document&uid=25801"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "OpenAI算力账单被放大镜看",
+              "body": "多家媒体12月22日汇总称，OpenAI到2030年算力建设规划约6000亿美元，而现金约1300亿美元、2026年预计亏损约450亿美元，芯片抵押融资期限也在缩短。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI的6000亿美元竞赛：准入与证明",
+                  "url": "https://blog.4sapi.com/blog/ai-industry-600b-compute-access-verification"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股午后杀跌：创业板跌3.40%，科创50跌3.73%",
+              "body": "12月22日沪指跌0.58%收3603.06点，深成指跌1.95%，创业板指跌3.40%，科创50跌3.73%，超4400只个股下跌，成交约1.44万亿元；光模块、PCB、半导体设备领跌，银行、白酒、稀土逆势。",
+              "imageUrl": "https://images.livemint.com/img/2020/01/06/1600x900/shanghai_1578331866992.jpg",
+              "links": [
+                {
+                  "label": "华声在线：12月22日A股收盘",
+                  "url": "https://hunan.voc.com.cn/news/202612/34585618.html"
+                }
+              ],
+              "videos": [],
+              "insight": "同一天里科技股大跌、银行食品上涨，是典型的避险轮动：钱没离场，只是躲进波动小的地方。新手看盘先看结构，别只看沪指一个数。"
+            },
+            {
+              "heading": "世行上调2026年中国增速预期至4.5%",
+              "body": "世界银行12月21日发布中国经济简报，称高科技投资和出口拉动三季度增速回升，2026年中国经济增速有望达4.5%，较7月预期上调0.1个百分点。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月22日财经早餐：世行上调预期",
+                  "url": "https://www.cngold.com.cn/202612227394369784.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "布伦特原油站上91美元，油轮遇袭推高风险溢价",
+              "body": "12月22日伊拉克巴士拉港一艘油轮被不明投射物击中，布伦特原油盘中涨至91.82美元附近；本周波斯湾多艘油轮与液化气船遇袭。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "World Report 12月22日",
+                  "url": "http://thetechpencil.com/article/world-report-2026-12-22"
+                }
+              ],
+              "videos": [],
+              "insight": "油价涨的不只是油，是航运保险和绕路成本——最后会传到机票、物流和化工品价格上。"
+            },
+            {
+              "heading": "地方隐性债务2028年底前清零，时间表明确",
+              "body": "中央财办韩文秀表示，地方政府隐性债务2028年底前清零、融资平台2027年6月底前退出，都有明确节点，要严防新增隐性债务和虚假化债。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "同花顺：本周财经看点",
+                  "url": "https://news.10jqka.com.cn/20261221/c683072021.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "工行拟向中国互联网投资基金出资100亿元",
+              "body": "工商银行公告拟出资100亿元参与总规模1000亿元的中国互联网投资基金，重点投向云计算、大数据、人工智能和网络安全等领域。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "同花顺：工行出资100亿元",
+                  "url": "https://news.10jqka.com.cn/20261221/c683072021.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "大基金的钱往哪走，基本就是未来几年产业岗位往哪走的路标；对学生来说，看基金投向比看热搜更能判断方向。"
+            },
+            {
+              "heading": "本周解禁431亿元，圣诞周美股休市",
+              "body": "本周29家公司限售股解禁，合计市值约431.42亿元；美股12月24日提前收盘、25日休市，美国三季度GDP终值本周公布。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "同花顺：本周解禁与海外数据",
+                  "url": "https://news.10jqka.com.cn/20261221/c683072021.shtml"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "中方警告反制美芯片法案，特朗普称正在看",
+              "body": "中国商务部12月22日批评美方长臂管制、警告将反制，欧盟与荷兰也表达反对；法案待特朗普签署，他只说正在看，中美贸易休战将于1月10日到期。",
+              "imageUrl": "https://streets.kyiv.ua/wp-content/uploads/2026/03/lyutiy-u-kiyevi-viyavivsya-kholodnishim-za-normu.jpg",
+              "links": [
+                {
+                  "label": "德国之声：中方坚决反对、欧盟表示遗憾",
+                  "url": "https://firenews.com.tw/2026/12/22/%e7%be%8e%e5%8f%82%e7%9c%be%e5%85%a8%e9%99%a2%e9%80%9a%e9%81%8e%e5%87%ba%e5%8f%a3%e7%ae%a1%e5%88%b6%e6%96%b0%e6%b3%95-%e4%b8%ad%e5%9c%8b%e5%a0%85%e6%b1%ba%e5%8f%8d%e5%b0%8d%e6%b3%9b%e5%8c%96%e5%9c%8b/"
+                }
+              ],
+              "videos": [],
+              "insight": "法案还没签，博弈已经开始：稀土股逆势上涨，就是市场在提前给反制手段定价。"
+            },
+            {
+              "heading": "基辅圣诞停火前夕遇袭，多区停电停暖",
+              "body": "12月23日凌晨基辅遭导弹攻击，初步统计至少1死8伤，多区停电停水停暖；克里姆林宫称48小时圣诞停火照旧，乌克兰称首次用国产弹道导弹击中俄军目标。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国际要闻晨报12月23日",
+                  "url": "https://cubelv.com/share/aa86d5eb3307cf454db95503/12-23-%E4%B8%89-%E5%8C%97%E4%BA%AC%E6%8F%9A%E8%A8%80%E5%8F%8D%E5%88%B6%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95-%E5%9F%BA%E8%BC%94%E5%9C%A8%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E9%81%87%E8%A5%B2"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "波斯湾多艘油轮遇袭，冲突外溢",
+              "body": "本周至少四艘油轮在伊拉克与阿联酋外海遇袭，一艘液化气船中弹起火后扑灭、船员平安，肇事者尚不明确。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国际要闻晨报12月23日",
+                  "url": "https://cubelv.com/share/aa86d5eb3307cf454db95503/12-23-%E4%B8%89-%E5%8C%97%E4%BA%AC%E6%8F%9A%E8%A8%80%E5%8F%8D%E5%88%B6%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95-%E5%9F%BA%E8%BC%94%E5%9C%A8%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E9%81%87%E8%A5%B2"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "特朗普首会以色列新总理埃森科特",
+              "body": "以色列新任总理埃森科特12月22日访美与特朗普会晤，议题包括伊朗、加沙与叙利亚；以方事前称光靠空袭推不翻伊朗政权，重点是核计划。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "World Report 12月22日",
+                  "url": "http://thetechpencil.com/article/world-report-2026-12-22"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "新疆三例MERS，感染源不明",
+              "body": "世卫组织称中国报告三例中东呼吸综合征病例，三人无旅行史、未接触骆驼，一人死亡，367名接触者未发现感染，为中国2015年以来首见。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国际要闻晨报12月23日",
+                  "url": "https://cubelv.com/share/aa86d5eb3307cf454db95503/12-23-%E4%B8%89-%E5%8C%97%E4%BA%AC%E6%8F%9A%E8%A8%80%E5%8F%8D%E5%88%B6%E7%BE%8E%E6%99%B6%E7%89%87%E6%B3%95-%E5%9F%BA%E8%BC%94%E5%9C%A8%E8%81%96%E8%AA%95%E5%81%9C%E7%81%AB%E5%89%8D%E5%A4%95%E9%81%87%E8%A5%B2"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "成都冬至吃掉近2万只羊",
+              "body": "冬至当天成都羊肉消费接近2万只，白家市场到货超1.3万只为全年峰值，鲜羊肉批发价每斤31至32元、比去年同期略涨。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "锦观新闻：成都冬至羊肉汤",
+                  "url": "https://news.china.com/socialgd/10000169/20261222/50074445.html"
+                }
+              ],
+              "videos": [],
+              "insight": "一座城市的节日餐桌就是最直观的消费数据：批发价只略涨，说明供给跟得上，节日溢价没失控。"
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "首届天府创新博览会在成都开幕",
+              "body": "12月22日首届天府创新博览会与天府科创大会在成都举行，发布成果转化政策，设立1亿元科技成果先拨后股资金池，省市区三级揭榜挂帅资金15亿元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "经济参考网：首届天府创新博览会",
+                  "url": "http://www.jjckb.cn/20261222/701b67dd3d904a64b4340e9472db7421/c.html"
+                }
+              ],
+              "videos": [],
+              "insight": "成都把钱和政策往成果转化上压，对在蓉学生意味着本地实习和项目机会会变多，值得盯天府新区企业名单。"
+            },
+            {
+              "heading": "保研现在该做的是算排名、查细则",
+              "body": "保研流程一般大三下3至5月夏令营报名、8月底至9月中预推免；12月到2月准备期的关键动作是算清排名、查本校推免办法和学院评分细则。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "保研推免流程指南",
+                  "url": "https://m.kuaiji.com/baoyan/6373192034.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "2026年国补12月底截止，3C最高补500至1500元",
+              "body": "京东国补通道仍开放：手机、平板等按售价15%补贴、单件最高500元，笔记本最高1500元，可叠加以旧换新和平台券，年底截止。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中关村在线：国补月底截止",
+                  "url": "https://mobile.zol.com.cn/1287/12876396.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "成都低空经济大会发布两部团体标准",
+              "body": "12月22日低空经济科创发展大会在成都东部新区开幕，30余家展商、500余家企业参与，发布两部团体标准、产业名录和场景清单。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "航天新闻网：成都低空大会",
+                  "url": "https://www.spacenews.com.cn/article/5812"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：冬天先保睡眠再谈强度",
+              "body": "年末课业和考试密集时，睡眠不足硬练大重量更容易受伤；把训练强度降一档、保证睡眠，进步反而更稳。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "企业级机械硬盘涨到175元/TB，二手跟着新盘涨",
+              "body": "闲鱼12月出现希捷银河Exos X10 10TB标价1750元、约175元/TB的0通电企业盘；B站实采显示机械硬盘是12月中旬唯一集体上涨品类，10T单日曾涨12.8%。解读：二手盘没有独立行情，它是新盘涨价的影子，相对新盘打折、相对历史价已涨数倍。",
+              "imageUrl": [
+                {
+                  "label": "什么值得买：0通电企业盘175元/TB",
+                  "url": "https://post.smzdm.com/p/a26qpvqd/"
+                }
+              ],
+              "links": [
+                {
+                  "title": "B站：闲鱼二手机械硬盘避坑",
+                  "url": "https://www.bilibili.com/en/video/BV1AX9gBKEpE/"
+                }
+              ],
+              "videos": [],
+              "insight": "https://images.squarespace-cdn.com/content/v1/6956501aee4d5e64c7199fdb/3aa8629f-6d51-4502-bb4c-65378868212d/Nel-86.jpg?format=2500w"
+            },
+            {
+              "heading": "PS5中位3079元跌3%，iPhone 17中位4184元",
+              "body": "闲鱼价格指数12月22日更新：PS5中位挂牌3079.50元、较11月跌3%，iPhone 17中位4184元跌1.3%，iPhone 15中位2099元跌0.9%。解读：年底游戏机和手机都在小幅降价，想入手的可以再等春节前卖家清仓。",
+              "imageUrl": [
+                {
+                  "label": "闲鱼价格指数12月版",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "DDR4中位180元，单月涨46.3%",
+              "body": "闲鱼价格指数显示DDR4中位挂牌180元、较11月涨46.3%，RTX 4070中位4425元涨13.5%，RTX 5060中位3100元基本持平。解读：老内存比新显卡涨得凶，说明升级老电脑的人在抢存量，老平台配件的捡漏窗口在关。",
+              "imageUrl": [
+                {
+                  "label": "闲鱼价格指数12月版",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "VR头显二手分化：旧机3350元成交，回收只给一千出头",
+              "body": "PICO新旗舰Space Pro首销价13499元、闲鱼有人14500元收首发版；近两年机龄的PICO 4 Ultra个人成交3350元，回收商报价只有一千出头。解读：同台机器个人卖和回收卖差三倍，卖二手先自己挂、别急着走回收。",
+              "imageUrl": [
+                {
+                  "label": "什么值得买：12月VR二手行情",
+                  "url": "https://post.smzdm.com/p/a70g3mvd/"
+                }
+              ],
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋复职后首访：芯片以后改租不卖",
+              "body": "黄仁勋12月22日在No Priors播客完成复职后首访，为个人错误道歉称百分之百回归，并宣布在监管敏感地区英伟达保留芯片所有权、改租赁交付算力，同时设董事会直管首席合规官。",
+              "imageUrl": "https://www.pymnts.com/wp-content/uploads/2024/03/Jensen-Huang-Nvidia-1.jpg",
+              "links": [
+                {
+                  "label": "CNN Instagram：黄仁勋首访片段",
+                  "url": "https://www.instagram.com/reel/DhQW-bazfco/"
+                },
+                {
+                  "label": "IT之家：复职后首次专访",
+                  "url": "https://www.ithome.com/1/045/806.htm"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "No Priors：与黄仁勋对谈（英文原片）",
+                  "url": "https://www.youtube.com/embed/RW2ExRs1U3o?feature=oembed"
+                }
+              ],
+              "insight": "为什么值得看：卖断改租赁表面是合规，实际把一次性硬件收入变成长期租金，还把芯片全生命周期控制权留在自己手里——管制反而帮巨头找到了更赚钱的模式。"
+            },
+            {
+              "heading": "黄仁勋：五年的事想一年干完",
+              "body": "黄仁勋在GenAI Talks专访中说自己越来越没耐心：智能不再稀缺后，问题变成你有多大野心，原来五年的事现在敢想一年做完。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：黄仁勋专访全文",
+                  "url": "https://finance.sina.cn/2026-12-22/detail-inkeyxxu2545189.d.html"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：这句话的另一面是时间观被压缩——对普通人，规划周期也要跟着缩短，三年计划不如一年内能验证的小闭环。"
+            },
+            {
+              "heading": "辛顿回怼黄仁勋：说我预测全错有点过分",
+              "body": "AI教父辛顿在TED对谈中回应黄仁勋的批评，称2009年他就当着一千名研究者说做神经网络得买英伟达芯片，黄仁勋到2012年才看出来。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [
+                {
+                  "title": "B站：辛顿回怼黄仁勋（TED节选）",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV1yZ17zxEfg/"
+                }
+              ],
+              "insight": "为什么值得看：两位顶级人物吵的不是面子，是AI风险该不该公开谈——卖铲子的人和造理论的人，利益位置决定了他们对风险的说法。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
