@@ -28584,6 +28584,472 @@
           ]
         }
       ]
+    },
+    "2026-12-26": {
+      "overview": "今日判断：贸易休战和芯片封锁同时走，说明中美已经把账分开算——关税可以谈，算力不谈；国内这边钱在往港股和红利躲，AI的钱则从模型本身挪到了内存、产能和能干活的Agent上。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "腾讯混元Hy4.1 flash开源：提速25%，价格不变",
+              "body": "12月24日腾讯发布并开源Hy4.1 flash，总参数2200亿、每Token激活约120亿，支持100万Token上下文。官方称相比上一代提速25%、总Token消耗少三成以上，电脑操作成功率74.9%，定价维持输入0.5元、输出2元/百万Token。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰科技：Hy4.1 flash发布",
+                  "url": "https://tech.ifeng.com/c/8z7BszA7yV6"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "混元新模型上线：提速25%、Token省三成（广州日报视频）",
+                  "url": "https://ugcoss.gz-cmc.com/root/huacheng/upload/news/video/2026/12/24/542f1c4dfc494c4bbdf4f4ca616d70e2.mp4"
+                }
+              ],
+              "insight": "模型竞争的卖点已经从跑分变成单位任务成本：谁能用更少的Token把PPT、表格、表单这些活干完，谁才进得了企业的日常流程。"
+            },
+            {
+              "heading": "南大与华为：AI智能体从零开发EDA工具",
+              "body": "南京大学与华为诺亚方舟实验室合作，让AI智能体在没有现成引擎和技能手册的情况下自主开发C++布局布线工具。报道称在7种RISC-V芯片、45nm/7nm共14组测试中，AI工具表现优于现有商业流程。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI日报：南大与华为EDA突破",
+                  "url": "https://aiforefront.cn/daily/2026-12-25/"
+                }
+              ],
+              "videos": [],
+              "insight": "这对你这个方向是真信号：EDA的壁垒一半是算法、一半是几十年攒下的工程经验，Agent如果能把经验自动试出来，国产EDA缺人的问题就有另一种解法。"
+            },
+            {
+              "heading": "台积电先进产能利用率近97%，2nm、3nm排到2027年",
+              "body": "DigiTimes估算台积电先进节点利用率接近97%，2nm与3nm订单已排进2027年；另有报道称其计划2027年起上调先进制程代工价5%到10%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "半导体简报：台积电利用率近97%",
+                  "url": "https://waper.ai/w/semiconductors-hardware/2026-12-25"
+                }
+              ],
+              "videos": [],
+              "insight": "产能就是定价权。AI芯片再热闹，最后都要排队等晶圆，排队的人越多，台积电越能涨价——这也是为什么各国拼命想把先进产能搬回自己家。"
+            },
+            {
+              "heading": "SK海力士拟出资100亿美元，内存合约拉长到7年",
+              "body": "SK海力士计划未来几年向AI及半导体投资基金出资100亿美元；三星与SK海力士还把与科技巨头的内存长期合同从最长5年延长到7年，部分客户甚至想锁定10年。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI日报：SK海力士与内存长约",
+                  "url": "https://aiforefront.cn/daily/2026-12-25/"
+                }
+              ],
+              "videos": [],
+              "insight": "客户愿意签7年长约，等于公开承认：他们判断AI内存短缺会持续到2028年之后。签长约买的不是内存，是不被断供的确定性。"
+            },
+            {
+              "heading": "谷歌推出网络安全专用模型，AI攻防一起升级",
+              "body": "谷歌近日推出专为网络安全设计的Gemini专用模型，帮助企业应对更复杂的网络威胁；本周微软也把抗量子密码迁移目标从2029年提前到2027年底。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI日报：谷歌网络安全模型",
+                  "url": "https://aiforefront.cn/daily/2026-12-25/"
+                }
+              ],
+              "videos": [],
+              "insight": "AI先把攻击成本打下来，防守就必须跟着自动化。安全从IT部门的预算项，变成了所有用AI的公司都要交的税。"
+            },
+            {
+              "heading": "商汤开源SenseNova-Decision-4B，小模型管调度",
+              "body": "商汤12月23日发布并开源4B多模态决策模型SenseNova-Decision-4B，能处理文本、图像和视频输入，用于意图识别、工具路由等任务。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI日报：商汤开源决策模型",
+                  "url": "https://aiforefront.cn/daily/2026-12-25/"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股本周失守3600点，科创50一周跌8.1%",
+              "body": "12月25日上证指数跌0.73%报3557.74点，深证成指跌1.60%，创业板指跌2.18%，科创50跌2.25%，两市成交1.23万亿元。一周累计沪指跌1.71%、创业板跌6.4%、科创50跌8.1%，全市场仅700余只个股上涨。",
+              "imageUrl": "https://pic.rmb.bdstatic.com/bjh/bb899927a73/241012/5b7283dbea231b1024ef78dc2a597b30.jpeg",
+              "links": [
+                {
+                  "label": "新浪财经周复盘：下蹲蓄力，何时起立",
+                  "url": "https://finance.sina.com.cn/money/fund/jjzl/2026-12-25/doc-inkfiztc6471073.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "跌的不是基本面，是增量资金不肯进场：成交从1.37万亿缩到1.21万亿，场内的人只能互相割。看不懂量的时候，别用涨跌判断方向。"
+            },
+            {
+              "heading": "港股却四连阳，恒生指数一周涨3.14%",
+              "body": "本周港股四个交易日恒生指数四连阳、周涨3.14%，恒生科技涨1.94%，港股通高股息指数涨3.09%，明显跑赢A股。分析认为有对冲基金回补此前做空港股的仓位，也有南向资金看中高股息。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：港股相对超额分析",
+                  "url": "https://finance.sina.com.cn/money/fund/jjzl/2026-12-25/doc-inkfiztc6471073.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "同一个中国资产，A股跌、港股涨，差的是谁在买。便宜到一定程度，空头回补本身就是买盘——价格里有一部分是仓位，不是价值。"
+            },
+            {
+              "heading": "央行与证监会一把手会谈，汇金类平准基金再被点名",
+              "body": "12月24日央行行长潘功胜与证监会主席吴清会谈，提出用好支持资本市场两项工具、优化中央汇金类平准基金功能、完善稳市机制。12月25日央行开展2000亿元1年期MLF，当日4000亿元到期，净回笼2000亿元，为连续第三个月缩量续做。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "金融界早餐：央行证监会会谈",
+                  "url": "https://m.jrj.com.cn/madapter/finance/2026/12/25083959642280.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "一边喊稳市、一边MLF净回笼，说明政策要的是托底不是放水。对普通人最实用的读法：别指望大水漫灌式牛市，钱会更挑方向。"
+            },
+            {
+              "heading": "以旧换新带动销售超2.4万亿元，惠及超3亿人次",
+              "body": "商务部12月24日表示，今年消费品以旧换新带动相关商品销售超2.4万亿元，惠及超3亿人次；明年将优化实施机制，加快智能产品推广，全链条扩大汽车消费。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "金融界：以旧换新数据",
+                  "url": "https://m.jrj.com.cn/madapter/finance/2026/12/25083959642280.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "工行、农行定增落地，六大行补资本收官",
+              "body": "工商银行、农业银行完成向特定对象发行A股，分别募集1000亿元、1600亿元补充核心一级资本。继去年中行、建行、交行、邮储行之后，六家国有大行第二轮增资完成。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "金融界：工行农行定增",
+                  "url": "https://m.jrj.com.cn/madapter/finance/2026/12/25083959642280.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "赚钱机会观察：主题轮动快，技能比追热点稳",
+              "body": "本周资金从AI产业链上游轮动到AI应用、机器人和AI安全，机器人产业链全周宽幅震荡上行。红利方向上证国企红利股息率4.17%，比10年期国债1.54%高约2.6个百分点。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：本周风格轮动",
+                  "url": "https://finance.sina.com.cn/money/fund/jjzl/2026-12-25/doc-inkfiztc6471073.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "对没本金的大三学生，真正的启示不是买什么，而是热点轮动越快、能持续收费的技能越值钱：会做AI安全、机器人调试、EDA脚本的人，赚的是所有追热点的人的钱。"
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "中方警告：芯片法案若实施，将坚决反制",
+              "body": "特朗普12月24日表示将签署国会一致通过的《2026年出口管制现代化法案》。中国外交部12月25日称该法案严重偏离两国元首共识，敦促美方不要推进实施，否则将采取坚决反制；路透称中方考虑扩大稀土出口管制。",
+              "imageUrl": "https://mansheet.net/media/2614167.webp?v=1797987756",
+              "links": [
+                {
+                  "label": "Fox News Instagram帖：芯片法案热议",
+                  "url": "https://www.instagram.com/p/DhV4I4OxoYe/"
+                },
+                {
+                  "label": "半岛电视台：法案内容梳理",
+                  "url": "https://www.aljazeera.com/amp/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "特朗普表态将签署芯片出口管制法案：双轨策略解读",
+                  "url": "https://www.youtube.com/embed/rZveAzn72Ls?version=3&rel=1&showsearch=0&showinfo=1&iv_load_policy=1&fs=1&hl=zh-TW&autohide=2&wmode=transparent"
+                }
+              ],
+              "insight": "休战延半年和芯片法案同一周出现，不是矛盾，是分工：贸易账可以缓，科技账照算。以后看中美消息，先分清是哪一本账。"
+            },
+            {
+              "heading": "俄乌圣诞停火互指违规，克里姆林宫称停火在维持",
+              "body": "俄乌假期停火进入第二天，双方互指违规；克里姆林宫周五称停火按协议维持，泽连斯基周四称多数战场保持平静，但前线仍有平民死亡。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "寰枢12月26日期：停火互指违规",
+                  "url": "https://jhffa.com/digest/2026-12-26"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "芬兰称击落的很可能是俄军巡航导弹，已召见俄大使",
+              "body": "芬兰总统斯图布周五称，空军周三在芬兰中部击落的物体极可能是一枚带爆炸物的俄罗斯空射巡航导弹，芬兰外长已召见俄罗斯大使要求解释。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "寰枢：芬兰击落疑似俄导弹",
+                  "url": "https://jhffa.com/digest/2026-12-26"
+                }
+              ],
+              "videos": [],
+              "insight": "如果证实，这是俄乌战争期间北欧首次击落俄巡航导弹。战争的外溢半径，正在从乌克兰边境往北约腹地扩。"
+            },
+            {
+              "heading": "日本2027财年预算创新高，驻日美军费用涨五成",
+              "body": "日本内阁批准2027财年151.66万亿日元创纪录预算，防卫费大增近五成。日美达成实质协议：2027至2031年日本承担驻日美军费用1.66万亿日元，比上一周期1.1万亿日元涨逾五成，另出资新建驻日美军司令部大楼。",
+              "imageUrl": "https://topcor.ru/uploads/posts/2019-02/thumbs/1550999940_okinava3.jpg",
+              "links": [
+                {
+                  "label": "半岛电视台：日本驻军费用创新高",
+                  "url": "https://www.aljazeera.com/amp/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "TBS：驻日美军费用1.66万亿日元达成实质协议",
+                  "url": "https://www.youtube.com/watch?v=a0_R-ISA1TY"
+                }
+              ],
+              "insight": "同盟不是免费的，账单正在逐年变厚。美国把防务成本往盟友身上摊，盟友则用多出钱换更紧的绑定——这套逻辑以后会出现在更多国家身上。"
+            },
+            {
+              "heading": "韩日外长首次通话，推进下月领导人穿梭外交",
+              "body": "韩国外长林雄淳与日本外相茂木敏充周五通话20分钟，同意共同确保下月两国领导人穿梭外交成功，在双边关系回暖之际加快合作。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "寰枢：韩日外长通话",
+                  "url": "https://jhffa.com/digest/2026-12-26"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "两名宇航员平安夜太空行走，抢修空间站冷却回路",
+              "body": "NASA宇航员阿尼尔·梅农与加拿大宇航员约书亚·库特里克平安夜出舱，更换国际空间站周一失效的冷却回路泵，一根软管因卡扣卡住未能拆下。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "寰枢：平安夜太空行走",
+                  "url": "https://jhffa.com/digest/2026-12-26"
+                }
+              ],
+              "videos": [],
+              "insight": "视野型一条：地面在吵芯片和关税，轨道上的人在平安夜拧卡住的软管。人类最贵的工程，日常维护靠的还是扳手和耐心。"
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "小米17 Ultra全版本降价1000元，6999元起",
+              "body": "小米年货节开启旗舰钜惠，小米17 Ultra全版本降价1000元，到手价6999元起，活动持续至2027年1月3日。该机为1英寸主摄加2亿像素连续光变长焦，6800mAh电池。",
+              "imageUrl": "https://devicehd.com/smartphones/id/resize_image/63e96260ff7af4b68a30409f/",
+              "links": [
+                {
+                  "label": "腾讯新闻潮讯：小米17 Ultra降价",
+                  "url": "https://news.qq.com/rain/a/20261225A0HIHZ00"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "三星Exynos 2700量产，第二代2nm GAA工艺",
+              "body": "三星披露Exynos 2700规格，采用第二代2nm GAA工艺并已进入量产，用并排封装改善散热，热阻最高降低20%，同步提升AI运算性能与能效。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "腾讯新闻潮讯：Exynos 2700量产",
+                  "url": "https://news.qq.com/rain/a/20261225A0HIHZ00"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "半导体实习14家仍在招：ASML、Cadence、英伟达等",
+              "body": "12月25日核查显示，中国硬件与半导体非周期实习本轮14家公司全部仍在开放，包括ASML、Cadence、特斯拉、苹果、高通、英飞凌等，最新一家12月23日开放。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "半导体实习汇总（12月25日核查）",
+                  "url": "https://www.the-inroad.com/off-cycle-internships/hardware-and-semiconductor/china"
+                }
+              ],
+              "videos": [],
+              "insight": "保研和就业两手抓的正确姿势：夏令营之前先攒一段对口实习，简历上那一行比多刷几道题管用，尤其EDA和器件方向。"
+            },
+            {
+              "heading": "国金证券招电子半导体实习生，保研大四可投",
+              "body": "国金证券研究所电子半导体方向实习生12月25日发布，上海，每周4天，协助行业数据库更新和报告撰写；要求2027年及之后毕业的硕士生或大四保研同学，集成电路、电子背景优先。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国金证券半导体实习详情",
+                  "url": "https://www.deizao.net/index/index/shixixq/jobid/327187"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：冬天先保睡眠再加量",
+              "body": "天冷时训练量别硬冲，先把睡眠和热身做足，力量训练注意别让斜方肌代偿，动作质量比重量重要。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "迷你主机二手比全新贵：1699元对1379元",
+              "body": "有记录显示一台大唐R5-6600U迷你主机闲鱼挂1699元，而它当年全新官方价1379元，二手贵320元。原因是板载24GB LPDDR5内存已停产绝版，现在单买内存要命。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：闲鱼迷你主机价格由内存定",
+                  "url": "https://post.smzdm.com/p/ak886q89/"
+                }
+              ],
+              "videos": [],
+              "insight": "卖的不是机器，是涨价前焊死在板上的内存。稀缺性不在性能里，在没法再生产的那部分成本里——这是所有倒挂行情的共同结构。"
+            },
+            {
+              "heading": "DDR4内存12月挂价中位180元，环比涨46.3%",
+              "body": "闲鱼价格指数12月数据（更新至12月25日，2693个商品样本）显示，DDR4搜索挂价中位180元，较11月涨46.3%；DDR5现货价12月却跌了约16%，零售端还没跟上。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼价格指数12月版",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "现货跌、零售涨、闲鱼跟着零售走，三层价格隔着库存和渠道加价。想捡漏先分清你盯的是哪一层，盯错层就会越等越贵。"
+            },
+            {
+              "heading": "二手iPhone小幅阴跌：15约2075元，17约4161元",
+              "body": "12月闲鱼挂价中位：iPhone 15为2075元、环比跌2.1%，iPhone 17为4161元、跌1.8%，iPhone 13为980元、跌2%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼价格指数：iPhone挂价",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "手机是标准品，二手价跟着新机降价稳步阴跌，没有故事可讲。越是没故事的品类，价格越诚实，适合刚需直接下手。"
+            },
+            {
+              "heading": "显卡分化：RTX 4070涨13.5%到4425元，5060约3100元",
+              "body": "12月闲鱼挂价中位：RTX 4070为4425元、环比涨13.5%，RTX 5060为3100元、基本持平，RTX 3060为1892.5元、跌1.7%，PS5为3088.5元、跌2.8%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼价格指数：显卡与PS5",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "老卡涨、新卡平，涨的是显存和已被验证的性能。AI把大显存卡的价格托住了，游戏卡的定价逻辑正在被算力需求改写。"
+            },
+            {
+              "heading": "捡漏观察：95到130元的云终端，只适合挂机",
+              "body": "华为CT5200企业淘汰云终端闲鱼挂95到130元，赛扬双核、2GB内存、16GB存储，10W功耗，一个帖子6万人次围观；惠普t730准系统128元、带8G内存238元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：云终端行情",
+                  "url": "https://post.smzdm.com/p/ak886q89/"
+                }
+              ],
+              "videos": [],
+              "insight": "便宜到这个份上，买的是24小时不关机的资格，不是性能。分清需求再下单，它当软路由和下载机香，当电脑用就是坑。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "雷军直播极寒续航：车外零下25度，车内29度",
+              "body": "12月25日雷军直播驾驶小米澎程N70 Max从哈尔滨到黑河冬测基地，全程593.2公里、6个多小时，车内外温差最高54度。他还明确说10年之内不会造摩托车，目前也没有造火箭的计划。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪科技：雷军直播极寒续航",
+                  "url": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfivmf6467666.shtml"
+                },
+                {
+                  "label": "凤凰科技：雷军称10年内不造摩托车",
+                  "url": "https://tech.ifeng.com/c/8z9BtA9F0rM"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：他把冬测这种内部流程做成直播，等于把信任成本公开化——参数谁都能写，敢直播跑600公里极寒高速的没几家。说不造什么，同样是给市场划边界。"
+            },
+            {
+              "heading": "张培仁：AI学不会的三个I",
+              "body": "工研院院长张培仁在《话时代人物》专访中说，人类有三个AI难以取代的优势：implicit隐含意义、innovative创新、intuition直觉。他举例自己用AI翻译最新论文，遇到极具创意的内容就常出错。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "三立iNEWS：张培仁谈AI取代",
+                  "url": "https://inews.setn.com/news/1959893"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：这套分法比AI会不会取代人有用得多——AI强在有大量先例的任务，弱在没先例、靠默会知识的判断。你选方向时，往后者靠。"
+            },
+            {
+              "heading": "曾祥敏：AI时代新闻更要抵达现场与人心",
+              "body": "12月25日2026智媒体50人会议在成都举行，中国传媒大学教授曾祥敏受访时说，AI应该带来提质增效而非只降本增效，技术是方法、价值才是方向，新闻仍要靠人到现场。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "凤凰网：曾祥敏专访",
+                  "url": "https://feng.ifeng.com/c/8z9DdwURYsd"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：这句话能平移到所有行业——AI把生产变便宜之后，稀缺的就变成现场、判断和信任。谁掌握这三样，谁就不怕被工具替代。"
+            },
+            {
+              "heading": "特朗普：保护精英芯片，其他芯片想卖",
+              "body": "特朗普谈芯片法案时说，法案很多细节由总统决定，我们想保护精英芯片，但其他芯片我们想出售；此前他还短信《华尔街日报》称只该锁Blackwell、其余全卖。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中华网：特朗普将签芯片法案",
+                  "url": "https://news.china.com/socialgd/10000169/20261225/50086414_all.html"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：这句话是理解未来几年管制的钥匙——封锁的边界不在芯片这个品类，而在性能档位。档位之下是生意，档位之上是战略。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
