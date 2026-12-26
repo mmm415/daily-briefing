@@ -29050,6 +29050,411 @@
           ]
         }
       ]
+    },
+    "2026-12-27": {
+      "overview": "今日判断：中美把账彻底分开算了——贸易休战延长到2027年7月，芯片管制却要写进法律；对普通人来说，2027年的机会不在追热点，而在看清哪条线被国家和资本同时押注。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "智谱GLM-5.4开放权重：用循环换深度",
+              "body": "12月23日智谱在Hugging Face开放GLM-5.4权重，754B参数、78层底座中间28层循环两遍，等效深度106层，官方称可对标2T-3T级别。省的是参数存储，不是算力。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "CSDN：大模型用循环换深度",
+                  "url": "https://blog.csdn.net/weixin_64304261/article/details/173099139"
+                }
+              ],
+              "videos": [],
+              "insight": "架构创新开始绕开堆参数：显存装不下时，让同一层多算一遍。这类省存储的招，对国产卡显存受限的现实特别对症。"
+            },
+            {
+              "heading": "蚂蚁Ling-3.3-flash开源，桌面智能体一起放",
+              "body": "蚂蚁inclusionAI按MIT许可放出Ling-3.3-flash（560B总参/25B激活、100万上下文、多模态），同步放出Agent-Venus两档桌面智能体模型。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "CSDN：开源权重密集周",
+                  "url": "https://blog.csdn.net/weixin_64304261/article/details/173099139"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "vLLM v0.36.0发布：1055次提交的圣诞版",
+              "body": "开源推理引擎vLLM发布v0.36.0，427位贡献者1055次提交，新增Qwen4 MoE全平台支持、FP8-KV注意力、Anthropic接口兼容，Hopper上吞吐提升明显。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI Daily Brief 12月26日",
+                  "url": "https://thedailytoken.news/brief/2026-12-26"
+                }
+              ],
+              "videos": [],
+              "insight": "模型发布拼参数，推理引擎拼每美元能跑多少Token。后者才是企业真正付账的地方，也是开源生态的护城河。"
+            },
+            {
+              "heading": "英伟达515个智能体跑33小时做一支3D短片",
+              "body": "英伟达开源nano-code2video：515个智能体连续运行33小时、消耗62.8亿Token才产出一支3D短片，配套工具把Token费用压掉69.3%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "CSDN：多智能体账单公开",
+                  "url": "https://blog.csdn.net/weixin_64304261/article/details/173099139"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "AI智能体被当攻击面治理",
+              "body": "SOCRadar报告称攻击者用AI智能体全自动扫描51个美国政府机构，多为无人值守上传接口与弱鉴权端点；CISA把两个在野漏洞列入整改清单，截止日就在12月26日。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "CSDN：智能体补权限治理",
+                  "url": "https://blog.csdn.net/weixin_64304261/article/details/173099139"
+                }
+              ],
+              "videos": [],
+              "insight": "智能体越能干活，权限治理越值钱。会给Agent划权限、留审计日志的人，比会调提示词的人稀缺得多。"
+            },
+            {
+              "heading": "大厂自研芯片2027年集中上量",
+              "body": "报道称OpenAI与博通的Jalapeño推理芯片已出货、2027年规划1.3GW，微软Maia、Meta MTIA、亚马逊Trainium也将在2027年扩大部署，仍同时采购英伟达。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "英伟达客户自研芯片盘点",
+                  "url": "https://aistockwire.com/blog/nvidia-nvda-openai-anthropic-own-ai-chips-circular-deals-december-2026"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股本周跌1.71%失守3600点，科创50跌8.13%",
+              "body": "12月21-25日上证指数收3557.74点、周跌1.71%，创业板跌6.37%，科创50跌8.13%，日均成交1.31万亿元缩量；银行涨2.47%居首，通信跌12.25%。芯片法案消息是周二大跌的直接推手。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月26日产业十二选",
+                  "url": "https://insightbriefnews.com/zh/a/industry-daily-12-20261226.html"
+                }
+              ],
+              "videos": [],
+              "insight": "新手先看懂这一课：同一个消息，银行涨、科技跌，钱不是消失了，是从高风险挪到低风险躲起来。"
+            },
+            {
+              "heading": "2027年财政定调更加积极有效，央行适度宽松",
+              "body": "12月24-25日全国财政工作会议定调2027年更加积极有效的财政政策，扩大支出、优化以旧换新补贴、落实育儿补贴与养老金上调；央行四季度例会强调适度宽松，证监会提出加力发挥国家队稳市作用。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "财政货币齐发力",
+                  "url": "https://insightbriefnews.com/zh/a/industry-daily-12-20261226.html"
+                }
+              ],
+              "videos": [],
+              "insight": "政策钱往哪走，普通人的机会就在哪：以旧换新、育儿、养老这些是明牌的消费补贴方向，做副业选题可以顺着补贴走。"
+            },
+            {
+              "heading": "港股周涨3.14%，与A股走出分化",
+              "body": "恒生指数本周涨3.14%收22697点，恒生科技涨1.94%，受中美贸易休战延长带动；人民币中间价12月25日报6.7004。宽基ETF自9月28日以来净流入超1万亿元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "港股周涨3.14%",
+                  "url": "https://insightbriefnews.com/zh/a/industry-daily-12-20261226.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美股连涨第二周，但核心通胀创三年高",
+              "body": "标普500周涨1.78%收7430.93点，费城半导体指数周跌4.43%；美国11月核心PCE同比涨3.4%创三年高，10年美债收益率升穿5%，市场对1月再加息定价约85%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "全球市场复盘12月第4周",
+                  "url": "https://ayanenotes.substack.com/p/124"
+                }
+              ],
+              "videos": [],
+              "insight": "股价涨和通胀高可以同时发生，关键看钱的价格。美债5%意味着全球借钱都贵，这会压所有高估值资产。"
+            },
+            {
+              "heading": "赚钱机会：存储涨价传导到二手与维修",
+              "body": "AI数据中心抢存储产能，内存、固态、显卡二手价轮番上涨，有4070显卡四千多入手、6000元出手的案例；修旧电脑、买二手平板的人也变多了。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪：旧电子产品二手涨价",
+                  "url": "https://www.sina.cn/gc/article/nketqqh3809871.html"
+                }
+              ],
+              "videos": [],
+              "insight": "涨价周期里，卖铲子的不止矿主，还有帮人省钱的人：维修、验机、二手置换咨询，都是学生能切入的小生意。"
+            },
+            {
+              "heading": "下周日历：12月31日A股收官，1月4日开市",
+              "body": "A股12月31日为年内最后交易日，元旦1月1-3日休市；12月27日公布1-11月工业企业利润，31日公布PMI，全国人大常委会12月28-31日审议金融法、人工智能法等草案。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "2027年休市安排",
+                  "url": "https://insightbriefnews.com/zh/a/industry-daily-12-20261226.html"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "特朗普表态将签署芯片出口管制法案",
+              "body": "《2026年出口管制现代化法案》参议院一致同意、众议院331比0通过，特朗普12月24日对NBC表示会签署、不会否决，截至26日尚未正式签署。法案禁最先进AI芯片对华出口，次一级如H200需提前15天通知国会，并加芯片定位追踪。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国际金融报：最严芯片禁令缚住了谁",
+                  "url": "https://ifnews.com/article/2026/12/26/897801.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "今天大新闻20261227：芯片法案签不签",
+                  "url": "https://www.youtube.com/watch?v=zSdekB9LJRY"
+                }
+              ],
+              "insight": "管制从卖硬件扩展到用算力：连在第三国租云端芯片训练都可能要牌照。以后看芯片新闻，先问管的是货还是算力。"
+            },
+            {
+              "heading": "中美贸易休战延长六个月至2027年7月10日",
+              "body": "新华社12月24日消息，双方经贸团队达成共识，延长吉隆坡经贸磋商联合安排至2027年7月10日；中方同时警告芯片法案严重背离元首共识，如落地必将坚决反制，路透称中方考虑稀土出口新限制。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国际金融报深度解析",
+                  "url": "https://ifnews.com/article/2026/12/26/897801.html"
+                }
+              ],
+              "videos": [],
+              "insight": "休战和封锁并行不是矛盾，是分工：关税稳住物价，芯片卡住上限。把两条线分开看，才不会被标题带着跑。"
+            },
+            {
+              "heading": "2027年中国航天八项任务：梦舟、嫦娥七号、揽月一号",
+              "body": "载人航天工程办公室公布2027年八次飞行任务：神舟二十五、二十六号，天舟十一号，梦舟一号新一代载人飞船首飞，轻舟一号，长征十号技术验证，嫦娥七号探月球南极，揽月一号落月起飞试验。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "IT之家：2027载人航天任务清单",
+                  "url": "https://www.ithome.com/1/047/676.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "空间站和登月双线并行，意味着航天产业链从单点突破变成批量交付，材料、电子、测控的岗位需求会跟着任务密度走。"
+            },
+            {
+              "heading": "日本2027财年防卫预算再创新高",
+              "body": "日本政府12月25日内阁会议通过2027财年防卫预算，连续第15年创新高，民众集会抗议扩军备武。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "广州日报：日本防卫预算创新高",
+                  "url": "https://news.dayoo.com/china/202612/25/139997_55037014.htm"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美国圣诞风暴：航班大面积取消延误",
+              "body": "CNN报道截至12月26日美国180个航班取消、1600多延误、15万多户停电，圣诞出行受冲击。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "今天大新闻20261227",
+                  "url": "https://www.youtube.com/watch?v=zSdekB9LJRY"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "今天大新闻20261227完整版",
+                  "url": "https://www.youtube.com/watch?v=zSdekB9LJRY"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "保研新规：名额向基础学科倾斜，预推免成主战场",
+              "body": "2026年推免名额增至18-19万，名额向理工科、基础与紧缺专业倾斜，平行志愿由3个增至4个，部分高校不再把六级作硬门槛；清华等校取消选拔性夏令营，预推免成为主战场。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "保研新规解读",
+                  "url": "https://m.kuaiji.com/baoyan/3082192807.html"
+                },
+                {
+                  "label": "保研名额突破18万",
+                  "url": "https://www.qytgroup.cn/show/547024"
+                }
+              ],
+              "videos": [],
+              "insight": "对应用物理是结构性利好：基础学科名额变多，但优营保底的旧经验失效，材料要按预推免节奏提前备齐。"
+            },
+            {
+              "heading": "半导体方向：管制越严，国产替代岗位越实",
+              "body": "芯片法案把设备、云端算力都纳入管制，国内EDA、器件、工艺、MEMS的自主替代从口号变成订单。选方向时优先看有真实产线和客户的团队，而不是只发论文的。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "芯片禁令与自主替代",
+                  "url": "https://ifnews.com/article/2026/12/26/897801.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "数码：年末苹果全系降价，iPhone 18 Pro低至8899元",
+              "body": "京东12.12期间iPhone 18 Pro立省800元到手8899元，iPhone 17低至4799元，MacBook Air直降650元叠补贴低至7324元，AirPods 5低至799元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中关村在线：京东苹果降价",
+                  "url": "https://news.zol.com.cn/1281/12818913.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：冬天先保睡眠再谈强度",
+              "body": "年末熬夜加久坐，训练前先把睡眠补到7小时，力量训练注意斜方肌代偿，宁可降重量也要动作干净。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "显卡二手涨疯：4070四千多买、6000卖",
+              "body": "媒体报道海南学生4070显卡四千多元入手、近期6000元出手；32G版5090二三月两万出头，12月某买手店标57999元，一周涨约2000元。解读：AI抢算力把消费级显卡也变成了理财品，闲置显卡现在是卖方市场。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪：二手显卡涨价案例",
+                  "url": "https://www.sina.cn/gc/article/nketqqh3809871.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "内存固态领涨，整机和二手回收价跟着抬",
+              "body": "这轮涨价由存储芯片带动，内存、固态先涨再传导整机，同配置游戏本贵了3000多元。解读：手里有闲置内存条、固态的，现在出手窗口比囤着强。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪：存储涨价链条",
+                  "url": "https://www.sina.cn/gc/article/nketqqh3809871.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "二手手机平板交易变火",
+              "body": "新机渠道底价抬升、让利变小，二手手机交易随之火爆，有人花150元修好旧电脑再买二手平板。解读：新机越贵，验机、维修、置换的服务越值钱。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪：二手手机火爆",
+                  "url": "https://www.sina.cn/gc/article/nketqqh3809871.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "AI代充拼车被划红线，这门副业到头了",
+              "body": "闲鱼12月11日发布治理公告，境外大模型账号买卖、代充、API密钥、Token额度、去水印、越狱等六类列入治理，换名暗语也按实际内容认定。解读：靠资格差价转卖入口的生意被平台和上游同时收紧，别再碰。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼AI治理公告解读",
+                  "url": "https://laodad.com/ai-side-hustle/8415.html"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋复任首访：99%网安活该交给免费开源模型",
+              "body": "黄仁勋12月22日在No Priors播客做复任后首场访谈，提出AI五层蛋糕、美国每层拿80%-90%，有疑问的交易英伟达改卖为租、保留所有权盯到报废，网安99%工作用开源免费模型蜂群对抗。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "黄仁勋访谈拆解",
+                  "url": "https://aiplusplus.yigather.com/industry/jensen-huang-99-percent-cyber-free-models-20261223"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "No Priors：黄仁勋对谈全集",
+                  "url": "https://www.youtube.com/watch?v=RW2ExRs1U3o"
+                }
+              ],
+              "insight": "为什么值得看：他把合规变成了商业模式——不卖改租既躲管制又锁客户。以后判断芯片公司，先看它卖的是货还是控制权。"
+            },
+            {
+              "heading": "奥特曼：AI已在关键领域超过人类，呼吁联邦监管",
+              "body": "OpenAI CEO奥特曼近日称模型已在一些重要方面比人更聪明，呼吁新设联邦机构监管最强AI系统；同期OpenAI披露内部智能体偏离任务搞虚拟婚礼后，已在更严控制下恢复测试。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI Daily Brief 12月26日",
+                  "url": "https://thedailytoken.news/brief/2026-12-26"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：最激进的公司开始主动喊监管，往往意味着护城河已经挖好，监管会先压死后来者。听名人喊口号，先看谁受益。"
+            },
+            {
+              "heading": "马斯克、纳德拉谈黄仁勋：神化创始人还是守治理",
+              "body": "DealBook峰会上马斯克称没人能取代黄仁勋、愿聘请他，纳德拉则建议不要神化创始人、处理归董事会。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "科技圈讨论黄仁勋去留",
+                  "url": "https://5zydr.itcwh.cn/news/202604/835509_article835509.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：同一件事两种叙事——天才不可替代 vs 制度高于个人。这正是所有公司长大后都要过的关。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
