@@ -29824,6 +29824,510 @@
           ]
         }
       ]
+    },
+    "2026-12-29": {
+      "overview": "今天最大的信号是规则在锁定：美国把芯片管制写进法律、中国给AI立基础法、保研新规把2028届的节奏整体前移——以后拼的不只是能力，还有谁先看懂规则、谁的准备不踩线。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "美国AI芯片管制要变“成文法”了",
+              "body": "特朗普12月27日表示不签署《2026年出口管制现代化法案》、也不否决，报道称该法案预计2027年1月1日自动生效，涵盖先进AI芯片出口、芯片流向监控和设备出口协同。",
+              "imageUrl": "https://www.abcmoney.co.uk/wp-content/uploads/2024/08/getty-images-NZkh-V8Plek-unsplash-scaled.jpg",
+              "links": [
+                {
+                  "label": "BBC中文：特朗普谈AI芯片出口法案",
+                  "url": "https://www.facebook.com/bbcnewstrad/posts/pfbid0KJYVM1c3gJU7x2b2zGRW5z2vNn5itK52Haigvt96gFXZ3pGKNFYV4ZJ9MGzScaQXl"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "【特朗普拒签芯片法案】美股与港股开市直击 2026-12-28",
+                  "url": "https://www.youtube.com/watch?v=WlZnct0POV8"
+                }
+              ],
+              "insight": "管制从行政规则升级为法律后，短期反复的空间变小，国产算力要拼的不只是单颗芯片，而是芯片、设备、软件和服务的整套体系。"
+            },
+            {
+              "heading": "中国《人工智能法草案》开始审议",
+              "body": "十四届全国人大常委会第二十六次会议12月28日在北京开幕、会期至12月31日，开始审议《中华人民共和国人工智能法草案》，共6章81条，提出分级分类治理，并对“关键人工智能”作特别规定。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "第一财经：人工智能法草案提请审议",
+                  "url": "https://www.yicai.com/news/103510407.html"
+                },
+                {
+                  "label": "腾讯新闻：对关键人工智能治理作特别规定",
+                  "url": "https://news.qq.com/rain/a/20261228A0E0X300"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "SK海力士抢先量产下一代HBM4E",
+              "body": "SK海力士12月27日宣布完成第7代高带宽内存HBM4E研发，并率先启动8层32GB产品早期量产，公司自测称单引脚速率超过16Gbps、能效较HBM4提升20%以上。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月28日AI日报：HBM4E与英伟达EUV产能占比",
+                  "url": "https://alladvancedai.com/blog/ai-news-december-28-2026"
+                }
+              ],
+              "videos": [],
+              "insight": "AI芯片的瓶颈不只在计算核心，内存带宽和能效越来越决定一台AI服务器到底能跑多快、耗多少电。"
+            },
+            {
+              "heading": "DeepSeek、蚂蚁都在把Agent做得更“省钱”",
+              "body": "12月28日简报称，DeepSeek发布开源智能体运行框架DeepSeek Harness 0.4.0首个候选版，支持给辅助任务单独配置轻量模型；蚂蚁集团则公开了无需重新训练、合并10款专业模型的相关成果。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "2026年12月28日全球AI新闻简报",
+                  "url": "https://kimkj.com/zh/daily-briefing-zh/?mod=document&uid=26342"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Nature看2027年AI：机器人、Agent与立法（B站中文讲解）",
+                  "url": "https://www.bilibili.com/en/video/BV1JrmfzKE6k"
+                }
+              ]
+            },
+            {
+              "heading": "自变量开始向同行卖机器人“大脑”",
+              "body": "自变量12月28日更新服务平台“衍进”，以模型即服务方式向机器人厂商、系统集成商和开发者开放具身大模型，并分个人版与商用版。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "自变量要给造机器人的同行卖“大脑”了",
+                  "url": "https://finance.sina.com.cn/wm/2026-12-28/doc-inkfsnqc4629543.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "斗山让AI Agent自己决定怎么打磨零件",
+              "body": "斗山机器人12月28日宣布，将在CES 2027首发与英伟达合作的“Agentic Sanding”方案，由AI智能体识别工件、仿真定参数、打磨后自检返工，称53组工艺参数仿真时间缩短约84%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "斗山机器人CES 2027首发AI智能体打磨方案",
+                  "url": "https://gsment.com/article/d20261228-doosansanding1.html"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股年末缩量，钱先躲进“红利”里",
+              "body": "12月28日上证指数跌0.11%报3553.67点、深证成指跌0.34%、创业板指涨0.23%，沪深两市成交1.13万亿元、较前一交易日缩量919亿元；油气、电力和红利低波等方向相对抗跌。这只是行情记录，不构成投资建议。",
+              "imageUrl": "https://cms.investo.info/wp-content/uploads/2019/01/ASIAN_STOCKS_MARKET_SCREEN_REUTERS_260815.jpg",
+              "links": [
+                {
+                  "label": "12.28 ETF综述：量能新低、红利阵营飘红",
+                  "url": "https://finance.sina.com.cn/jjxw/2026-12-28/doc-inkfsswh6033921.shtml"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "特朗普拒签芯片法案与港股跨年展望（YouTube中文）",
+                  "url": "https://www.youtube.com/watch?v=MEdqkmVGJJ0"
+                }
+              ],
+              "insight": "年末资金更怕波动时，会先选分红和现金流更确定的资产；对新手来说，先看懂“钱为什么躲起来”，比追涨跌更重要。"
+            },
+            {
+              "heading": "港股科技股被芯片管制和加息预期一起压",
+              "body": "12月28日恒生指数跌1.38%报22383.55点，恒生科技指数跌3.48%报3495.72点，科网、芯片和人形机器人概念承压。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "港股2026年12月28日：关税休战延期与年末资金面",
+                  "url": "https://deepmarket.report/zh/report/hk_stocks/2026-12-28"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "工业利润涨14.8%，电子行业一家拉动一大截",
+              "body": "国家统计局12月27日公布，1—11月规模以上工业企业利润总额74548.5亿元、同比增长14.8%，其中电子行业利润同比增长1倍，拉动全部规上工业利润增长10个百分点。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "前11月规上工业企业利润增长14.8%",
+                  "url": "https://finance.sina.cn/2026-12-28/detail-inkfrrkp4762637.d.html"
+                }
+              ],
+              "videos": [],
+              "insight": "这说明AI算力、智能终端和自动化需求已经真实变成企业利润；对想赚钱的学生，半导体、电子材料和设备方向的就业含金量值得重点看。"
+            },
+            {
+              "heading": "光伏、锂电池要控产能，AI词元供给也要促",
+              "body": "12月28日盘前要闻汇总称，工信部提出综合整治无序非理性竞争、做好光伏和锂电池等产能调控，国家数据局则研究出台政策促进词元生产供给。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "A股盘前市场要闻速递（2026-12-28）",
+                  "url": "https://worldattention.com/wire/4503599627453035"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中美关税休战延期半年，出海链先松一口气",
+              "body": "报道称中美已确认将关税休战延长6个月至2027年7月10日，维持现行较低关税水平；11月我国工程机械出口额64.44亿美元、同比增长23.2%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "港股12月28日：关税休战延期提振中概",
+                  "url": "https://deepmarket.report/zh/report/hk_stocks/2026-12-28"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "一人公司补贴落地，AI副业有了新入口",
+              "body": "昆明12月25日公开支持人工智能OPC（一人公司）措施，符合条件者可获5000元一次性创业补贴，电商创业项目最高补贴3万元，并支持跨境、AI内容创作和产业应用等方向。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "昆明市支持人工智能OPC创新创业发展若干措施",
+                  "url": "https://www.km.gov.cn/c/2026-12-25/5136365.shtml"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "美军打击哈瓦那港，时隔65年再对古巴直接动武",
+              "body": "12月28日凌晨，美军F-35从古巴领空外投下32枚精确制导炸弹，打击哈瓦那港军事设施和海军造船厂，美方称目标是古巴进攻性无人机和导弹项目，古巴称1人受伤。中国外交部强烈谴责，称其严重违反国际法和《联合国宪章》。",
+              "imageUrl": "https://worldaffair.org/wp-content/uploads/2026/01/5c439795e3f9a7b16069bac95d47c28a.jpg",
+              "links": [
+                {
+                  "label": "新华网三问美国打击古巴（2026-12-28）",
+                  "url": "https://www.news.cn/world/20261228/7a870685e23e4190816b0d39849cf96d/c.html"
+                },
+                {
+                  "label": "第一财经：美军突袭古巴，特朗普图什么",
+                  "url": "https://www.yicai.com/news/103510458.html"
+                },
+                {
+                  "label": "Instagram热门帖：东森新闻哈瓦那打击画面",
+                  "url": "https://www.instagram.com/reel/DhfkIHWMoaS/"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "真对古巴动手了！特朗普：打击完全成功！（B站）",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV1gH1ZzVEL6/"
+                }
+              ],
+              "insight": "这不只是拉美一地冲突——美国把“家门口安全”重新军事化，会连带抬高能源、航运和大国博弈的风险溢价。"
+            },
+            {
+              "heading": "美国芯片出口管制法案将自动生效，中国警告反制",
+              "body": "特朗普12月27日称不会签署《2026年出口管制现代化法案》，但也不否决，法案将于2027年1月1日自动成为法律，收紧对华先进AI芯片及制造设备出口。12月28日外交部发言人毛宁称如实施中方将坚决反制；当日中芯国际等亚洲芯片股下跌。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月28日贸易战追踪：芯片管制临近生效（英文）",
+                  "url": "https://petersworld.org/trade-war-update-dec-28/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "澜湄合作2.0启动，中柬泰发表桂林共识",
+              "body": "12月28日，李强在桂林与泰国总理阿努廷共同主持澜沧江—湄公河合作第五次领导人会议，通过《桂林宣言》《澜湄合作2.0概念文件》等9份成果文件，涵盖数字经济与AI、绿色澜湄、打击网赌电诈。同日中柬泰三方会晤发表桂林共识，柬泰边境保持停火。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "外交部：澜湄合作第五次领导人会议桂林宣言",
+                  "url": "https://www.mfa.gov.cn/zyxw/202612/t20261228_12087212.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "全国铁路调图，京沪高铁首开一站直达",
+              "body": "12月28日零时起全国铁路实行2027年一季度运行图，图定旅客列车12418列；京沪高铁全部按时速350公里运行，北京南至上海虹桥首开4列一站直达，最快4小时08分。上海至成都、重庆等跨线大站快车同步开通，旅时分别压缩1小时26分、1小时14分。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "北京市政府：新运行图12月28日起实行",
+                  "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261228_5023940.html"
+                },
+                {
+                  "label": "央广网：京沪一站直达最快4小时08分",
+                  "url": "https://travel.cnr.cn/dj/20261210/t20261210_527899484.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "俄拒绝永久停火，节日停火后战事恢复",
+              "body": "12月28日，俄外长拉夫罗夫表示俄方不会同意永久停火，称暂停会让乌军重组；48小时圣诞停火12月25日结束后，俄军恢复打击，扎波罗热等地至少3人死亡。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "China Daily香港版：俄拒绝永久停火（英文）",
+                  "url": "https://www.chinadailyhk.com/hk/article/644877"
+                }
+              ],
+              "videos": [],
+              "insight": "短暂停火解决的是日历，不是领土与安全安排这些政治条件——能源和粮食价格对欧洲的牵制短期内还松不下来。"
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "保研新规直击2028届：资格7月底锁定、只认首修成绩",
+              "body": "教育部教学厅〔2026〕1号新规自2028届（2024级）起施行，校内推免推荐提前至每年7月底前完成，考核录取在8月上旬至9月下旬，必修课只认首次成绩、重修刷分不计排名，平行志愿由3个增至4个。",
+              "imageUrl": "https://www.istgroup.com/en/wp-content/uploads/2024/03/csr_20231214-4.jpg",
+              "links": [
+                {
+                  "label": "保研新规是什么？一篇讲清楚（2026-12-01）",
+                  "url": "https://m.kuaiji.com/baoyan/8057192606.html"
+                },
+                {
+                  "label": "28届推免节奏重大调整：7月底前完成遴选",
+                  "url": "https://www.eic.org.cn/news/detail/293c139e74f14405a90de1e994c9cc21"
+                }
+              ],
+              "videos": [],
+              "insight": "对2024级来说，大三下每一门课都是最终排名的一部分，准备节奏必须整体前移半年，不能再等大三暑假补背景。"
+            },
+            {
+              "heading": "EDA实习在招：新思科技上海、楷登南京",
+              "body": "新思科技上海ZeBu仿真加速、HAPS原型验证实习12月22日发布，3至6个月、2027年3月1日开始，面向电子/计算机相关在读硕士，要求熟悉EDA流程；楷登电子南京物理设计实习做综合、布局布线、CTS和时序分析。两类岗位均未披露官方薪资。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新思科技ZeBu应用工程实习·上海",
+                  "url": "https://watchjobs.net/zh/explore/job/c593-6895c10ca794ca91/ZeBu-Emulation-Application-Engineering-Intern-%E6%96%B0%E6%80%9D%E7%A7%91%E6%8A%80"
+                },
+                {
+                  "label": "楷登电子物理设计实习·南京",
+                  "url": "https://watchjobs.net/zh/explore/job/c540-c91a6e28de3f1d42/Intern-Physical-Design-Engineer-%E6%A5%B7%E7%99%BB%E7%94%B5%E5%AD%90"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "IC招聘为何都要求熟悉65/40/28/22nm工艺（抖音，旧视频作方向参考）",
+                  "url": "https://www.douyin.com/video/7506723242334342409"
+                }
+              ],
+              "insight": "EDA是芯片产业链里壁垒最高、国产替代最迫切的一环，物理设计和验证经验对跨考集成电路的学生是实打实的加分项。"
+            },
+            {
+              "heading": "字节存算一体芯片实习：器件物理背景对口",
+              "body": "字节跳动北京存算与AI芯片可靠性实习12月3日发布，要求硕士及以上在读，微电子、半导体物理与材料等专业优先，做HTOL、温度循环等可靠性测试，需器件物理和失效机理基础；日常实习3个月以上，薪资未披露。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "字节跳动可靠性实习生（存算与AI）·北京",
+                  "url": "https://jinliqiuzhi.com/jobs/1191832.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "年末手机降价：旧旗舰靠国补叠加探底",
+              "body": "12月28日中关村在线好价显示，华为Pura 80 Pro+天猫精选叠加补贴后实付4654.05元、直省约1145元；vivo X300 Ultra 12GB+512GB京东叠加满减和政府补贴后实付6459.01元。价格实时变动，下单前以结算页为准。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "华为Pura 80 Pro+直降1145元（2026-12-28）",
+                  "url": "https://mobile.zol.com.cn/1290/12902065.html"
+                },
+                {
+                  "label": "vivo X300 Ultra限时特惠（2026-12-28）",
+                  "url": "https://mobile.zol.com.cn/1290/12903602.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "7999跌到3899！Pura 80腰斩对决涨价小米18怎么选？（YouTube中文）",
+                  "url": "https://www.youtube.com/watch?v=3wz2SQhZlI4"
+                }
+              ]
+            },
+            {
+              "heading": "学生向千元机：OPPO A6s Pro到手约1444元",
+              "body": "12月28日OPPO京东自营促销，A6s Pro 8GB+256GB原价1999元，叠加国家补贴和满减后到手1444.15元，主打IP69K防水和湿手触控。国补资格因地区而异，最终价以结算页为准。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "OPPO A6s Pro青云直上版限时特惠（2026-12-28）",
+                  "url": "https://mobile.zol.com.cn/1290/12902698.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "冬季健身一句话：避开清晨、别一上来就冲强度",
+              "body": "12月27日医师提醒，冬季运动避开清晨最低温时段和熬夜后高强度训练，先做5至10分钟低强度暖身；出现胸痛、呼吸困难、异常心悸或头晕应立即停止并就医。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "冬季运动3地雷、6警讯快就医（2026-12-27）",
+                  "url": "https://health.ltn.com.tw/article/paper/1783796"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "AI代充/成品号：便宜的是账号归属，不是功能",
+              "body": "12月27日行情统计显示，ChatGPT Plus代充中位价约137.15元、最低72元；12月28日核价的成品号约64.90—82.50元、直充自己账号约126.50元。闲鱼12月11日治理公告后，代充交易进一步向站外发卡渠道迁移。",
+              "imageUrl": "https://cdn.theworldofchinese.com/media/images/Xianyu_neighborho.format-webp.width-1000.jpegquality-85.webp",
+              "links": [
+                {
+                  "label": "订阅家：AI会员代充行情（2026-12-27）",
+                  "url": "https://dingyuejia.com/blog/ai-member-recharge-market-2026-12"
+                }
+              ],
+              "videos": [],
+              "insight": "成品号比直充便宜近一半，差价买的不是模型能力，而是账号所有权、接码和被找回风险；低于成本太多的报价，通常在质保和账号归属上找补。"
+            },
+            {
+              "heading": "AI接单：订单很热，卖家月均只有897元",
+              "body": "闲鱼2026年上半年AI服务订单981.6万单、同比增长157%，编程建站、AI漫剧、PPT办公增速居前；但卖家月均成交额仅897元。公开报价中，PPT制作约99—300元/套，AI漫剧约800—1600元/本。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼AI服务订单与卖家收入报道",
+                  "url": "https://www.chinahp.com.cn/news/%E5%9C%A8%E5%AE%B6%E7%94%A8ai%E6%8C%A3%E9%92%B1-%E6%99%AE%E9%80%9A%E4%BA%BA%E8%83%BD%E5%B9%B2%E7%9A%84%E8%A1%8C%E5%BD%90-%E5%92%8C%E7%BB%95%E4%B8%8D%E5%BC%80%E7%9A%84%E5%9D%91"
+                }
+              ],
+              "videos": [],
+              "insight": "这不是人人月入过万的风口，而是大量碎片副业摊薄均值的市场；真正拉开时薪的，是编程、行业经验和审美判断，AI只是放大器。"
+            },
+            {
+              "heading": "二手显卡：渠道价退潮，闲鱼挂价仍容易倒挂",
+              "body": "12月23日渠道统计中，RTX 5060最低约2749元、RTX 5070此前最低约5599元，50系平均溢价已由10月中旬约94%收窄至19%—27%；但12月初闲鱼常规RTX 5060二手仍约2900—2975元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "渠道显卡价格整理（2026-12-28）",
+                  "url": "https://ntgame.com/en/hardware/channel-gpu-price-drop-december/"
+                },
+                {
+                  "label": "知乎：闲鱼显卡行情观察（2026-12-04）",
+                  "url": "https://zhuanlan.zhihu.com/p/2112461792559617386"
+                }
+              ],
+              "videos": [],
+              "insight": "跌掉的主要是投机溢价，不是制造成本；二手卡下单前必须同日比全新到手价，价差只剩几百元时，保修比“捡漏感”更值钱。"
+            },
+            {
+              "heading": "Labubu潮玩：隐藏款溢价还在，普通款已破发",
+              "body": "12月报道显示，Labubu坐坐派对整盒二手均价由1478元回落至约632元，部分99元单只最低约82元；3.0隐藏款“本我”也由4500元以上降至400元上下，普通款普遍低于发售价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：Labubu二手行情（2026-12-13）",
+                  "url": "https://post.smzdm.com/p/apqwrwm2/"
+                }
+              ],
+              "videos": [],
+              "insight": "潮玩崩的不是需求，而是人为稀缺溢价；现在适合按“明盒”买喜欢的款式，不适合端盒赌隐藏，更不适合把盲盒当理财。"
+            },
+            {
+              "heading": "二手iPhone：上一代旗舰和新标准版同价竞争",
+              "body": "12月二手靓机参考价中，iPhone 15 Pro Max约4650元、iPhone 17约4700元、16 Pro Max约6100元、17 Pro约7350元；另一组闲鱼个人卖家挂价观察中，17 Pro 256G约7400—7900元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪：二手iPhone行情（2026-12-18）",
+                  "url": "https://www.sina.cn/gc/article/nkeptfi9498688.html"
+                }
+              ],
+              "videos": [],
+              "insight": "同预算下，旧旗舰卖的是长焦和质感，新标准版卖的是高刷和更长系统周期；闲鱼热门机挂价不低，必须先拿自营质检平台价做锚再议价。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋：英伟达要从卖芯片，转向“租算力”",
+              "body": "黄仁勋12月22日做客播客《No Priors》，称对最终用途存疑的客户，英伟达将保留硬件所有权、改卖为租并追踪全生命周期，同时推进接近前沿水平的开放模型；相关报道12月28日集中发酵。",
+              "imageUrl": "https://www.teifkerealestate.com/wp-content/uploads/2024/07/IMG_4220-768x576.jpg",
+              "links": [
+                {
+                  "label": "黄仁勋《No Priors》访谈中文整理",
+                  "url": "https://www.163.com/dy/article/LF8OPCK60511FQO9.html"
+                },
+                {
+                  "label": "Facebook热传访谈片段",
+                  "url": "https://www.facebook.com/reel/2271452856737637/"
+                }
+              ],
+              "videos": [],
+              "insight": "这表面是出口管制合规，实质是把一次性硬件销售变成长期经常性收入；谁控制资产所有权，谁就同时控制定价、数据和客户迁移成本。"
+            },
+            {
+              "heading": "马斯克年初预言到期复盘：AI今年底比任何人都聪明？",
+              "body": "马斯克2026年1月22日在达沃斯与贝莱德CEO拉里·芬克对谈时预测，AI可能在2026年底、至迟2027年底超过任何单个人的智能，2030—2031年超过全人类总和；12月27—28日多家媒体在预言到期前重新翻出这段话。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月28日对马斯克达沃斯言论的报道",
+                  "url": "https://www.mt.co.kr/world/2026/12/28/2026122809300968881"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "马斯克达沃斯访谈中英字幕精选",
+                  "url": "https://www.youtube.com/watch?v=XjIsxQ0AhOY"
+                }
+              ],
+              "insight": "值得看的不是日期准不准，而是他的约束排序：芯片产能指数增长、电网每年只增3%—4%，所以AI竞争最后拼的可能不是模型，而是电力和部署速度。"
+            },
+            {
+              "heading": "孙宇晨：下一轮买比特币的，可能不是人而是AI",
+              "body": "孙宇晨12月17日在播客《When Shift Happens》称自己100%持有加密资产，并预测比特币最终达到100万美元；他的核心理由是投资决策权先从老一代转到互联网一代，未来还会转给AI智能体。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "孙宇晨访谈中文全文整理",
+                  "url": "https://fintecdaily.com/justinsun1219/"
+                },
+                {
+                  "label": "访谈要点与争议解读",
+                  "url": "https://www.163.com/dy/article/LEJ8UEKK05563WEC.html"
+                }
+              ],
+              "videos": [],
+              "insight": "这套叙事最有增量的地方，是把资产定价看成“谁在做决策”：机器更容易理解开源规则和可验证稀缺性；但他本身是生态利益相关方，100万美元只能当叙事样本，不能当估值结论。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
