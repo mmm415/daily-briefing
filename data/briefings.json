@@ -30835,6 +30835,458 @@
           ]
         }
       ]
+    },
+    "2026-12-31": {
+      "overview": "今天最大的信号是AI竞争从拼模型转向拼控制权：代码要防窃、芯片靠借钱买、巨头要上听证会，谁能管住资产和规则谁才占上风。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "Gemini 4代码圣诞被窃，谷歌提交重大事件8-K",
+              "body": "谷歌12月29日确认，攻击者12月24至25日利用员工凭据漏洞进入独立云测试环境，复制了Gemini 4 Hydrogen与Carbon的代码；是否包含模型权重尚未披露。",
+              "imageUrl": "https://premiumvns.com/wp-content/uploads/2025/01/gemini-tinh-nang-1024x576.png",
+              "links": [
+                {
+                  "label": "AP帖子：谷歌确认Gemini代码被窃",
+                  "url": "https://www.instagram.com/p/DhkYzNwkVA2/"
+                },
+                {
+                  "label": "Yahoo Finance图解这次入侵",
+                  "url": "https://www.instagram.com/p/DhiZndtDs-j/"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：Gemini从白月光到回归的完整复盘",
+                  "url": "https://www.bilibili.com/en/video/BV1Vbs167EWr/"
+                }
+              ],
+              "insight": "代码和权重不是一回事：前者是商业秘密损失，后者可能等于前沿能力外泄，这条分界决定事件等级。"
+            },
+            {
+              "heading": "Oracle据报借157亿美元买OpenAI自研芯片再回租",
+              "body": "《The Information》12月29日报道、路透转引称，Oracle拟向Broadcom借款至多157亿美元购买OpenAI推理芯片Jalapeño并可能回租给OpenAI；路透称无法立即核实，三方未立即回应。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月30日AI日报：芯片融资与代码被窃",
+                  "url": "https://blog.digitwalk.com/post/2026-12-30-aireport/"
+                }
+              ],
+              "videos": [],
+              "insight": "芯片开始像飞机一样靠融资租赁扩张，算力竞赛的瓶颈从技术表蔓延到资产负债表。"
+            },
+            {
+              "heading": "五家前沿AI公司掌门人定档2027年2月9日同场听证",
+              "body": "美国众议院能源与商业委员会候任主席12月29日宣布，OpenAI、谷歌、Meta、Anthropic与SpaceX负责人将同场出席，目标是形成可执行的联邦规则。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "五巨头听证与监管风向梳理",
+                  "url": "https://news.cnfol.com/zhengquanyaowen/20261230/32457909.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "英伟达大客户开始公开谈替代芯片",
+              "body": "路透12月29日引行业人士称，大客户更愿意公开考虑谷歌TPU与AMD芯片；有知情人士称谷歌2027年芯片产量预计与英伟达大致相当，Meta据报已同意租赁Crux AI大部分2027年TPU产能，相关说法未获当事方确认。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Hardware Watch：英伟达控制力松动",
+                  "url": "https://www.thecodew.com/2026/12/hardware-watch-december-30-2026.html"
+                }
+              ],
+              "videos": [],
+              "insight": "客户敢公开谈备选，本身就是议价权变化：垄断最怕的不是对手出现，而是买家不再怕得罪你。"
+            },
+            {
+              "heading": "地平线智驾域控芯片单月份额登顶中国市场",
+              "body": "NE时代2026年11月榜单显示，地平线高阶智驾域控芯片装机量282002颗、份额29.65%，首次超过英伟达居中国市场第一；其征程系列累计出货已达1700万套。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "地平线单月装机超28万颗报道汇总",
+                  "url": "https://news.eigeninfo.com/semiconductors/p/008a2a92-571c-45eb-946f-daedcd126c42"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中微刻蚀设备出货破2000个反应腔，海光深算四号亮相",
+              "body": "中微公司12月30日宣布Primo Nanova 12英寸ICP刻蚀设备全球出货突破2000个反应腔；海光深算四号DCU-4G配备288GB显存、带宽7.2TB/s，报道称综合算力约为英伟达B300的60%至70%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国产算力底座：深算四号与超节点",
+                  "url": "https://sc.stock.cnfol.com/shichangjuejin/20261230/32457668.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "MiniCPM-o 5.5权重以Apache-2.0开放",
+              "body": "OpenBMB于12月29日以Apache-2.0许可开放MiniCPM-o 5.5的权重与代码，与同周的闭源私有beta形成对照。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月30日AI新闻简报含MiniCPM-o 5.5",
+                  "url": "https://blog.thinxai.net/posts/ai-news-briefing-2026-12-30/"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：Anthropic CPO谈AI产品做减法",
+                  "url": "https://www.bilibili.com/video/BV13UXdBkE4H/"
+                }
+              ],
+              "insight": "开源的价值不只在免费，而在可审计、可本地部署；对学生练手，这是能真正拆开看的教材。"
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股12月30日沪指涨0.59%，红利股与小金属领涨",
+              "body": "沪指收报3583.57点涨0.59%，深成指涨0.06%，创业板指跌0.19%，三市成交额1.26万亿元；稀土、小金属、航运港口涨幅居前，机器人与军工电子跌幅居前。",
+              "imageUrl": "https://www.xyhndec.cn/uploads/tupian/202504/mt30210p5spv55x.jpg",
+              "links": [
+                {
+                  "label": "12月30日A股收盘数据",
+                  "url": "https://news.cnfol.com/zhengquanyaowen/20261230/32457909.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "指数小涨但上涨个股仅近1400只，说明钱在抱团少数方向，新手最忌把指数红当成遍地机会。"
+            },
+            {
+              "heading": "2027年国补换菜单：手机家电退出，清洁机器人入选",
+              "body": "12月29日发布的2027年两新政策只保留乘用车新能源替代、家庭安全节能适老改造与清洁机器人、北方煤改气三类；新购新能源车补6%最高1.3万元，扫地擦窗机器人补15%最高500元，手机等数码品类退出中央补贴。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新京报解读2027年以旧换新换菜单",
+                  "url": "https://m.bjnews.com.cn/detail/1798550982129948.html"
+                }
+              ],
+              "videos": [],
+              "insight": "补贴从刺激买买买转向补节能与智能升级，跟着政策找副业，要盯新入选品类而不是已退场品类。"
+            },
+            {
+              "heading": "四项贷款贴息延至2027年底",
+              "body": "财政部等六部门12月29日通知，中小微企业、设备更新、服务业经营主体与个人消费贷款贴息延续至2027年12月31日，并扩大支持范围与经办机构。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "四大证券报12月30日头条摘要",
+                  "url": "https://sc.stock.cnfol.com/meiribidu/20261230/32457071.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "现货黄金退守3500美元附近，连续三日跌破3600",
+              "body": "12月30日现货黄金最低下探约3530美元/盎司、发稿时约3548美元，背景是美联储加息预期与年末流动性紧张；另一报道称其较1月纪录高点低约36%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月30日黄金市场日报",
+                  "url": "https://www.goldtallyinternational.com/gold-market-report/2026-12-30/"
+                }
+              ],
+              "videos": [],
+              "insight": "避险资产也会被利率预期压着打：黄金不只看战争，还看持有它要放弃多少利息。"
+            },
+            {
+              "heading": "外资超配A股港股比例创2014年以来新高",
+              "body": "Copley Fund Research数据显示，截至2026年11月30日的半年内，其追踪的347只全球新兴市场主动基金中56.3%超配A股及港股，为2014年11月以来最高。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "外资重估中国资产数据出处",
+                  "url": "https://sc.stock.cnfol.com/meiribidu/20261230/32457071.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "光伏治理从管价格转向管供给",
+              "body": "全国工业和信息化工作会议提出2027年综合整治无序竞争、做好光伏与锂电池产能调控；2027年1月1日起实施的能耗能效强制标准被业内视为把软约束变成硬门槛。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "光伏供给侧治理升级报道",
+                  "url": "https://sc.stock.cnfol.com/meiribidu/20261230/32457071.shtml"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "特朗普称与古巴每天都在谈，安理会成员谴责打击",
+              "body": "特朗普称美国与古巴每天都在谈、国务卿鲁比奥与古方会谈良好；联合国秘书长称打击违反国际法，安理会成员对攻击提出谴责，中国外交部要求美方停止军事行动与胁迫施压。",
+              "imageUrl": "https://www.un.org/sites/un2.un.org/files/security-council.jpg",
+              "links": [
+                {
+                  "label": "12月30日国际新闻汇总",
+                  "url": "https://dn.linfye.com/posts/2026-12-30/"
+                }
+              ],
+              "videos": [],
+              "insight": "一边打击一边宣称谈判，是把军事压力当谈判筹码；小国最怕的先例是武力胁迫被正常化。"
+            },
+            {
+              "heading": "俄乌新年停火前互袭致死，约1400名战俘交换在即",
+              "body": "俄军周三袭击乌克兰多地致至少1人死亡、基辅及另外九个地区停电；乌军打击被俄方称致10死27伤。袭击发生在美国支持的新年停火生效前数小时，约1400名战俘交换预计在白俄罗斯进行。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "俄乌停火前互袭与换俘进展",
+                  "url": "https://dn.linfye.com/posts/2026-12-30/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "霍尔木兹船只遇袭，伊朗称不解除制裁不谈判",
+              "body": "12月28至29日霍尔木兹海峡及附近多艘船只遇袭，一名印度海员死亡；伊朗称制裁与美国海军封锁不解除就不会谈判，并警告韩国扩大附近海军行动将面临后果。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "霍尔木兹遇袭与伊朗表态汇总",
+                  "url": "https://www.goldtallyinternational.com/gold-market-report/2026-12-30/"
+                }
+              ],
+              "videos": [],
+              "insight": "海峡一出事，油价、航运保险和亚洲能源进口会连环涨价，这是离普通人钱包最近的地缘风险。"
+            },
+            {
+              "heading": "金正恩谴责美国袭击古巴，同时对特朗普表好感",
+              "body": "朝鲜领导人金正恩最强烈谴责美国袭击古巴、称此类行为必须停止，同时对特朗普表达好感，被外媒视为朝美关系可能回暖的信号。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "金正恩表态的双重信号",
+                  "url": "https://dn.linfye.com/posts/2026-12-30/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "韩国2026年将首次无海外收养，结束70年历史",
+              "body": "报道称韩国今年将首次没有儿童被海外收养；过去70年约17万名韩国儿童被送往国外。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "韩国海外收养归零报道",
+                  "url": "https://dn.linfye.com/posts/2026-12-30/"
+                }
+              ],
+              "videos": [],
+              "insight": "一个国家从输出儿童到零海外收养，背后是福利制度与民族自尊的双重转弯，这是视野型冷知识。"
+            },
+            {
+              "heading": "冰岛总理时隔近14年再访华",
+              "body": "12月30日新闻汇总称冰岛总理将时隔近14年再次访华并与习近平会面。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "冰岛总理访华消息",
+                  "url": "https://dn.linfye.com/posts/2026-12-30/"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "2027年手机国补退出，年货节成最后窗口之一",
+              "body": "2027年两新政策中手机、平板等数码品类不再进入中央补贴范围；多家购机指南称12月下旬至春节前的年货节是上一代旗舰清仓与补贴叠加的窗口。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "2027年国补清单变化",
+                  "url": "https://m.bjnews.com.cn/detail/1798550982129948.html"
+                },
+                {
+                  "label": "2026年手机降价规律变了",
+                  "url": "https://www.sina.cn/gc/article/nkfcyac6622996.html"
+                }
+              ],
+              "videos": [],
+              "insight": "想换机别等明年国补，政策菜单已经换了；刚需盯年货节渠道价，不刚需就等发布后3个月松动。"
+            },
+            {
+              "heading": "存储涨价改写手机降价规律，非大促降幅收窄",
+              "body": "报道称2026年存储芯片价格同比涨幅超过100%，12GB加256GB存储组合采购成本从约500元升至约2200元，厂商降价窗口整体后移至618与双11等大促。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "存储成本如何压制手机降价",
+                  "url": "https://www.sina.cn/gc/article/nkfcyac6622996.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "半导体岗位看系统而非单点：刻蚀与智驾芯片都在扩产",
+              "body": "中微刻蚀设备出货破2000个反应腔、地平线智驾芯片单月份额登顶，说明设备与车载芯片两条线都有真实出货支撑，找实习可优先盯有量产订单的公司。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中微与地平线12月30日动态汇总",
+                  "url": "https://news.eigeninfo.com/semiconductors/p/008a2a92-571c-45eb-946f-daedcd126c42"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "保研提醒：年末先把成绩与材料底账做清",
+              "body": "公开信息未见今日新的保研政策变化；对大三冲击保研的人，年末更值得做的是核对主干课成绩、竞赛与SRTP材料清单，为明年预推免留足可核验版本。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "健身健康一句话：跨年熬夜后别硬上大重量",
+              "body": "睡眠不足时力量与反应都会打折，跨年夜后训练降一档重量、先热身护关节，比硬撑更划算。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "本地AI算力二手卡成职业倒爷主战场",
+              "body": "12月23日X长帖复盘称，闲鱼热门显卡、Mac mini与微单前两页多为职业卖家；双V100 32G自组整机约1.3万至1.5万元可得64GB显存，48G或64G Mac mini约1.5万至1.6万元。",
+              "imageUrl": "https://altavia-group.com/wp-content/uploads/2026/02/stock-image-76444413-M.jpg",
+              "links": [
+                {
+                  "label": "闲鱼职业倒爷与本地算力行情长帖",
+                  "url": "https://zetaknow.com/post/x-2135731653171687678"
+                }
+              ],
+              "videos": [],
+              "insight": "闲鱼早不是清闲置的跳蚤市场，而是信息差市场：会筛引流价与坏卡的人才捡得到漏。"
+            },
+            {
+              "heading": "谷子潮玩普货溢价出清，稀缺卡逆势",
+              "body": "投资界11月30日报道称，Labubu隐藏款多维持两三百元、部分系列跌至原价五到七折，明星小卡从70至80元档跌到个位数；但高单价真稀缺收藏卡逆势涨29%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "年轻人的二级市场为何崩盘",
+                  "url": "https://news.pedaily.cn/202611/572577.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "崩的不是兴趣消费，而是人为稀缺的溢价；没有真实限量与需求支撑的囤货最先被出清。"
+            },
+            {
+              "heading": "单依纯黑胶冲上闲鱼热搜第二",
+              "body": "12月16日新浪新闻称闲鱼搜索单依纯黑胶位列热搜第二，仅次于复仇者联盟5，榜单还包含蜘蛛侠周边、LV包包与MacBook Pro。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "单依纯黑胶冲上闲鱼热搜第二",
+                  "url": "https://sina.cn/news/detail/5376753296212273.html"
+                }
+              ],
+              "videos": [],
+              "insight": "热搜榜就是年轻人的注意力账本：影视IP加音乐周边，情绪价值比实用价值跑得快。"
+            },
+            {
+              "heading": "捡漏机会：用脚本筛二手硬件而非肉眼刷",
+              "body": "上述长帖称162条双V100挂牌中筛出74条问题商品，93条五类算力设备挂牌滤掉42条改卡、故障与引流链接；职业玩家靠监控错别字与急出信号秒级截胡。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Agent帮做二手硬件比价的排雷思路",
+                  "url": "https://zetaknow.com/post/x-2135731653171687678"
+                }
+              ],
+              "videos": [],
+              "insight": "普通人别拼手速，拼筛选规则：先砍定金与引流价，再核好评率与实测视频。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "黄仁勋复职首访：从卖芯片到收租",
+              "body": "黄仁勋12月22日在No Priors访谈中提出，对有供应链疑虑的客户保留芯片所有权、以租赁方式供应并全生命周期追踪；同时主张99%企业网络安全应使用免费开源模型群。",
+              "imageUrl": "https://www.geke-ai.com/assets/expert-huang-qJkfq6lK.jpg",
+              "links": [
+                {
+                  "label": "黄仁勋首访拆解：从卖芯片到收租",
+                  "url": "http://www.zskr.cn/news/139013"
+                },
+                {
+                  "label": "雪球长文拆解No Priors专访",
+                  "url": "https://www.xueqiu.com/5969252378/421979133"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "YouTube中文讲解：黄仁勋复职首访到底经历了什么",
+                  "url": "https://www.youtube.com/watch?v=TY5WZxXp1fs"
+                },
+                {
+                  "title": "YouTube：有疑虑的客户，AI芯片只租不卖",
+                  "url": "https://www.youtube.com/watch?v=4ASe8-qTNKY"
+                }
+              ],
+              "insight": "为什么值得看：他把监管合规做进商业模式，芯片从一次性买卖变成长期收租加控制权，这正是今天AI主线的真人版注脚。"
+            },
+            {
+              "heading": "罗振宇谈2027竞争力：谁拿到给自己生命的出卷权",
+              "body": "12月27日Judy对谈罗振宇，他提出给自己出卷子、张罗红利与寿命就是资产，并分享小镇电子厂年轻人用AI与英国客户谈判、次日拿下800万订单的故事。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Judy对谈罗振宇全文概要",
+                  "url": "https://wav.pub/e/WPTK_gyQpOCDF97H2Xyln"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：AI抹平的是表达与谈判门槛，不是判断力；怀才不遇变少的前提，是你先有能被看见的作品与节奏。"
+            },
+            {
+              "heading": "施展与罗振宇对谈：地理规定初始问题，答案取决于人",
+              "body": "历史地理学者施展为写《河山》用五年走过山川边塞，在与罗振宇对谈乌兰布和时说，地理规定了人的初始问题，但怎么给答案仍取决于人；罗振宇跨年演讲主题定为中国纵深。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "罗振宇与施展对谈沙漠的价值",
+                  "url": "https://www.creativead.com.cn/archives/29551"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：把沙漠看成资源而非贫瘠，是一种反直觉的资产定价；很多被低估的地方与专业，缺的只是重新估值。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
