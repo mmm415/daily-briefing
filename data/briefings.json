@@ -31287,6 +31287,410 @@
           ]
         }
       ]
+    },
+    "2027-01-01": {
+      "overview": "2027年第一天最大的信号是规则换挡：手机国补退场、美国芯片出口管制自动成法、美联储还想加息，赚钱要先看清谁在改规则、谁在扛成本。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "华为2026年营收预计破万亿，昇腾950规模上量",
+              "body": "徐直军新年致辞称2026年销售收入预计超1万亿元、创历史新高，昇腾950已规模服务互联网与模型公司；同时直言先进制程、装备和材料将长期紧张。",
+              "imageUrl": "https://assets.pandaily.com/uploads/2019/08/huawei-910-adsense.jpg",
+              "links": [
+                {
+                  "label": "华为万亿营收与供应瓶颈拆解",
+                  "url": "https://news.10jqka.com.cn/20261230/c683420301.shtml"
+                },
+                {
+                  "label": "Facebook热帖：华为年度销售收入突破万亿",
+                  "url": "https://www.facebook.com/todayreview88/posts/pfbid02BPCwYJrCt9xP8wq1KNzWo4GcWswrUJdLzJrkfstz3LRCQxchDRj85wm4rWX8MUbHl"
+                }
+              ],
+              "videos": [],
+              "insight": "万亿不是终点，供应才是天花板——国产算力拼的已不是单颗芯片，而是整条链能不能供货。"
+            },
+            {
+              "heading": "谷歌TPU产量被指2027年追平英伟达",
+              "body": "路透援引知情人士称谷歌自研AI芯片2027年产量有望与英伟达大致持平，Meta同意承租谷歌与黑石合资方大部分2027年TPU产能；摩根大通预测TPU出货950万颗、英伟达GPU约1030万颗。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "英伟达客户加速多元化采购",
+                  "url": "https://www.xueqiu.com/4694237522/422763213"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "YouTube：英伟达 vs 谷歌，谁在赢下AI芯片战",
+                  "url": "https://www.youtube.com/watch?v=IISfKapVSXs"
+                }
+              ],
+              "insight": "大客户公开谈替代，英伟达的议价权就松动了；定制芯片从备胎变成主线，EDA与封装跟着吃肉。"
+            },
+            {
+              "heading": "阿里Qwen-Audio-4与Qwen-Image-3.5同日亮相",
+              "body": "12月31日简报汇总称阿里发布语音大模型Qwen-Audio-4与图像模型Qwen-Image-3.5，后者主打连续百次编辑仍保留原区域；中国电信开源2850亿参数星辰X4.1-Flash权重。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月31日中国AI/机器人/半导体简报",
+                  "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=26750"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "小米机器人基础模型称可做200多项任务",
+              "body": "小米发布Xiaomi-Robotics-2，称能在未见过的真实环境按自然语言执行200多项任务，并在汽车工厂连续20小时折叠3294个零件盒，宣布开源。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "机器人比拼从演示视频转到连续工时——能干多久、错几次，才是工厂愿不愿意付钱的标准。"
+            },
+            {
+              "heading": "存储涨势分化：DRAM续涨、NAND转跌预测",
+              "body": "TrendForce预测2027年一季度通用DRAM合约价涨3%至8%，NAND跌3%至8%；SK海力士披露向ASML采购65.3亿欧元DUV光刻设备。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "谷歌TPU、SK海力士与存储价格预测汇总",
+                  "url": "https://www.vlsi.kr/ja/daily-silicon-2026-12-31-ja/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "上海定2027-2030新型基础设施目标",
+              "body": "上海行动计划提出智能算力500 EFLOPS、十万卡集群、上海企业运营在轨卫星超3000颗，并设国家级6G试点、力争2030年前后6G商用。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "视野型对照：上一次城市拼基建是修路，这次拼的是算力、卫星和6G试点资格，产业地图会跟着改。"
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "A股2026收官普涨，但全年仍是跌的",
+              "body": "12月31日上证3610.97点涨0.76%重回3600点，两市成交约1.31万亿元；但2026全年上证跌9.02%、深成指跌22.38%、创业板跌30.47%，恒生科技跌36.03%。",
+              "imageUrl": "https://www.nglobenews.com/story-media/china-a-shares-november-rally-margin-cut-2026-11-30.webp",
+              "links": [
+                {
+                  "label": "12月31日全球24小时投资热点与全年成绩单",
+                  "url": "https://hot.leread.cn/2026%e5%b9%b412%e6%9c%8831%e6%97%a5-%e5%85%a8%e7%90%8324%e5%b0%8f%e6%97%b6%e6%8a%95%e8%b5%84%e7%83%ad%e7%82%b9/"
+                }
+              ],
+              "videos": [],
+              "insight": "一天红不等于一年赚——新手先分清日涨幅和年成绩单，别被收官日的热闹带节奏。"
+            },
+            {
+              "heading": "12月制造业PMI回升到49.5%，仍在荣枯线下",
+              "body": "12月制造业PMI 49.5%环比升0.1个百分点，非制造业50.0%、综合50.4%；大型企业重回扩张，中小企业仍偏弱。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "PMI低于50就是收缩区，连续回升说明在往好走，但小企业还没缓过来，找实习优先看大平台抗周期能力。"
+            },
+            {
+              "heading": "四项贷款贴息今天起延续到2027年底",
+              "body": "中小微、设备更新、服务业经营主体、个人消费四项贴息自2027年1月1日起延续至年底，个人消费贴息最长1年，六大行已明确细则。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国有六大行落实个人消费贷贴息",
+                  "url": "http://www.ce.cn/xwzx/gnsz/gdxw/202612/t20261231_3348180.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "贴息是少付利息、不是白送钱；对学生真正的机会在服务业与设备更新带出的兼职、实习和副业需求。"
+            },
+            {
+              "heading": "发改委下达约890亿元设备更新与以旧换新资金",
+              "body": "报道称2027年第一批超长期特别国债设备更新清单约490亿元支持约2500个项目，另下达400亿元消费品以旧换新资金。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月31日AI金融日报：政策与市场数据",
+                  "url": "https://www.agents-quant.com/dailies/ai-finance-daily-2026-12-31/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "人民币全年升值4.8%，中间价创多年新高",
+              "body": "12月31日人民币中间价6.6988三连升，在岸收6.6688，全年升值4.8%为六年最大年度升幅；央行当日净投放7820亿元。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "人民币变强，出国、买进口数码和美元订阅相对便宜，但出口企业利润会被挤压。"
+            },
+            {
+              "heading": "美联储纪要偏鹰：几乎所有委员还想加息",
+              "body": "12月会议纪要显示几乎所有与会者认为进一步加息很可能合适，2027年末利率预测中值4.6%，市场定价1月加息概率约85%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "广发宏观：如何看美联储12月加息",
+                  "url": "https://finance.sina.cn/stock/ggyj/2026-12-10/detail-inkcqzns9776126.d.html"
+                }
+              ],
+              "videos": [],
+              "insight": "美国利率高位更久，全球借钱成本就降不下来，成长股估值最先承压——这也是2026年恒生科技大跌的背景之一。"
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "美国出口管制现代化法今天自动成法",
+              "body": "特朗普对法案不签不否，法案2027年1月1日自动生效，限制Blackwell等先进芯片对华销售并加强地理位置验证与处罚，生效60天后相关新许可停发。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "英伟达年末裂缝与出口管制法生效",
+                  "url": "https://hucaicai.com/posts/daily-news-20261231/"
+                }
+              ],
+              "videos": [],
+              "insight": "管制从卖不卖升级到卖了在哪用——芯片合规、追踪和国产替代都会变成真实岗位需求。"
+            },
+            {
+              "heading": "俄乌48小时新年停火生效，1月或再谈判",
+              "body": "俄国防部宣布莫斯科时间12月31日0时01分至1月2日0时01分停火48小时；普京与特朗普通话40分钟，商定1月举行新一轮乌克兰问题谈判。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "停火两天不等于和平，但谈判窗口会影响能源、粮食和军工订单的预期。"
+            },
+            {
+              "heading": "特朗普团队被曝考虑重启对伊朗大规模打击",
+              "body": "路透援引知情人士称特朗普高级国安顾问12月30日在海湖庄园讨论伊朗下一步行动，考虑未来几天恢复大规模打击但尚未决定。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "12月31日早报：伊朗、美联储与外卖补贴",
+                  "url": "https://stock.jrj.com.cn/2026/12/31082659723931.shtml"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "外卖补贴十条落地，三大平台回应并有处罚",
+              "body": "外卖补贴十条落地，美团外卖、淘宝闪购被处罚，三大平台作出回应；补贴战从抢份额转向守规矩。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "补贴退潮后外卖可能变贵、骑手与商家规则重排，普通人最直接感受到的是到手价。"
+            },
+            {
+              "heading": "反间谍法实施条例公布，2月1日起施行",
+              "body": "国务院公布反间谍法实施条例，共6章46条，自2027年2月1日起施行。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            },
+            {
+              "heading": "国家中小企业发展基金二期成立，先期超400亿元",
+              "body": "基金二期12月30日在北京成立，先期规模超400亿元，重点支持初创、成长期中小企业专精特新发展。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "耐心资本往早期投，意味着小而专的半导体、设备公司更容易拿到钱，实习别只盯大厂。"
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "手机国补退出，厂商自己降价接棒",
+              "body": "2027年手机等3C不再纳入全国统一国补；华为Mate 90系列12月31日起最高降1000元至2月28日，OPPO、vivo等也推新年优惠，京东以旧换新至高补贴1800元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "国补退场，华为Mate 90率先降价",
+                  "url": "https://news.10jqka.com.cn/20261231/c683494033.shtml"
+                },
+                {
+                  "label": "京东元旦以旧换新至高补贴1800元",
+                  "url": "https://mobile.zol.com.cn/1291/12911598.html"
+                }
+              ],
+              "videos": [],
+              "insight": "补贴没了不等于涨价，厂商把国补的500元自己补上——换机比到手价，别被至高补贴话术带跑。"
+            },
+            {
+              "heading": "Synopsys放出2027暑期EDA AI实习，时薪44至48美元",
+              "body": "Synopsys Sunnyvale岗位12月30日发布，要求硕士在读且有EDA与芯片/电路设计经验，2027年5月开始、为期3个月，时薪44至48美元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Synopsys 2027 EDA AI实习JD",
+                  "url": "https://careers.synopsys.com/job/sunnyvale/summer-2027-eda-ai-engineering-internship/44408/105297099008"
+                }
+              ],
+              "videos": [],
+              "insight": "这就是EDA方向的标价：硕士+EDA经验+AI，时薪直接对标大厂——保研选方向时把这类JD当锚。"
+            },
+            {
+              "heading": "27届半导体岗位清单：成都也有器件与模拟岗",
+              "body": "牛客汇总显示卓胜微成都招器件设计工程师，国科微成都招模拟设计、芯片中端设计，燧原、摩尔线程、地平线在成都均有岗位。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "芯片/半导体27届在招岗位汇总",
+                  "url": "https://www.nowcoder.com/discuss/963904390367055872"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "力积电预聘实习面向大三以上理工生",
+              "body": "力积电2027预聘实习招电子、光电、物理、材料等大三以上学生，制程/设备/整合/研发方向，实习月薪3.5万至4万新台币，优秀者可拿预聘offer。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "力积电预聘实习工程师",
+                  "url": "https://www.1111.com.tw/job/98466478/"
+                }
+              ],
+              "videos": [],
+              "insight": "物理背景在半导体制造端是正经入口，制程与整合岗比纯设计岗更吃物理功底。"
+            },
+            {
+              "heading": "健身一句话：元旦别用一顿大餐抵一周训练",
+              "body": "假期聚餐多，训练保持原节奏、睡眠别熬穿，比节后报复性加练更管用。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "12月闲鱼中位价：PS5约2999元，iPhone 17约4018元",
+              "body": "第三方12月价格指数基于3523条挂牌，PS5中位价2999元环比跌5.6%，iPhone 17中位4018元跌5.2%，iPhone 13中位932元跌6.8%。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼12月价格指数（中位价与区间）",
+                  "url": "https://h3xsearch.com/fr/indice-des-prix-xianyu/"
+                }
+              ],
+              "videos": [],
+              "insight": "二手数码年末普遍降价，说明换新需求在释放旧机——买二手等一等，卖旧机别拖到春节后。"
+            },
+            {
+              "heading": "DDR4二手条逆势大涨，中位价180元涨46.3%",
+              "body": "同一指数显示DDR4挂牌中位价180元、环比涨46.3%，RTX 4070中位4425元涨13.5%，而RTX 5060约3100元基本持平。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "存储涨价下老电脑升级与二手行情",
+                  "url": "https://post.smzdm.com/p/arzl07gg/"
+                }
+              ],
+              "videos": [],
+              "insight": "AI把存储产能抽走，老内存反而变贵——抽屉里的旧条子现在是资产，升级老电脑却要避开DDR4。"
+            },
+            {
+              "heading": "职业倒爷主战场仍是本地AI算力二手卡",
+              "body": "X长帖拆解称闲鱼前两页热门显卡、Mac mini多为职业卖家，靠监控盯盘、错别字词和秒锁低价截胡，硬件类单笔差价可达几百到上千元。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "闲鱼职业倒爷与本地算力行情长帖",
+                  "url": "https://zetaknow.com/post/x-2135731653171687678"
+                }
+              ],
+              "videos": [],
+              "insight": "闲鱼早不是跳蚤市场，是信息差市场；普通人捡漏要靠脚本筛价和验机视频，不是靠刷。"
+            },
+            {
+              "heading": "捡漏机会：准系统被抽走内存后砸价出",
+              "body": "什么值得买梳理称闲鱼上无内存、无硬盘的准系统增多，戴尔OptiPlex 9020MT约130元，整套配DDR3落地约600元可做NAS/办公机。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "内存被抽走单卖，准系统跌到130块",
+                  "url": "https://post.smzdm.com/p/al3493x8/"
+                }
+              ],
+              "videos": [],
+              "insight": "整机被拆成值钱件和壳，壳便宜是因为内存贵——会算总账的人才捡得到漏。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "马斯克与杨立昆论战：公司该不该分研究员与工程师",
+              "body": "马斯克12月30日在X称反对把公司分成研究员与工程师的领主与农民结构；杨立昆回称反对壁垒但坚持区分，用考核工程师的标准评价研究员必然灾难。",
+              "imageUrl": "https://blog.pintu.co.id/wp-content/uploads/2024/06/ElonMusk-YannLeCun-inteligenciaartificial-Radio-Forever-1280x700-1.jpg",
+              "links": [
+                {
+                  "label": "IT之家：马斯克与杨立昆再掀论战",
+                  "url": "https://www.ithome.com/1/050/619.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：这吵的是你的职业定价——只会解题的人可替代，能提出正确问题的人才稀缺；保研选导师、选方向本质也是选问题。"
+            },
+            {
+              "heading": "马斯克回应蒸馏Claude传言：是我停了他们",
+              "body": "纽约时报称SpaceX工程师秘密用Claude优化Grok逾一年；马斯克称是自己主动停用，争议在数据归属，并称Grok训练约130万亿Token、Claude样本微乎其微。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "马斯克回应蒸馏Claude遭封禁传言",
+                  "url": "http://fund.cnfol.com/jijindongtai/20261231/32458437.shtml"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：他不否认用、只争数据归谁——AI时代最值钱的争论从模型强弱变成数据产权，普通人用AI处理自己的资料也要想清归属。"
+            },
+            {
+              "heading": "徐直军新年致辞：万亿之后，供应是真问题",
+              "body": "徐直军称华为2026年营收预计超万亿、算力基础设施是确定性大机会，同时强调先进制程、装备、材料长期紧张，2027年战略聚焦AI工厂与供应瓶颈。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "华为营收将破万亿，昇腾扩产卡在供应",
+                  "url": "https://news.10jqka.com.cn/20261230/c683420301.shtml"
+                },
+                {
+                  "label": "Threads热帖：华为年度营收突破万亿",
+                  "url": "https://www.threads.com/@unwirehk/post/DhkGw6uEYlF"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：巨头在最高光时谈瓶颈，说明机会不在喊口号的层，而在装备、材料、封装这些卡脖子环节——正是物理背景能切入的地方。"
+            },
+            {
+              "heading": "开云CEO把顶级客户比作奶牛，道歉收场",
+              "body": "开云集团CEO卢卡·德·梅奥被曝在古驰活动上将VIC客户形容为像奶牛一样挤奶直到榨干，随后在领英发视频道歉。",
+              "imageUrl": null,
+              "links": [],
+              "videos": [],
+              "insight": "为什么值得看：奢侈品卖的是身份认同，老板一句话把客户说成待宰对象，品牌溢价瞬间漏气——赚钱的生意最怕把用户当韭菜说出口。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
