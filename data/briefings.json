@@ -31691,6 +31691,479 @@
           ]
         }
       ]
+    },
+    "2027-01-02": {
+      "overview": "今天最大的信号是AI开始按生意算账了：腾讯晒出能赚钱的办公Agent，美国巨头却在涨价、漏数据、抢算力，2027年拼的不是谁模型最炫，而是谁能把智能稳定卖出去。",
+      "sections": [
+        {
+          "key": "ai",
+          "title": "AI / 科技",
+          "items": [
+            {
+              "heading": "腾讯全员信：混元日调用破100万亿Token，WorkBuddy称行业第一",
+              "body": "12月31日马化腾、刘炽平及全体总办发新年全员信，称混元进入国内第一梯队、WorkBuddy成为AI办公行业第一，2027年所有核心业务都要站上AI革命最前线、开启新一轮创业。界面援引数据称WorkBuddy年化收入已超5亿美元。",
+              "imageUrl": "https://photo.tuchong.com/2605088/f/73384802.jpg",
+              "links": [
+                {
+                  "label": "界面：腾讯全员信定调2027",
+                  "url": "https://www.jiemian.com/article/15512953.html"
+                },
+                {
+                  "label": "Threads热帖：全员信最值得看的是指标",
+                  "url": "https://www.threads.com/@simon.says.techai/post/DhoszlwFLdE"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Facebook视频：腾讯AI全面加速解读",
+                  "url": "https://www.facebook.com/reel/2109517689756893/"
+                }
+              ],
+              "insight": "这封信真正值钱的不是口号，是收入数字——企业愿意为“把活干完”付费，AI应用层第一次有了可验证的赚钱样本。"
+            },
+            {
+              "heading": "Grok 5进入限量测试，定价打到每百万输入Token 1美元",
+              "body": "xAI的Grok 5元旦前后开启邀请制测试，Artificial Analysis指数约60分，落后Claude Opus 5.6的65分；其卖点是价格，输入价约1美元/百万Token。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI Briefing 1月1日：Grok 5与模型价格",
+                  "url": "https://aibriefing.dev/2027-01-01/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "谷歌Gemini Flash价格翻倍，模型代码被盗同日发酵",
+              "body": "1月1日起Gemini 3.8与3.6 Flash API价格翻倍，输入涨至1.50美元/百万Token；与此同时谷歌披露黑客用被盗员工凭证复制了Gemini 4 Hydrogen与Carbon的代码，是否涉及权重未说明。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "Jadid：Gemini涨价与安全事件",
+                  "url": "https://jadid.dev/digests/ai-news-2027-01-01/"
+                }
+              ],
+              "videos": [],
+              "insight": "一边涨价一边漏代码，说明前沿模型的护城河不只在算法，还在安全与交付——便宜和可信以后要一起卖。"
+            },
+            {
+              "heading": "OpenAI与Anthropic同陷隐私信任危机",
+              "body": "OpenAI确认Codex桌面应用在用户关闭分析后仍上传未提交代码，12月31日已停用相关功能、1月1日起批量删除；Anthropic则承认曾把聊天标题发给外部反欺诈厂商Sift。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "BALCOM简报：两家实验室的数据问题",
+                  "url": "https://balcom.ai/news/briefing/2027-01-01/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中国人工智能法草案公开征求意见，最高罚1000万元",
+              "body": "全国人大常委会12月31日公布81条人工智能法草案，征求意见至1月29日；特别严重情形最高罚款1000万元，监管可责令关闭网站、吊销执照，甚至关闭或销毁AI系统。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中国AI法草案要点",
+                  "url": "https://en.cryptonomist.ch/2027/01/01/china-ai-law-2/"
+                }
+              ],
+              "videos": [],
+              "insight": "草案把“模型失控”写进法律责任，合规会从法务附件变成产品设计的一部分，做AI工具的人要提前留审计与停机开关。"
+            },
+            {
+              "heading": "机器人钱往落地跑：普渡估值破20亿美元，流形空间成独角兽",
+              "body": "普渡机器人宣布完成约1.5亿美元新融资、投后估值超20亿美元；流形空间完成超3亿元A1轮、累计融资超10亿元、估值超10亿美元，主攻让机器人理解物理世界的模型。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "流形空间融资与路线",
+                  "url": "https://origotech.dev/articles/manifold-ai-300-million-yuan-series-a1-robot-world-models/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "中国集成电路产量1至11月达5508亿块，同比增22.2%",
+              "body": "工信部12月31日公布，2026年1至11月规模以上电子信息制造业营收18.8万亿元、利润同比增约1.03倍，集成电路产量5508亿块。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中国AI·半导体深度简报1月1日",
+                  "url": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=26912"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "finance",
+          "title": "财经 / 赚钱机会",
+          "items": [
+            {
+              "heading": "美股2026收官连跌四日，标普全年涨6.14%",
+              "body": "12月31日标普500跌0.90%收7265.61点、纳指跌0.96%、道指跌0.88%；10年期美债收益率跳升至5.21%，为2001年以来首次年末收于5%上方。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "工商时报：美股惨淡封关",
+                  "url": "https://www.ctee.com.tw/news/20270101700494-430702"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：2027年经济方向与钱袋子信号",
+                  "url": "https://www.bilibili.com/zh-Hant/video/BV1iyCCz5E6M/"
+                }
+              ],
+              "insight": "美债收益率就是全球资产的“无风险标尺”，它站上5%，高估值科技股就得拿真利润来还账，2027年别只看故事。"
+            },
+            {
+              "heading": "美国精炼铜15%关税元旦生效，铜价与油价一起跳",
+              "body": "美国自1月1日起对进口精炼铜加征15%关税、2028年升至30%，LME铜单日涨约6.8%；布伦特原油收90.33美元、涨7.13%，市场担心美国重启对伊打击。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "市场日报：铜关税与油价冲击",
+                  "url": "https://digest.quantmarketsresearch.com/markets-daily-digest-2027-01-01/"
+                }
+              ],
+              "videos": [],
+              "insight": "关税加地缘冲突会把通胀重新推高，普通人感受最直接的是油价、机票和含铜的电子产品成本，二阶效应比新闻标题慢半拍。"
+            },
+            {
+              "heading": "机构看2027年A股：从押赛道回到挑公司",
+              "body": "博道基金莫泰山1月1日发文称，2026年沪深300跌13.9%后估值回到合理略偏低，2027年更像“阿尔法时代”——机会点状分散，靠自下而上挑公司而非简单押一个赛道。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "证券时报：2027展望拥抱变化",
+                  "url": "https://www.stcn.com/article/detail/4404826.html"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "B站：定调2027，就业置顶与普通人影响",
+                  "url": "https://www.bilibili.com/en/video/BV1CkyczBEHR/?trackid=web_related_0.router-related-2479604-qrth5.1797378821642.423"
+                }
+              ]
+            },
+            {
+              "heading": "消费税征收环节后移：小汽车等改到零售环节征",
+              "body": "自1月1日起，小汽车、摩托车、游艇、贵重首饰和珠宝玉石的消费税由生产（进口）环节后移至零售环节，烟花爆竹改为生产与批发两环节征收。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：多部法律法规今起施行",
+                  "url": "https://finance.sina.cn/2027-01-01/detail-inkharus0089953.d.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "赚钱机会先看“卖铲子”：AI办公Agent已被验证能收钱",
+              "body": "WorkBuddy年化收入超5亿美元的披露说明，企业客户已愿意为办公Agent付费；对学生副业的启示是做垂直场景的小工具、模板与陪跑服务，比泛泛卖提示词更接近真实预算。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "界面拆解WorkBuddy收入含金量",
+                  "url": "https://www.jiemian.com/article/15512953.html"
+                }
+              ],
+              "videos": [],
+              "insight": "赚钱机会的顺序变了：先找谁有预算、痛点多痛，再决定用什么模型，技术只是交付手段。"
+            },
+            {
+              "heading": "黄金2026年大跌约18%，避险资产也走周期",
+              "body": "多家市场汇总显示黄金2026年从约5000美元跌至约3500美元附近，为2013年以来最差年份；12月31日金价反弹至3586美元附近。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "CWEB市场播客1月1日",
+                  "url": "https://podcasts.apple.com/us/podcast/cweb-business-daily-stocks-investing-markets-january/id6846095860?i=1000810433999"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "hot",
+          "title": "时事热点",
+          "items": [
+            {
+              "heading": "新年贺词：2026年GDP预计约148万亿元",
+              "body": "新年前夕发表的2027年新年贺词称2026年国内生产总值预计约148万亿元，“十五五”开局良好；2027年将召开党的二十一大，人民军队迎来百年华诞。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新年贺词全文",
+                  "url": "https://www.nopss.gov.cn/n1/2027/0101/c432288-40861911.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "美国禁中国联网汽车15年，中方称将反制",
+              "body": "美国总统12月30日签署法案，限制与中国关联的联网汽车进口、制造与销售至少至2042年；商务部1月1日表示将采取反制措施，具体措施适时公布。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "中方回应联网汽车禁令",
+                  "url": "https://celsmar.com/en/news/2027/01/china-vows-retaliation-against-us-ban-on-its-connected-cars-for-15-years"
+                }
+              ],
+              "videos": [],
+              "insight": "汽车之争已从价格战升级为软件与数据之争，车企出海拼的不只是车本身，还有合规与供应链身份。"
+            },
+            {
+              "heading": "俄乌新年停火48小时，再换700名战俘",
+              "body": "俄乌新年48小时停火生效，双方各释放350名战俘；加上前一天交换，本轮累计已让3400多人回家，1月7日前后还计划各换500人，但双方互指违反停火。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "俄乌换俘与停火进展",
+                  "url": "https://www.express-gazette.com/world/russia-and-ukraine-begin-48-hour-new-year-s-truce-and-swap-700-more-prisoners-349300"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "特朗普称对伊朗暂无迫在眉睫的打击计划",
+              "body": "报道称特朗普团队在权衡是否重启对伊朗大规模打击，特朗普回应称暂无迫在眉睫的计划、但指责伊朗行为不当；伊朗外长称已做好战争准备，油价已先涨为敬。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "1月1日国际要闻汇总",
+                  "url": "https://standardedition.org/editions/2027-01-01/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "一批新法元旦施行：医保法、商标法、检察公益诉讼法",
+              "body": "1月1日起医疗保障法、新商标法、检察公益诉讼法等多部法律施行，新车禁用全隐藏式门把手等规定也同步落地；新版医保药品目录新增107种药品。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "新浪财经：新规清单",
+                  "url": "https://finance.sina.cn/2027-01-01/detail-inkharus0089953.d.html"
+                }
+              ],
+              "videos": [],
+              "insight": "新规密集落地说明治理在补“日常小事”的漏洞，普通人最该留意的是医保报销与消费维权规则变了。"
+            },
+            {
+              "heading": "美国对加拿大汽车及零部件关税升至35%",
+              "body": "白宫宣布对加拿大汽车和零部件征收35%关税；与精炼铜关税、联网汽车禁令叠加，北美汽车供应链开年就被关税重排。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "1月1日国际要闻汇总",
+                  "url": "https://standardedition.org/editions/2027-01-01/"
+                }
+              ],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "life",
+          "title": "生活情报",
+          "items": [
+            {
+              "heading": "手机国补退出首日门店实探：厂商降价接棒，多为阶段促销",
+              "body": "1月1日多地门店显示华为Mate 90系列最高降1000元、OPPO部分机型最高降600元、小米17 Ultra起售价6999元；商家称多为元旦春节阶段促销，不确定是长期调价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "红星新闻门店实探",
+                  "url": "https://news.sina.cn/2027-01-01/detail-inkhcxqe0336008.d.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "新版医保目录新增107种药，百万级细胞治疗首次纳入",
+              "body": "1月1日起新版国家医保药品目录实施，新增107种、调出34种，总数达3331种；既往价格曾达百万元以上的细胞治疗药物首次纳入医保。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "医保目录变化清单",
+                  "url": "https://finance.sina.cn/2027-01-01/detail-inkharus0089953.d.html"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "大三时间表提醒：2027暑期实习2至3月开闸，夏令营5月起投",
+              "body": "面向2028届的暑期实习普遍2月底至3月集中网申、3至5月笔面试；保研夏令营多在5至8月、预推免8至9月，寒假先把成绩单排名口径、科研贡献、推荐信与简历这几件慢变量做实。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "2028届暑期实习与夏令营材料清单",
+                  "url": "https://qingtingxy.com/214097.html"
+                },
+                {
+                  "label": "夏令营与预推免时间线",
+                  "url": "https://www.pangxuewang.com/3g/show.asp?m=1&d=33363"
+                }
+              ],
+              "videos": [],
+              "insight": "对保研和就业两手抓的人，寒假不是休息空档，而是材料与简历的生产线——2月开闸时再动手就晚了半步。"
+            },
+            {
+              "heading": "得到与安克AI耳机跨年夜首发，售价1299元",
+              "body": "罗振宇跨年演讲现场首发得到与安克联合推出的AI耳机，售价1299元，定位是随身驾驭AI的工具；数码新品开始把AI入口做进耳机这类高频佩戴设备。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "跨年演讲全文与AI耳机首发",
+                  "url": "https://netning.com/blog/luo-zhenyu-2027-times-friend-new-years-eve-speech-full-transcriptincluding-the-complete-ppt/"
+                }
+              ],
+              "videos": []
+            },
+            {
+              "heading": "健身一句话：元旦假期别把作息熬穿",
+              "body": "假期熬夜加暴食最伤恢复，力量训练这周以保动作质量、不断线为目标，睡够比多练一组更划算。",
+              "imageUrl": null,
+              "links": [],
+              "videos": []
+            }
+          ]
+        },
+        {
+          "key": "xianyu",
+          "title": "闲鱼风向标",
+          "items": [
+            {
+              "heading": "1月闲鱼中位价：iPhone 17约4094元，RTX 5070约6236元",
+              "body": "H3X闲鱼价格指数1月1日更新：iPhone 17挂牌中位价4094元、RTX 5070约6236元、RX 6600约1249.5元，样本为卖家挂牌价而非成交价。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "H3X闲鱼价格指数2027年1月",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "显卡二手价仍站在高位，说明本地算力与游戏需求没退潮；买卡先看成色与保修，别被低价配件帖带偏。"
+            },
+            {
+              "heading": "iPhone 13中位价1240元，小米12约689元",
+              "body": "同一指数显示iPhone 13挂牌中位价1240元、小米12约689元、锐龙5 5600G约821.5元，老机型与核显CPU仍是性价比交易的主力。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "H3X闲鱼价格指数2027年1月",
+                  "url": "https://h3xsearch.com/en/xianyu-price-index/"
+                }
+              ],
+              "videos": [],
+              "insight": "二手市场的钱主要花在“够用”上：千元机与核显装机走量，说明大家对性能过剩的支付意愿在下降。"
+            },
+            {
+              "heading": "年会礼盒捡漏季：标价1500元的露营灯成交300至400元",
+              "body": "什么值得买汇总媒体报道称，某大厂新年礼盒主品露营灯电商标价约1500元，闲鱼初期成交价300至400元、至少900多套流入二手平台；12月到春节前是年会奖品集中出货期。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：年底福利漏能接吗",
+                  "url": "https://post.smzdm.com/p/awww3g9g/"
+                }
+              ],
+              "videos": [],
+              "insight": "捡漏捡的是错配：公司买体面、员工换现金，成交价才是真实价值；搜“年会奖品/未拆封”比搜“二手”更有效。"
+            },
+            {
+              "heading": "捡漏机会：1月底到2月是年会奖品价格低点",
+              "body": "同一汇总提醒，年会奖品在1月底到2月才放量、那才是价格低点；“未拆封”不等于免检，到手先查序列号、激活记录与保修再确认收货。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "什么值得买：捡漏姿势与提醒",
+                  "url": "https://post.smzdm.com/p/awww3g9g/"
+                }
+              ],
+              "videos": [],
+              "insight": "套利窗口有明确日历：出货节奏决定价格，提前蹲守加验机清单，比临时刷低价靠谱。"
+            }
+          ]
+        },
+        {
+          "key": "figures",
+          "title": "名人事件",
+          "items": [
+            {
+              "heading": "罗振宇跨年演讲《中国纵深》：蓝海就在红海的纵深处",
+              "body": "12月31日晚罗振宇第十二场“时间的朋友”跨年演讲在深圳开讲，主题“中国纵深”；他跑工厂、实验室、养殖场调研后说，产业配套的深度让深圳创业者感到推力极大、阻力极小。",
+              "imageUrl": "https://image.tmdb.org/t/p/w300/wHq2bAAQI4BZ7ePz14uwnW3pvn9.jpg",
+              "links": [
+                {
+                  "label": "跨年演讲全文梳理",
+                  "url": "https://bingqiangzhou.github.io/posts/luo-zhenyu-2027-china-depth/"
+                },
+                {
+                  "label": "快科技：现场红包与中国纵深",
+                  "url": "https://news.mydrivers.com/1/1177/1177455.htm"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：它把机会从追风口拉回看纵深——大系统里没被用好的好东西、需要外面人帮忙的事，就是普通人切入的位置。"
+            },
+            {
+              "heading": "马化腾全员信：不是再造一家AI公司，而是让腾讯整体重生",
+              "body": "马化腾与总办在全员信中明确，发展AI不是在腾讯内部再造一家AI公司，而是让核心业务与AI新业务彼此赋能；信中还要求打破组织壁垒、减少层级流程。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "界面解读全员信",
+                  "url": "https://www.jiemian.com/article/15512953.html"
+                },
+                {
+                  "label": "IT之家附全员信原文",
+                  "url": "https://www.ithome.com/1/050/232.htm"
+                }
+              ],
+              "videos": [
+                {
+                  "title": "Facebook视频：财研社报腾讯全员信",
+                  "url": "https://www.facebook.com/reel/2640357016443337/"
+                }
+              ],
+              "insight": "为什么值得看：大公司AI转型的真难题不是模型，而是谁为协同买单——这句话对任何想进大厂的人都是组织学教材。"
+            },
+            {
+              "heading": "郭广昌新年感言：AI越普及，人的判断力越珍贵",
+              "body": "复星国际董事长郭广昌12月31日发新年感言称，努力决定走得多快、选择决定往哪走；执行可以交AI，但决定做什么、不做什么，只有敢取舍的人才有竞争力。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "郭广昌新年感言全文",
+                  "url": "https://www.tradingview.com/news/prnewswire:4b25e2a9fe2a0:0-a-new-year-s-message-from-guo-guangchang-seize-the-moment-forge-ahead-steadily/"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：它把AI时代的个人能力说清了——生成变便宜后，提问、取舍与担责反而涨价，这正是学生该练的。"
+            },
+            {
+              "heading": "达里奥·阿莫代伊：安全是Anthropic 2027年第一优先",
+              "body": "Anthropic首席执行官达里奥·阿莫代伊称公司本周挡住了一次协同网络攻击，2027年把安全放在首位、哪怕拖慢模型开发，并把核心人员调往防御。",
+              "imageUrl": null,
+              "links": [
+                {
+                  "label": "AI News 1月1日：安全成头等大事",
+                  "url": "https://aitecharchive.com/articles/ai-news-today-january-1-2027-google-tpu-vs-nvidia"
+                }
+              ],
+              "videos": [],
+              "insight": "为什么值得看：前沿实验室开始公开承认“跑得快”要让位于“守得住”，安全工程会成为AI行业的新高薪工种。"
+            }
+          ]
+        }
+      ]
     }
   }
 }
